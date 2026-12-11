@@ -1,0 +1,9 @@
+{
+  "rewrites": [
+    { "source": "/amir-temur", "destination": "/amir-temur.html" },
+    { "source": "/ulugbek", "destination": "/ulugbek.html" },
+    { "source": "/alisher-navoiy", "destination": "/alisher-navoiy.html" },
+    { "source": "/registon", "destination": "/registon.html" },
+    { "source": "/ichan-qala", "destination": "/ichan-qala.html" }
+  ]
+}
