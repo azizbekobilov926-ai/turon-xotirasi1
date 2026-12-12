@@ -1,0 +1,8 @@
+:root{--feruza:#1C807C}
+@media (prefers-color-scheme:dark){:root{--feruza:#57B8B2}}
+.e-ink{fill:var(--ink)} .e-paper{fill:var(--card)} .e-tile{fill:var(--feruza)} .e-lapis{fill:var(--lapis)} .e-clay{fill:var(--clay)} .e-gold{fill:var(--gold)}
+.e-sun{fill:var(--gold);opacity:.32}
+.e-hatch{stroke:var(--ink);stroke-width:.6;opacity:.12}
+.e-line{stroke:var(--ink);fill:none;stroke-width:1.2}
+.e-pl{stroke:var(--card);fill:none;stroke-width:1}
+.e-star{fill:var(--gold)}
