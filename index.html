@@ -365,6 +365,7 @@ form.contact{display:flex;flex-direction:column;gap:var(--s-3)}
       <a href="#maqolalar">Maqolalar</a>
       <a href="#loyiha">Loyiha haqida</a>
       <a href="/test">Test</a>
+      <a href="#premium">Premium</a>
     </nav>
     <div class="top__act">
       <button class="iconbtn" id="themeBtn" type="button" aria-label="Rang mavzusini almashtirish" title="Kun / tun">
@@ -391,6 +392,7 @@ form.contact{display:flex;flex-direction:column;gap:var(--s-3)}
     <a href="#maqolalar">Maqolalar <span>05</span></a>
     <a href="#loyiha">Loyiha haqida <span>06</span></a>
     <a href="/test">Tarix testi <span>07</span></a>
+    <a href="#premium">Premium <span>08</span></a>
   </nav>
 </div>
 
@@ -522,6 +524,171 @@ form.contact{display:flex;flex-direction:column;gap:var(--s-3)}
 
 <hr class="rule">
 
+<!-- ============ PREMIUM BLOK: BOSHLANDI ============ -->
+<style>
+#premium{--p-card:var(--card);--p-ink:var(--ink);--p-mute:var(--ink-2);--p-line:var(--line-2);--p-blue:var(--lapis);--p-soft:var(--paper-2);--p-ok:#2E7D4F;--p-bad:#B3402A;
+  font-family:inherit;color:var(--p-ink);padding:72px 20px;max-width:1100px;margin:0 auto;box-sizing:border-box}
+#premium *{box-sizing:border-box}
+#premium h2{font-size:clamp(28px,4vw,44px);font-weight:400;margin:0 0 8px;line-height:1.1}
+#premium h3{font-weight:400;font-size:24px;margin:0 0 10px}
+#premium .p-lead{color:var(--p-mute);max-width:58ch;line-height:1.6;margin:0 0 32px}
+#premium button,#premium input,#premium select{font:inherit;color:inherit}
+#premium .p-btn{background:var(--p-blue);color:var(--paper);border:0;border-radius:2px;padding:12px 22px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+#premium .p-btn:hover{background:var(--lapis-deep)}
+#premium .p-btn.ghost{background:none;color:var(--p-blue);border:1px solid var(--p-blue)}
+#premium .p-btn:focus-visible,#premium input:focus-visible,#premium select:focus-visible,#premium .p-opt:focus-visible{outline:2px solid var(--p-blue);outline-offset:2px}
+#premium .p-card{background:var(--p-card);border:1px solid var(--p-line);padding:28px}
+#premium .p-quiz{border-left:4px solid var(--p-blue);margin-bottom:56px;max-width:720px}
+#premium .p-prog{color:var(--p-mute);font-size:14px;margin:0 0 12px}
+#premium .p-q{font-size:22px;line-height:1.35;margin:0 0 16px}
+#premium .p-opts{display:grid;gap:8px}
+#premium .p-opt{text-align:left;background:transparent;border:1px solid var(--p-line);padding:12px 14px;min-height:44px;cursor:pointer;border-radius:2px}
+#premium .p-opt:hover:not(:disabled){border-color:var(--p-blue);background:var(--p-soft)}
+#premium .p-opt.ok{border-color:var(--p-ok);background:rgba(46,125,79,.16)}
+#premium .p-opt.bad{border-color:var(--p-bad);background:rgba(179,64,42,.16)}
+#premium .p-exp{margin:14px 0 0;line-height:1.6;color:var(--p-mute)}
+#premium .p-score{font-size:56px;color:var(--p-blue);line-height:1;margin:0 0 8px}
+#premium .p-author{display:flex;gap:24px;align-items:center;margin-bottom:56px;max-width:720px}
+#premium .p-author img{width:140px;height:185px;object-fit:cover;border:1px solid var(--p-line);flex:none}
+#premium .p-author p{margin:0 0 10px;line-height:1.65}
+@media (max-width:560px){#premium .p-author{flex-direction:column;align-items:flex-start}}
+#premium .p-plans{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:24px 0 40px}
+#premium .p-plan.main{border:2px solid var(--p-blue)}
+#premium .p-price{font-size:40px;color:var(--p-blue);margin:6px 0}
+#premium .p-price small{font-size:16px;color:var(--p-mute)}
+#premium ul{padding-left:20px;line-height:1.8;margin:12px 0 0}
+#premium .p-form{display:grid;gap:14px;max-width:480px}
+#premium label{display:grid;gap:6px;font-size:15px}
+#premium input,#premium select{padding:11px 12px;border:1px solid var(--p-line);background:var(--paper);border-radius:2px;min-height:44px}
+#premium .p-note{color:var(--p-mute);font-size:14px;line-height:1.6;margin:12px 0 0}
+#premium .p-tg{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;margin-top:40px;padding:22px 28px;border:1px solid var(--p-line);background:var(--p-soft)}
+@media (max-width:760px){#premium{padding:48px 16px}#premium .p-plans{grid-template-columns:1fr}}
+</style>
+
+<section id="premium" aria-labelledby="premium-h">
+  <h2 id="premium-h">Abituriyent uchun tarix testlari</h2>
+  <p class="p-lead">Avval o‘zingizni sinab ko‘ring. Natijaga qarab, qaysi mavzu zaif ekanini ko‘rasiz.</p>
+
+  <div class="p-card p-quiz" id="p-quiz" aria-live="polite"></div>
+
+  <div class="p-author">
+    <img src="rasmim.jpg" alt="Azizbek Obilov" width="140" height="185">
+    <div>
+      <h3 style="margin:0 0 8px">Muallif: Azizbek Obilov</h3>
+      <p>Navoiy davlat universiteti 3-kurs talabasi. Tarix fanidan milliy sertifikat egasi: 91.1 ball (2023-yil).</p>
+      <p>Savollar darslik va manbalar asosida tuziladi. Xato topsangiz yozing, tuzataman.</p>
+      <a class="p-btn ghost" href="https://t.me/Obilov06" target="_blank" rel="noopener">Muallifga yozish</a>
+    </div>
+  </div>
+
+  <h2 id="p-offer" style="font-size:clamp(24px,3vw,34px)">Premium: tizimli tayyorlov</h2>
+  <p class="p-lead">Birinchi to‘lovchilarga maxsus narx. To‘lovdan keyin kirish ma’lumotlari Telegramda yuboriladi.</p>
+
+  <div class="p-plans">
+    <div class="p-card p-plan">
+      <h3>Bepul</h3>
+      <div class="p-price">0 <small>so‘m</small></div>
+      <ul><li>Sayt: xronologiya, xarita, shaxslar</li><li>Kunlik «Bugun tarixda»</li><li>Namuna test (yuqorida)</li></ul>
+    </div>
+    <div class="p-card p-plan main">
+      <h3>Premium</h3>
+      <div class="p-price"><span id="p-price"></span> <small>so‘m / oy</small></div>
+      <p class="p-note" style="margin:0" id="p-old"></p>
+      <ul id="p-items"></ul>
+    </div>
+  </div>
+
+  <form class="p-card p-form" id="p-form">
+    <h3>Joy band qilish</h3>
+    <label>Ismingiz<input name="n" required autocomplete="given-name"></label>
+    <label>Telegram yoki telefon<input name="c" required autocomplete="tel"></label>
+    <label>Tayyorlanayotgan yo‘nalish
+      <select name="t"><option>Abituriyent</option><option>Talaba</option><option>O‘qituvchi</option><option>Boshqa</option></select>
+    </label>
+    <button class="p-btn" type="submit">Telegramda band qilish</button>
+    <p class="p-note" id="p-guar"></p>
+  </form>
+
+  <div class="p-tg">
+    <div><h3 style="margin:0 0 4px">Har kuni bitta voqea va bitta test</h3><span style="color:var(--p-mute)">Bepul Telegram kanalga qo‘shiling.</span></div>
+    <a class="p-btn ghost" id="p-chan" target="_blank" rel="noopener">Kanalga qo‘shilish</a>
+  </div>
+</section>
+
+<script>
+(function () {
+  // ===== SOZLAMALAR: shularni o'zingiznikiga almashtiring =====
+  var CONFIG = {
+    telegramUser: "Obilov06",  // aloqa uchun (@ siz)
+    channelUser: "obilovaziz",   // bepul kanal (@ siz)
+    price: "50 000",
+    founderPrice: "25 000",                    // birinchi 10 a'zoga
+    guarantee: "Yoqmasa, to‘lovingiz qaytariladi (dastlabki 7 kun ichida yozing).",
+    // FAQAT haqiqatan berishingiz mumkin bo'lgan narsalarni yozing:
+    items: [
+      "30 ta savol bilan boshlanadi: Temuriylar, Navoiy va Bobur, xonliklar, XX asr",
+      "Har bir javobga izoh va saytdagi sahifaga havola",
+      "Har hafta yangi savollar qo‘shiladi",
+      "Test oxirida xatolar daftari: nimani takrorlash kerakligi"
+    ]
+  };
+
+  var Q = [
+    ["Alisher Navoiy qaysi yilda tug‘ilgan?", ["1394", "1441", "1483", "1336"], 1, "Navoiy 1441-yilda Hirotda tug‘ilgan."],
+    ["Zahiriddin Muhammad Bobur qaysi shaharda tug‘ilgan?", ["Samarqand", "Buxoro", "Andijon", "Xiva"], 2, "Bobur 1483-yilda Andijonda tug‘ilgan."],
+    ["Amir Temur Anqara yaqinida Boyazid Yildirimni qaysi yilda mag‘lub etdi?", ["1370", "1402", "1405", "1441"], 1, "Anqara jangi 1402-yilda bo‘lgan."],
+    ["Mirzo Ulug‘bekning «Ziji Ko‘ragoniy» katalogida nechta yulduz bor?", ["365", "700", "2750", "1018"], 3, "Katalogda 1018 ta yulduz ko‘rsatilgan."],
+    ["Ichan qal’a O‘zbekistondagi birinchi UNESCO obidasi bo‘lgan yil:", ["1990", "1976", "1991", "2001"], 0, "Ichan qal’a 1990-yilda ro‘yxatga kiritilgan."],
+    ["O‘zbekiston Respublikasi Konstitutsiyasi qachon qabul qilingan?", ["1989-yil 21-oktyabr", "1991-yil 18-noyabr", "1994-yil 1-iyul", "1992-yil 8-dekabr"], 3, "Konstitutsiya 1992-yil 8-dekabrda qabul qilingan."]
+  ];
+  var i = 0, score = 0, box = document.getElementById("p-quiz");
+  function esc(s) { var d = document.createElement("div"); d.textContent = s; return d.innerHTML; }
+
+  function show() {
+    if (i >= Q.length) {
+      var msg = score >= 5 ? "Yaxshi tayyorgarlik. Premium sizga murakkab savollarda yordam beradi." :
+                score >= 3 ? "Asos bor, lekin bo‘shliqlar ko‘rinadi. Mavzular bo‘yicha takrorlash foyda beradi." :
+                             "Hali boshlanish. Tizimli tayyorlov aynan shu uchun.";
+      box.innerHTML = '<p class="p-score">' + score + "/" + Q.length + "</p><p style=\"line-height:1.6\">" + msg + '</p><p><a class="p-btn" href="#p-offer">Premium haqida</a> <button class="p-btn ghost" id="p-again">Qayta yechish</button></p>';
+      document.getElementById("p-again").onclick = function () { i = 0; score = 0; show(); };
+      return;
+    }
+    var q = Q[i], h = '<p class="p-prog">' + (i + 1) + " / " + Q.length + '</p><p class="p-q">' + esc(q[0]) + '</p><div class="p-opts">';
+    q[1].forEach(function (o, k) { h += '<button class="p-opt" data-k="' + k + '">' + esc(o) + "</button>"; });
+    box.innerHTML = h + "</div>";
+    box.querySelectorAll(".p-opt").forEach(function (b) {
+      b.onclick = function () {
+        var k = +b.dataset.k, ok = k === q[2];
+        if (ok) score++;
+        box.querySelectorAll(".p-opt").forEach(function (x, n) { x.disabled = true; if (n === q[2]) x.classList.add("ok"); else if (x === b) x.classList.add("bad"); });
+        var last = i === Q.length - 1;
+        box.insertAdjacentHTML("beforeend", '<p class="p-exp">' + (ok ? "To‘g‘ri. " : "Noto‘g‘ri. ") + esc(q[3]) + '</p><p><button class="p-btn" id="p-next">' + (last ? "Natijani ko‘rish" : "Keyingi savol") + "</button></p>");
+        var nx = document.getElementById("p-next"); nx.focus();
+        nx.onclick = function () { i++; show(); };
+      };
+    });
+  }
+
+  // narx va tarif
+  document.getElementById("p-price").textContent = CONFIG.founderPrice || CONFIG.price;
+  if (CONFIG.founderPrice) document.getElementById("p-old").textContent = "Birinchi 10 a’zoga. Keyin " + CONFIG.price + " so‘m.";
+  document.getElementById("p-items").innerHTML = CONFIG.items.map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("");
+  document.getElementById("p-guar").textContent = CONFIG.guarantee + " To‘lov Click yoki karta orqali, rekvizitlar Telegramda yuboriladi.";
+  document.getElementById("p-chan").href = "https://t.me/" + CONFIG.channelUser;
+
+  // band qilish -> Telegram
+  document.getElementById("p-form").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var f = e.target;
+    var text = "Salom! Turon xotirasi Premium uchun joy band qilmoqchiman.\nIsm: " + f.n.value + "\nAloqa: " + f.c.value + "\nYo‘nalish: " + f.t.value + "\nBall (namuna test): " + score + "/" + Q.length;
+    window.open("https://t.me/" + CONFIG.telegramUser + "?text=" + encodeURIComponent(text), "_blank", "noopener");
+  });
+
+  show();
+})();
+</script>
+<!-- ============ PREMIUM BLOK: TUGADI ============ -->
+
 <section class="sec" id="loyiha">
   <div class="wrap about">
     <div>
@@ -562,7 +729,7 @@ form.contact{display:flex;flex-direction:column;gap:var(--s-3)}
         <p style="margin-top:.8rem;color:var(--ink-2);font-size:.92rem;max-width:36ch">Markaziy Osiyo tarixining raqamli muzeyi. O‘quvchi, talaba va tarix ixlosmandlari uchun.</p>
       </div>
       <div><h4>Bo‘limlar</h4><ul><li><a href="#xronologiya">Xronologiya</a></li><li><a href="#xarita">Xarita</a></li><li><a href="#shaxslar">Shaxslar</a></li></ul></div>
-      <div><h4>O‘qish</h4><ul><li><a href="#obidalar">Obidalar albomi</a></li><li><a href="#maqolalar">Maqolalar</a></li><li><a href="/test">Tarix testi</a></li><li><a href="/bugun">Bugun tarixda</a></li><li><a href="/lugat">Atamalar lug‘ati</a></li><li><a href="/katalog">Barcha sahifalar</a></li><li><a href="#loyiha">Manbalar</a></li></ul></div>
+      <div><h4>O‘qish</h4><ul><li><a href="#obidalar">Obidalar albomi</a></li><li><a href="#maqolalar">Maqolalar</a></li><li><a href="/test">Tarix testi</a></li><li><a href="#premium">Premium</a></li><li><a href="/bugun">Bugun tarixda</a></li><li><a href="/lugat">Atamalar lug‘ati</a></li><li><a href="/katalog">Barcha sahifalar</a></li><li><a href="#loyiha">Manbalar</a></li></ul></div>
       <div><h4>Mavzular</h4><ul><li><a href="/amir-temur">Amir Temur</a></li><li><a href="/ulugbek">Mirzo Ulug‘bek</a></li><li><a href="/alisher-navoiy">Alisher Navoiy</a></li><li><a href="/registon">Registon maydoni</a></li><li><a href="/ichan-qala">Ichan qal’a</a></li></ul></div>
       <div><h4>Tashqi manbalar</h4><ul><li><a href="https://whc.unesco.org/en/statesparties/uz" target="_blank" rel="noopener">UNESCO: O‘zbekiston</a></li><li><a href="https://uz.wikipedia.org/wiki/O%CA%BBzbekiston_tarixi" target="_blank" rel="noopener">Vikipediya</a></li><li><a href="https://www.natlib.uz" target="_blank" rel="noopener">Milliy kutubxona</a></li></ul></div>
     </div>
@@ -1061,7 +1228,7 @@ const TICKER = [["mil. avv. 530", "To‘maris g‘alabasi"], ["mil. avv. 329", "
 /* ===== SOZLAMALAR (sayt egasi to'ldiradi) ===== */
 const CONFIG = {
   email: "",          // masalan: "muallif@misol.uz"
-  telegram: "",       // masalan: "@turon_xotirasi"
+  telegram: "@Obilov06",
   formEndpoint: ""    // masalan: "https://formspree.io/f/xxxxxxx" — o'z xostingingizda xabarlarni haqiqatan yuborish uchun
 };
 
