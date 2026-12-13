@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bugun tarixda — Turon xotirasi (namuna)</title>
+<style>
+  /* Faqat namuna sahifa uchun. Saytingizga qo'shganda bu blokni olib tashlang. */
+  body{margin:0;background:#ECE6DA;color:#2a2118;font-family:Georgia,"Times New Roman",serif}
+</style>
+</head>
+<body>
+
+<!-- ============ BUGUN TARIXDA: BOSHLANDI (shu joydan ===) ============ -->
+<style>
+#bugun{--bt-paper:#ECE6DA;--bt-card:#F6F2E9;--bt-ink:#2a2118;--bt-mute:#6f6455;--bt-line:#cfc4b0;--bt-blue:#1d4e6b;--bt-blue-soft:#d7e2e6;
+  font-family:inherit;color:var(--bt-ink);padding:72px 20px;max-width:1100px;margin:0 auto;box-sizing:border-box}
+#bugun *{box-sizing:border-box}
+#bugun h2{font-size:clamp(28px,4vw,44px);font-weight:400;margin:0 0 8px;line-height:1.1}
+#bugun .bt-lead{color:var(--bt-mute);margin:0 0 32px;max-width:56ch;line-height:1.6}
+#bugun .bt-grid{display:grid;grid-template-columns:minmax(260px,340px) 1fr;gap:32px;align-items:start}
+#bugun button,#bugun select{font:inherit;color:inherit}
+#bugun .bt-btn{background:none;border:1px solid var(--bt-line);border-radius:2px;padding:8px 14px;cursor:pointer;min-height:40px}
+#bugun .bt-btn:hover{border-color:var(--bt-blue);color:var(--bt-blue)}
+#bugun .bt-btn:focus-visible,#bugun .bt-day:focus-visible,#bugun select:focus-visible{outline:2px solid var(--bt-blue);outline-offset:2px}
+
+/* chap: sana va kalendar */
+#bugun .bt-date{display:flex;align-items:baseline;gap:14px;border-bottom:1px solid var(--bt-ink);padding-bottom:14px}
+#bugun .bt-num{font-size:clamp(84px,12vw,128px);line-height:.85;color:var(--bt-blue);font-variant-numeric:lining-nums}
+#bugun .bt-mon{font-size:22px;line-height:1.2}
+#bugun .bt-mon small{display:block;color:var(--bt-mute);font-size:14px;margin-top:4px}
+#bugun .bt-nav{display:flex;gap:8px;margin:16px 0}
+#bugun .bt-nav .bt-btn{flex:0 0 auto}
+#bugun .bt-nav .bt-today{margin-left:auto}
+#bugun .bt-cal-head{display:flex;align-items:center;justify-content:space-between;margin:20px 0 8px}
+#bugun .bt-cal-head strong{font-weight:400}
+#bugun .bt-cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+#bugun .bt-day{position:relative;aspect-ratio:1;background:none;border:1px solid transparent;cursor:pointer;border-radius:2px;font-size:15px}
+#bugun .bt-day:hover{background:var(--bt-blue-soft)}
+#bugun .bt-day.has::after{content:"";position:absolute;left:50%;bottom:5px;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:var(--bt-blue)}
+#bugun .bt-day.now{border-color:var(--bt-ink)}
+#bugun .bt-day.sel{background:var(--bt-blue);color:#fff}
+#bugun .bt-day.sel.has::after{background:#fff}
+#bugun .bt-legend{color:var(--bt-mute);font-size:13px;margin-top:10px}
+
+/* o'ng: voqealar */
+#bugun .bt-events{display:grid;gap:16px}
+#bugun .bt-card{background:var(--bt-card);border:1px solid var(--bt-line);padding:28px 28px 24px;border-left:4px solid var(--bt-blue)}
+#bugun .bt-year{font-size:clamp(40px,6vw,64px);line-height:1;color:var(--bt-blue);margin:0 0 6px}
+#bugun .bt-cat{color:var(--bt-mute);font-size:14px;margin:0 0 14px}
+#bugun .bt-card h3{font-size:clamp(22px,2.6vw,28px);font-weight:400;margin:0 0 10px;line-height:1.25}
+#bugun .bt-card p.bt-text{margin:0;line-height:1.7;max-width:62ch}
+#bugun .bt-ago{margin-top:14px;color:var(--bt-mute);font-size:14px}
+#bugun .bt-empty{background:var(--bt-card);border:1px dashed var(--bt-line);padding:28px}
+#bugun .bt-empty h3{margin:0 0 8px;font-weight:400;font-size:22px}
+#bugun .bt-empty p{margin:0 0 14px;line-height:1.6;color:var(--bt-mute)}
+#bugun .bt-foot{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;color:var(--bt-mute);font-size:14px}
+#bugun .bt-toast{min-height:20px}
+
+@media (max-width:760px){#bugun{padding:48px 16px}#bugun .bt-grid{grid-template-columns:1fr}}
+</style>
+
+<section id="bugun" aria-labelledby="bugun-h">
+  <h2 id="bugun-h">Bugun tarixda</h2>
+  <p class="bt-lead">Har kuni shu sanada Turon zaminida nima bo‘lgan? Sanani tanlang yoki ertaga qaytib keling — yangi voqea kutadi.</p>
+
+  <div class="bt-grid">
+    <div>
+      <div class="bt-date">
+        <div class="bt-num" id="bt-num" aria-hidden="true"></div>
+        <div class="bt-mon"><span id="bt-month"></span><small id="bt-streak"></small></div>
+      </div>
+      <div class="bt-nav">
+        <button class="bt-btn" id="bt-prev" aria-label="Oldingi kun">‹ Kecha</button>
+        <button class="bt-btn" id="bt-next" aria-label="Keyingi kun">Ertaga ›</button>
+        <button class="bt-btn bt-today" id="bt-today">Bugun</button>
+      </div>
+      <div class="bt-cal-head">
+        <button class="bt-btn" id="bt-mprev" aria-label="Oldingi oy">‹</button>
+        <strong id="bt-mlabel"></strong>
+        <button class="bt-btn" id="bt-mnext" aria-label="Keyingi oy">›</button>
+      </div>
+      <div class="bt-cal" id="bt-cal" role="group" aria-label="Oy kalendari"></div>
+      <p class="bt-legend">Nuqta — shu kuni tarixiy voqea bor.</p>
+    </div>
+
+    <div>
+      <div class="bt-events" id="bt-events" aria-live="polite"></div>
+      <div class="bt-foot" style="margin-top:16px">
+        <button class="bt-btn" id="bt-share">Ulashish</button>
+        <span class="bt-toast" id="bt-toast" role="status"></span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+(function () {
+  // ---------- MA'LUMOTLAR ----------
+  // [oy, kun, yil (0 = an'ana), toifa, sarlavha, matn]
+  // Yangi voqea qo'shish uchun shu ro'yxatga bitta qator qo'shing.
+  var E = [
+    [1, 3, 1501, "Shaxs", "Alisher Navoiy vafot etdi", "Hirotda buyuk shoir va davlat arbobi olamdan o‘tdi. U turkiy tilni yuksak adabiyot tiliga aylantirgan siymo sifatida xotirlanadi."],
+    [2, 9, 1441, "Shaxs", "Alisher Navoiy tug‘ildi", "Hirotda dunyoga kelgan Navoiy keyinchalik «Xamsa» va «Muhokamat ul-lug‘atayn» kabi asarlarni yaratdi."],
+    [2, 14, 1483, "Shaxs", "Zahiriddin Muhammad Bobur tug‘ildi", "Andijonda tug‘ilgan Bobur Farg‘ona taxtidan Hindistondagi Boburiylar davlatigacha yo‘l bosdi va «Boburnoma»ni yozdi."],
+    [2, 18, 1405, "Davlat", "Amir Temur vafot etdi", "Xitoy yurishi chog‘ida Otrorda vafot etdi. Jasadi Samarqanddagi Go‘ri Amir maqbarasiga qo‘yildi."],
+    [3, 21, 0, "An’ana", "Navro‘z — bahor bayrami", "Bahorning kelishi, tabiat uyg‘onishi bayrami Markaziy Osiyoda ming yillar davomida nishonlanadi. Bugun O‘zbekistonda rasmiy bayram."],
+    [3, 22, 1394, "Shaxs", "Mirzo Ulug‘bek tug‘ildi", "Sultoniya shahrida tug‘ilgan Temuriy hukmdor va olim keyinchalik Samarqandda rasadxona qurdirdi."],
+    [4, 9, 1336, "Shaxs", "Amir Temur tug‘ildi", "Kesh (Shahrisabz) yaqinida tug‘ilgan Temur Movarounnahrda markazlashgan saltanat asos soldi. Bu an’anaviy sana."],
+    [4, 10, 1894, "Adabiyot", "Abdulla Qodiriy tug‘ildi", "Toshkentda tug‘ilgan yozuvchi o‘zbek romanchiligi asoschisi, «O‘tkan kunlar» muallifi."],
+    [7, 1, 1994, "Davlat", "So‘m yagona to‘lov vositasiga aylandi", "Mustaqillikdan keyin joriy etilgan milliy valyuta — so‘m — O‘zbekistonda yagona qonuniy to‘lov vositasi bo‘ldi."],
+    [7, 2, 1992, "Davlat", "Davlat gerbi qabul qilindi", "O‘zbekiston Respublikasi Davlat gerbi tasdiqlandi."],
+    [7, 20, 1402, "Jang", "Anqara jangi", "Amir Temur qo‘shini Anqara yaqinida Usmonli sultoni Boyazid Yildirim qo‘shinini mag‘lub etdi."],
+    [9, 1, 1991, "Davlat", "Mustaqillik e’lon qilindi", "O‘zbekiston Respublikasi davlat mustaqilligini e’lon qildi. Shu kun har yili Mustaqillik kuni sifatida nishonlanadi."],
+    [10, 21, 1989, "Til", "O‘zbek tiliga davlat tili maqomi berildi", "1989-yilgi qonun o‘zbek tilini davlat tili deb belgiladi. Shu kun Til kuni sifatida nishonlanadi."],
+    [10, 27, 1449, "Shaxs", "Mirzo Ulug‘bek o‘ldirildi", "Samarqand yaqinida fitna qurboni bo‘ldi. Uning ilmiy merosi — «Ziji Ko‘ragoniy» — bugun ham dunyo olimlarini o‘ziga jalb etadi."],
+    [10, 27, 1924, "Davlat", "O‘zbekiston SSR tuzildi", "Markaziy Osiyoda milliy-hududiy chegaralanish natijasida O‘zbekiston Sovet Sotsialistik Respublikasi tashkil etildi."],
+    [11, 18, 1991, "Davlat", "Davlat bayrog‘i qabul qilindi", "Mustaqil O‘zbekistonning davlat bayrog‘i tasdiqlandi."],
+    [12, 8, 1992, "Davlat", "Konstitutsiya qabul qilindi", "O‘zbekiston Respublikasining Konstitutsiyasi qabul qilindi. Shu kun Konstitutsiya kuni sifatida nishonlanadi."],
+    [12, 10, 1992, "Davlat", "Davlat madhiyasi qabul qilindi", "«O‘zbekiston Respublikasining Davlat madhiyasi» tasdiqlandi."],
+    [12, 26, 1530, "Shaxs", "Zahiriddin Muhammad Bobur vafot etdi", "Boburiylar saltanati asoschisi Agrada vafot etdi. U o‘z xotiralari — «Boburnoma» bilan jahon adabiyotida qoldi."],
+    [12, 29, 1991, "Davlat", "Mustaqillik referendumi", "Referendumda ovoz berganlarning mutlaq ko‘pchiligi O‘zbekiston mustaqilligini qo‘llab-quvvatladi."]
+  ];
+  var MONTHS = ["yanvar","fevral","mart","aprel","may","iyun","iyul","avgust","sentabr","oktyabr","noyabr","dekabr"];
+  var DOW = ["Du","Se","Ch","Pa","Ju","Sh","Ya"];
+
+  // ---------- YORDAMCHI ----------
+  var $ = function (id) { return document.getElementById(id); };
+  var now = new Date();
+  var today = { m: now.getMonth() + 1, d: now.getDate() };
+  var sel = { m: today.m, d: today.d };
+  var view = { m: today.m };
+
+  function daysIn(m) { return new Date(2024, m, 0).getDate(); } // 2024 — kabisa yil, 29-fevral ham ko'rinadi
+  function eventsOn(m, d) { return E.filter(function (e) { return e[0] === m && e[1] === d; }); }
+  function shift(s, n) { var t = new Date(2024, s.m - 1, s.d + n); return { m: t.getMonth() + 1, d: t.getDate() }; }
+  function nearest(s) {
+    for (var i = 1; i <= 366; i++) { var t = shift(s, i); var ev = eventsOn(t.m, t.d); if (ev.length) return { date: t, ev: ev[0], days: i }; }
+    return null;
+  }
+  function plural(n) { return n + " kun"; }
+  function yearsAgo(y) { return y ? (now.getFullYear() - y) + " yil avval" : ""; }
+
+  // ---------- KETMA-KET KUNLAR (qaytib kelish sababi) ----------
+  function streak() {
+    try {
+      var k = function (d) { return d.getFullYear() + "-" + (d.getMonth() + 1) + "-" + d.getDate(); };
+      var last = localStorage.getItem("bt_last"), n = parseInt(localStorage.getItem("bt_streak") || "0", 10) || 0;
+      var y = new Date(now); y.setDate(y.getDate() - 1);
+      if (last !== k(now)) { n = (last === k(y)) ? n + 1 : 1; localStorage.setItem("bt_last", k(now)); localStorage.setItem("bt_streak", String(n)); }
+      return n;
+    } catch (e) { return 0; }
+  }
+  var streakN = streak();
+
+  // ---------- CHIZISH ----------
+  function render() {
+    $("bt-num").textContent = sel.d;
+    $("bt-month").textContent = MONTHS[sel.m - 1];
+    $("bt-streak").textContent = streakN > 1 ? "Ketma-ket " + streakN + "-kun siz bilan" : "";
+    $("bt-mlabel").textContent = MONTHS[view.m - 1];
+
+    // kalendar
+    var cal = $("bt-cal"), h = "";
+    DOW.forEach(function (w) { h += '<div style="text-align:center;font-size:12px;color:var(--bt-mute)">' + w + "</div>"; });
+    var first = new Date(2024, view.m - 1, 1).getDay(); // 0=yakshanba
+    var offset = (first + 6) % 7; // dushanbadan boshlash
+    for (var i = 0; i < offset; i++) h += "<span></span>";
+    for (var d = 1; d <= daysIn(view.m); d++) {
+      var cls = "bt-day" + (eventsOn(view.m, d).length ? " has" : "") + (view.m === today.m && d === today.d ? " now" : "") + (view.m === sel.m && d === sel.d ? " sel" : "");
+      h += '<button class="' + cls + '" data-d="' + d + '" aria-label="' + d + "-" + MONTHS[view.m - 1] + '"' + (cls.indexOf("sel") > -1 ? ' aria-current="date"' : "") + ">" + d + "</button>";
+    }
+    cal.innerHTML = h;
+
+    // voqealar
+    var ev = eventsOn(sel.m, sel.d), out = "";
+    if (ev.length) {
+      ev.forEach(function (e) {
+        out += '<article class="bt-card"><p class="bt-year">' + (e[2] || "An’ana") + '</p><p class="bt-cat">' + e[3] + "</p><h3>" + e[4] + '</h3><p class="bt-text">' + e[5] + "</p>" +
+          (e[2] ? '<p class="bt-ago">' + yearsAgo(e[2]) + "</p>" : "") + "</article>";
+      });
+    } else {
+      var n = nearest(sel);
+      out = '<div class="bt-empty"><h3>Bu sanada yozuvga olingan voqea yo‘q</h3>' +
+        (n ? "<p>Eng yaqin voqea — " + n.date.d + "-" + MONTHS[n.date.m - 1] + " (" + plural(n.days) + " keyin): " + n.ev[4] + ".</p>" +
+          '<button class="bt-btn" id="bt-jump">Shu kunga o‘tish</button>' : "") + "</div>";
+    }
+    $("bt-events").innerHTML = out;
+    var j = $("bt-jump");
+    if (j) j.onclick = function () { var n2 = nearest(sel); sel = n2.date; view.m = sel.m; render(); };
+  }
+
+  // ---------- HODISALAR ----------
+  $("bt-cal").addEventListener("click", function (e) {
+    var b = e.target.closest(".bt-day"); if (!b) return;
+    sel = { m: view.m, d: +b.dataset.d }; render();
+    var f = document.querySelector('#bt-cal .bt-day.sel'); if (f) f.focus();
+  });
+  $("bt-prev").onclick = function () { sel = shift(sel, -1); view.m = sel.m; render(); };
+  $("bt-next").onclick = function () { sel = shift(sel, 1); view.m = sel.m; render(); };
+  $("bt-today").onclick = function () { sel = { m: today.m, d: today.d }; view.m = today.m; render(); };
+  $("bt-mprev").onclick = function () { view.m = view.m === 1 ? 12 : view.m - 1; render(); };
+  $("bt-mnext").onclick = function () { view.m = view.m === 12 ? 1 : view.m + 1; render(); };
+  $("bt-share").onclick = function () {
+    var ev = eventsOn(sel.m, sel.d)[0];
+    var text = sel.d + "-" + MONTHS[sel.m - 1] + (ev ? (ev[2] ? ", " + ev[2] + "-yil" : "") + ": " + ev[4] : " — Bugun tarixda");
+    var url = location.href.split("#")[0] + "#bugun";
+    var toast = function (s) { $("bt-toast").textContent = s; setTimeout(function () { $("bt-toast").textContent = ""; }, 2500); };
+    if (navigator.share) { navigator.share({ title: "Turon xotirasi", text: text, url: url }).catch(function () {}); }
+    else if (navigator.clipboard) { navigator.clipboard.writeText(text + " — " + url).then(function () { toast("Havola nusxalandi"); }, function () { toast("Nusxalab bo‘lmadi"); }); }
+    else { toast("Brauzer ulashishni qo‘llamaydi"); }
+  };
+
+  render();
+})();
+</script>
+<!-- ============ BUGUN TARIXDA: TUGADI ============ -->
+
+</body>
+</html>
