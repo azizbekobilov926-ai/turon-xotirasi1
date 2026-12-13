@@ -349,6 +349,7 @@ form.contact{display:flex;flex-direction:column;gap:var(--s-3)}
 .rv.pre{transform:translateY(24px);opacity:.001}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv.pre{transform:none;opacity:1}}
 </style>
+<link rel="stylesheet" href="/bugun.css">
 </head><body>
 
 <header class="top" id="top">
@@ -428,10 +429,41 @@ form.contact{display:flex;flex-direction:column;gap:var(--s-3)}
   <div class="fact"><strong class="mono">1990</strong><span>yil — Ichan qal’a O‘zbekistondagi birinchi UNESCO obidasi bo‘ldi</span></div>
 </div></div>
 
-<div class="wrap"><div class="dyk" id="bugun">
-  <div><span class="eyebrow" id="bugunTitle">Bugun tarixda</span><p id="bugunText"></p></div>
-  <a class="btn" href="/bugun">Butun taqvim</a>
-</div></div>
+<div class="wrap">
+<section id="bugun" aria-labelledby="bugun-h">
+  <h2 id="bugun-h">Bugun tarixda</h2>
+  <p class="bt-lead">Har kuni shu sanada Turon zaminida nima bo‘lgan? Sanani tanlang yoki ertaga qaytib keling — yangi voqea kutadi.</p>
+
+  <div class="bt-grid">
+    <div>
+      <div class="bt-date">
+        <div class="bt-num" id="bt-num" aria-hidden="true"></div>
+        <div class="bt-mon"><span id="bt-month"></span><small id="bt-streak"></small></div>
+      </div>
+      <div class="bt-nav">
+        <button class="bt-btn" id="bt-prev" aria-label="Oldingi kun">‹ Kecha</button>
+        <button class="bt-btn" id="bt-next" aria-label="Keyingi kun">Ertaga ›</button>
+        <button class="bt-btn bt-today" id="bt-today">Bugun</button>
+      </div>
+      <div class="bt-cal-head">
+        <button class="bt-btn" id="bt-mprev" aria-label="Oldingi oy">‹</button>
+        <strong id="bt-mlabel"></strong>
+        <button class="bt-btn" id="bt-mnext" aria-label="Keyingi oy">›</button>
+      </div>
+      <div class="bt-cal" id="bt-cal" role="group" aria-label="Oy kalendari"></div>
+      <p class="bt-legend">Nuqta — shu kuni tarixiy voqea bor.</p>
+    </div>
+
+    <div>
+      <div class="bt-events" id="bt-events" aria-live="polite"></div>
+      <div class="bt-foot" style="margin-top:16px">
+        <button class="bt-btn" id="bt-share">Ulashish</button>
+        <span class="bt-toast" id="bt-toast" role="status"></span>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
 
 <section class="sec" id="xronologiya">
   <div class="wrap">

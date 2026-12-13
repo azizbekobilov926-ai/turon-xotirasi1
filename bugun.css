@@ -1,0 +1,49 @@
+/* Bugun tarixda bloki */
+#bugun{--bt-card:var(--card);--bt-ink:var(--ink);--bt-mute:var(--ink-2);--bt-line:var(--line-2);--bt-blue:var(--lapis);--bt-blue-soft:var(--paper-2);
+  color:var(--bt-ink);padding-block:64px;box-sizing:border-box;scroll-margin-top:72px}
+#bugun *{box-sizing:border-box}
+#bugun h2{font-size:clamp(28px,4vw,44px);font-weight:400;margin:0 0 8px;line-height:1.1}
+#bugun .bt-lead{color:var(--bt-mute);margin:0 0 32px;max-width:56ch;line-height:1.6}
+#bugun .bt-grid{display:grid;grid-template-columns:minmax(260px,340px) 1fr;gap:32px;align-items:start}
+#bugun button,#bugun select{font:inherit;color:inherit}
+#bugun .bt-btn{background:none;border:1px solid var(--bt-line);border-radius:2px;padding:8px 14px;cursor:pointer;min-height:40px}
+#bugun .bt-btn:hover{border-color:var(--bt-blue);color:var(--bt-blue)}
+#bugun .bt-btn:focus-visible,#bugun .bt-day:focus-visible,#bugun select:focus-visible{outline:2px solid var(--bt-blue);outline-offset:2px}
+
+/* chap: sana va kalendar */
+#bugun .bt-date{display:flex;align-items:baseline;gap:14px;border-bottom:1px solid var(--bt-ink);padding-bottom:14px}
+#bugun .bt-num{font-size:clamp(84px,12vw,128px);line-height:.85;color:var(--bt-blue);font-variant-numeric:lining-nums}
+#bugun .bt-mon{font-size:22px;line-height:1.2}
+#bugun .bt-mon small{display:block;color:var(--bt-mute);font-size:14px;margin-top:4px}
+#bugun .bt-nav{display:flex;gap:8px;margin:16px 0}
+#bugun .bt-nav .bt-btn{flex:0 0 auto}
+#bugun .bt-nav .bt-today{margin-left:auto}
+#bugun .bt-cal-head{display:flex;align-items:center;justify-content:space-between;margin:20px 0 8px}
+#bugun .bt-cal-head strong{font-weight:400}
+#bugun .bt-cal{display:grid;grid-template-columns:repeat(7,1fr);gap:4px}
+#bugun .bt-day{position:relative;aspect-ratio:1;background:none;border:1px solid transparent;cursor:pointer;border-radius:2px;font-size:15px}
+#bugun .bt-day:hover{background:var(--bt-blue-soft)}
+#bugun .bt-day.has::after{content:"";position:absolute;left:50%;bottom:5px;width:5px;height:5px;margin-left:-2.5px;border-radius:50%;background:var(--bt-blue)}
+#bugun .bt-day.now{border-color:var(--bt-ink)}
+#bugun .bt-day.sel{background:var(--bt-blue);color:var(--paper)}
+#bugun .bt-day.sel.has::after{background:var(--paper)}
+#bugun .bt-legend{color:var(--bt-mute);font-size:13px;margin-top:10px}
+
+/* o'ng: voqealar */
+#bugun .bt-events{display:grid;gap:16px}
+#bugun .bt-card{background:var(--bt-card);border:1px solid var(--bt-line);padding:28px 28px 24px;border-left:4px solid var(--bt-blue)}
+#bugun .bt-year{font-size:clamp(40px,6vw,64px);line-height:1;color:var(--bt-blue);margin:0 0 6px}
+#bugun .bt-cat{color:var(--bt-mute);font-size:14px;margin:0 0 14px}
+#bugun .bt-card h3{font-size:clamp(22px,2.6vw,28px);font-weight:400;margin:0 0 10px;line-height:1.25}
+#bugun .bt-card p.bt-text{margin:0;line-height:1.7;max-width:62ch}
+#bugun .bt-ago{margin-top:14px;color:var(--bt-mute);font-size:14px}
+#bugun .bt-empty{background:var(--bt-card);border:1px dashed var(--bt-line);padding:28px}
+#bugun .bt-empty h3{margin:0 0 8px;font-weight:400;font-size:22px}
+#bugun .bt-empty p{margin:0 0 14px;line-height:1.6;color:var(--bt-mute)}
+#bugun .bt-foot{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;color:var(--bt-mute);font-size:14px}
+#bugun .bt-toast{min-height:20px}
+
+@media (max-width:760px){#bugun{padding-block:48px}#bugun .bt-grid{grid-template-columns:1fr}}
+#bugun .bt-num,#bugun .bt-year,#bugun .bt-card h3{font-family:var(--f-display)}
+#bugun .bt-more{display:inline-block;margin-top:14px;color:var(--bt-blue)}
+#bugun h2{font-family:var(--f-display)}

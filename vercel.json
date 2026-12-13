@@ -48,5 +48,12 @@
       "source": "/katalog",
       "destination": "/katalog.html"
     }
+  ],
+  "redirects": [
+    {
+      "source": "/bugun-tarixda.html",
+      "destination": "/bugun",
+      "permanent": false
+    }
   ]
 }
