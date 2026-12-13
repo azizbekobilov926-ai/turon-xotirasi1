@@ -23,6 +23,37 @@
     {
       "source": "/test",
       "destination": "/test.html"
+    },
+    {
+      "source": "/shaxs/:id",
+      "destination": "/shaxs/:id.html"
+    },
+    {
+      "source": "/obida/:id",
+      "destination": "/obida/:id.html"
+    },
+    {
+      "source": "/maqola/:id",
+      "destination": "/maqola/:id.html"
+    },
+    {
+      "source": "/bugun",
+      "destination": "/bugun.html"
+    },
+    {
+      "source": "/lugat",
+      "destination": "/lugat.html"
+    },
+    {
+      "source": "/katalog",
+      "destination": "/katalog.html"
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/bugun-tarixda.html",
+      "destination": "/bugun",
+      "permanent": false
     }
   ]
 }

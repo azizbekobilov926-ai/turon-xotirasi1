@@ -349,6 +349,7 @@ form.contact{display:flex;flex-direction:column;gap:var(--s-3)}
 .rv.pre{transform:translateY(24px);opacity:.001}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.rv.pre{transform:none;opacity:1}}
 </style>
+<link rel="stylesheet" href="/bugun.css">
 </head><body>
 
 <header class="top" id="top">
@@ -365,6 +366,7 @@ form.contact{display:flex;flex-direction:column;gap:var(--s-3)}
       <a href="#maqolalar">Maqolalar</a>
       <a href="#loyiha">Loyiha haqida</a>
       <a href="/test">Test</a>
+      <a href="#premium">Premium</a>
     </nav>
     <div class="top__act">
       <button class="iconbtn" id="themeBtn" type="button" aria-label="Rang mavzusini almashtirish" title="Kun / tun">
@@ -391,6 +393,7 @@ form.contact{display:flex;flex-direction:column;gap:var(--s-3)}
     <a href="#maqolalar">Maqolalar <span>05</span></a>
     <a href="#loyiha">Loyiha haqida <span>06</span></a>
     <a href="/test">Tarix testi <span>07</span></a>
+    <a href="#premium">Premium <span>08</span></a>
   </nav>
 </div>
 
@@ -425,6 +428,42 @@ form.contact{display:flex;flex-direction:column;gap:var(--s-3)}
   <div class="fact"><strong class="mono">1018</strong><span>yulduz — Ulug‘bekning «Ziji Ko‘ragoniy» katalogida</span></div>
   <div class="fact"><strong class="mono">1990</strong><span>yil — Ichan qal’a O‘zbekistondagi birinchi UNESCO obidasi bo‘ldi</span></div>
 </div></div>
+
+<div class="wrap">
+<section id="bugun" aria-labelledby="bugun-h">
+  <h2 id="bugun-h">Bugun tarixda</h2>
+  <p class="bt-lead">Har kuni shu sanada Turon zaminida nima bo‘lgan? Sanani tanlang yoki ertaga qaytib keling — yangi voqea kutadi.</p>
+
+  <div class="bt-grid">
+    <div>
+      <div class="bt-date">
+        <div class="bt-num" id="bt-num" aria-hidden="true"></div>
+        <div class="bt-mon"><span id="bt-month"></span><small id="bt-streak"></small></div>
+      </div>
+      <div class="bt-nav">
+        <button class="bt-btn" id="bt-prev" aria-label="Oldingi kun">‹ Kecha</button>
+        <button class="bt-btn" id="bt-next" aria-label="Keyingi kun">Ertaga ›</button>
+        <button class="bt-btn bt-today" id="bt-today">Bugun</button>
+      </div>
+      <div class="bt-cal-head">
+        <button class="bt-btn" id="bt-mprev" aria-label="Oldingi oy">‹</button>
+        <strong id="bt-mlabel"></strong>
+        <button class="bt-btn" id="bt-mnext" aria-label="Keyingi oy">›</button>
+      </div>
+      <div class="bt-cal" id="bt-cal" role="group" aria-label="Oy kalendari"></div>
+      <p class="bt-legend">Nuqta — shu kuni tarixiy voqea bor.</p>
+    </div>
+
+    <div>
+      <div class="bt-events" id="bt-events" aria-live="polite"></div>
+      <div class="bt-foot" style="margin-top:16px">
+        <button class="bt-btn" id="bt-share">Ulashish</button>
+        <span class="bt-toast" id="bt-toast" role="status"></span>
+      </div>
+    </div>
+  </div>
+</section>
+</div>
 
 <section class="sec" id="xronologiya">
   <div class="wrap">
@@ -517,6 +556,171 @@ form.contact{display:flex;flex-direction:column;gap:var(--s-3)}
 
 <hr class="rule">
 
+<!-- ============ PREMIUM BLOK: BOSHLANDI ============ -->
+<style>
+#premium{--p-card:var(--card);--p-ink:var(--ink);--p-mute:var(--ink-2);--p-line:var(--line-2);--p-blue:var(--lapis);--p-soft:var(--paper-2);--p-ok:#2E7D4F;--p-bad:#B3402A;
+  font-family:inherit;color:var(--p-ink);padding:72px 20px;max-width:1100px;margin:0 auto;box-sizing:border-box}
+#premium *{box-sizing:border-box}
+#premium h2{font-size:clamp(28px,4vw,44px);font-weight:400;margin:0 0 8px;line-height:1.1}
+#premium h3{font-weight:400;font-size:24px;margin:0 0 10px}
+#premium .p-lead{color:var(--p-mute);max-width:58ch;line-height:1.6;margin:0 0 32px}
+#premium button,#premium input,#premium select{font:inherit;color:inherit}
+#premium .p-btn{background:var(--p-blue);color:var(--paper);border:0;border-radius:2px;padding:12px 22px;min-height:44px;cursor:pointer;text-decoration:none;display:inline-block}
+#premium .p-btn:hover{background:var(--lapis-deep)}
+#premium .p-btn.ghost{background:none;color:var(--p-blue);border:1px solid var(--p-blue)}
+#premium .p-btn:focus-visible,#premium input:focus-visible,#premium select:focus-visible,#premium .p-opt:focus-visible{outline:2px solid var(--p-blue);outline-offset:2px}
+#premium .p-card{background:var(--p-card);border:1px solid var(--p-line);padding:28px}
+#premium .p-quiz{border-left:4px solid var(--p-blue);margin-bottom:56px;max-width:720px}
+#premium .p-prog{color:var(--p-mute);font-size:14px;margin:0 0 12px}
+#premium .p-q{font-size:22px;line-height:1.35;margin:0 0 16px}
+#premium .p-opts{display:grid;gap:8px}
+#premium .p-opt{text-align:left;background:transparent;border:1px solid var(--p-line);padding:12px 14px;min-height:44px;cursor:pointer;border-radius:2px}
+#premium .p-opt:hover:not(:disabled){border-color:var(--p-blue);background:var(--p-soft)}
+#premium .p-opt.ok{border-color:var(--p-ok);background:rgba(46,125,79,.16)}
+#premium .p-opt.bad{border-color:var(--p-bad);background:rgba(179,64,42,.16)}
+#premium .p-exp{margin:14px 0 0;line-height:1.6;color:var(--p-mute)}
+#premium .p-score{font-size:56px;color:var(--p-blue);line-height:1;margin:0 0 8px}
+#premium .p-author{display:flex;gap:24px;align-items:center;margin-bottom:56px;max-width:720px}
+#premium .p-author img{width:140px;height:185px;object-fit:cover;border:1px solid var(--p-line);flex:none}
+#premium .p-author p{margin:0 0 10px;line-height:1.65}
+@media (max-width:560px){#premium .p-author{flex-direction:column;align-items:flex-start}}
+#premium .p-plans{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:24px 0 40px}
+#premium .p-plan.main{border:2px solid var(--p-blue)}
+#premium .p-price{font-size:40px;color:var(--p-blue);margin:6px 0}
+#premium .p-price small{font-size:16px;color:var(--p-mute)}
+#premium ul{padding-left:20px;line-height:1.8;margin:12px 0 0}
+#premium .p-form{display:grid;gap:14px;max-width:480px}
+#premium label{display:grid;gap:6px;font-size:15px}
+#premium input,#premium select{padding:11px 12px;border:1px solid var(--p-line);background:var(--paper);border-radius:2px;min-height:44px}
+#premium .p-note{color:var(--p-mute);font-size:14px;line-height:1.6;margin:12px 0 0}
+#premium .p-tg{display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between;margin-top:40px;padding:22px 28px;border:1px solid var(--p-line);background:var(--p-soft)}
+@media (max-width:760px){#premium{padding:48px 16px}#premium .p-plans{grid-template-columns:1fr}}
+</style>
+
+<section id="premium" aria-labelledby="premium-h">
+  <h2 id="premium-h">Abituriyent uchun tarix testlari</h2>
+  <p class="p-lead">Avval o‘zingizni sinab ko‘ring. Natijaga qarab, qaysi mavzu zaif ekanini ko‘rasiz.</p>
+
+  <div class="p-card p-quiz" id="p-quiz" aria-live="polite"></div>
+
+  <div class="p-author">
+    <img src="rasmim.jpg" alt="Azizbek Obilov" width="140" height="185">
+    <div>
+      <h3 style="margin:0 0 8px">Muallif: Azizbek Obilov</h3>
+      <p>Navoiy davlat universiteti 3-kurs talabasi. Tarix fanidan milliy sertifikat egasi: 91.1 ball (2023-yil).</p>
+      <p>Savollar darslik va manbalar asosida tuziladi. Xato topsangiz yozing, tuzataman.</p>
+      <a class="p-btn ghost" href="https://t.me/Obilov06" target="_blank" rel="noopener">Muallifga yozish</a>
+    </div>
+  </div>
+
+  <h2 id="p-offer" style="font-size:clamp(24px,3vw,34px)">Premium: tizimli tayyorlov</h2>
+  <p class="p-lead">Birinchi to‘lovchilarga maxsus narx. To‘lovdan keyin kirish ma’lumotlari Telegramda yuboriladi.</p>
+
+  <div class="p-plans">
+    <div class="p-card p-plan">
+      <h3>Bepul</h3>
+      <div class="p-price">0 <small>so‘m</small></div>
+      <ul><li>Sayt: xronologiya, xarita, shaxslar</li><li>Kunlik «Bugun tarixda»</li><li>Namuna test (yuqorida)</li></ul>
+    </div>
+    <div class="p-card p-plan main">
+      <h3>Premium</h3>
+      <div class="p-price"><span id="p-price"></span> <small>so‘m / oy</small></div>
+      <p class="p-note" style="margin:0" id="p-old"></p>
+      <ul id="p-items"></ul>
+    </div>
+  </div>
+
+  <form class="p-card p-form" id="p-form">
+    <h3>Joy band qilish</h3>
+    <label>Ismingiz<input name="n" required autocomplete="given-name"></label>
+    <label>Telegram yoki telefon<input name="c" required autocomplete="tel"></label>
+    <label>Tayyorlanayotgan yo‘nalish
+      <select name="t"><option>Abituriyent</option><option>Talaba</option><option>O‘qituvchi</option><option>Boshqa</option></select>
+    </label>
+    <button class="p-btn" type="submit">Telegramda band qilish</button>
+    <p class="p-note" id="p-guar"></p>
+  </form>
+
+  <div class="p-tg">
+    <div><h3 style="margin:0 0 4px">Har kuni bitta voqea va bitta test</h3><span style="color:var(--p-mute)">Bepul Telegram kanalga qo‘shiling.</span></div>
+    <a class="p-btn ghost" id="p-chan" target="_blank" rel="noopener">Kanalga qo‘shilish</a>
+  </div>
+</section>
+
+<script>
+(function () {
+  // ===== SOZLAMALAR: shularni o'zingiznikiga almashtiring =====
+  var CONFIG = {
+    telegramUser: "Obilov06",  // aloqa uchun (@ siz)
+    channelUser: "obilovaziz",   // bepul kanal (@ siz)
+    price: "50 000",
+    founderPrice: "25 000",                    // birinchi 10 a'zoga
+    guarantee: "Yoqmasa, to‘lovingiz qaytariladi (dastlabki 7 kun ichida yozing).",
+    // FAQAT haqiqatan berishingiz mumkin bo'lgan narsalarni yozing:
+    items: [
+      "30 ta savol bilan boshlanadi: Temuriylar, Navoiy va Bobur, xonliklar, XX asr",
+      "Har bir javobga izoh va saytdagi sahifaga havola",
+      "Har hafta yangi savollar qo‘shiladi",
+      "Test oxirida xatolar daftari: nimani takrorlash kerakligi"
+    ]
+  };
+
+  var Q = [
+    ["Alisher Navoiy qaysi yilda tug‘ilgan?", ["1394", "1441", "1483", "1336"], 1, "Navoiy 1441-yilda Hirotda tug‘ilgan."],
+    ["Zahiriddin Muhammad Bobur qaysi shaharda tug‘ilgan?", ["Samarqand", "Buxoro", "Andijon", "Xiva"], 2, "Bobur 1483-yilda Andijonda tug‘ilgan."],
+    ["Amir Temur Anqara yaqinida Boyazid Yildirimni qaysi yilda mag‘lub etdi?", ["1370", "1402", "1405", "1441"], 1, "Anqara jangi 1402-yilda bo‘lgan."],
+    ["Mirzo Ulug‘bekning «Ziji Ko‘ragoniy» katalogida nechta yulduz bor?", ["365", "700", "2750", "1018"], 3, "Katalogda 1018 ta yulduz ko‘rsatilgan."],
+    ["Ichan qal’a O‘zbekistondagi birinchi UNESCO obidasi bo‘lgan yil:", ["1990", "1976", "1991", "2001"], 0, "Ichan qal’a 1990-yilda ro‘yxatga kiritilgan."],
+    ["O‘zbekiston Respublikasi Konstitutsiyasi qachon qabul qilingan?", ["1989-yil 21-oktyabr", "1991-yil 18-noyabr", "1994-yil 1-iyul", "1992-yil 8-dekabr"], 3, "Konstitutsiya 1992-yil 8-dekabrda qabul qilingan."]
+  ];
+  var i = 0, score = 0, box = document.getElementById("p-quiz");
+  function esc(s) { var d = document.createElement("div"); d.textContent = s; return d.innerHTML; }
+
+  function show() {
+    if (i >= Q.length) {
+      var msg = score >= 5 ? "Yaxshi tayyorgarlik. Premium sizga murakkab savollarda yordam beradi." :
+                score >= 3 ? "Asos bor, lekin bo‘shliqlar ko‘rinadi. Mavzular bo‘yicha takrorlash foyda beradi." :
+                             "Hali boshlanish. Tizimli tayyorlov aynan shu uchun.";
+      box.innerHTML = '<p class="p-score">' + score + "/" + Q.length + "</p><p style=\"line-height:1.6\">" + msg + '</p><p><a class="p-btn" href="#p-offer">Premium haqida</a> <button class="p-btn ghost" id="p-again">Qayta yechish</button></p>';
+      document.getElementById("p-again").onclick = function () { i = 0; score = 0; show(); };
+      return;
+    }
+    var q = Q[i], h = '<p class="p-prog">' + (i + 1) + " / " + Q.length + '</p><p class="p-q">' + esc(q[0]) + '</p><div class="p-opts">';
+    q[1].forEach(function (o, k) { h += '<button class="p-opt" data-k="' + k + '">' + esc(o) + "</button>"; });
+    box.innerHTML = h + "</div>";
+    box.querySelectorAll(".p-opt").forEach(function (b) {
+      b.onclick = function () {
+        var k = +b.dataset.k, ok = k === q[2];
+        if (ok) score++;
+        box.querySelectorAll(".p-opt").forEach(function (x, n) { x.disabled = true; if (n === q[2]) x.classList.add("ok"); else if (x === b) x.classList.add("bad"); });
+        var last = i === Q.length - 1;
+        box.insertAdjacentHTML("beforeend", '<p class="p-exp">' + (ok ? "To‘g‘ri. " : "Noto‘g‘ri. ") + esc(q[3]) + '</p><p><button class="p-btn" id="p-next">' + (last ? "Natijani ko‘rish" : "Keyingi savol") + "</button></p>");
+        var nx = document.getElementById("p-next"); nx.focus();
+        nx.onclick = function () { i++; show(); };
+      };
+    });
+  }
+
+  // narx va tarif
+  document.getElementById("p-price").textContent = CONFIG.founderPrice || CONFIG.price;
+  if (CONFIG.founderPrice) document.getElementById("p-old").textContent = "Birinchi 10 a’zoga. Keyin " + CONFIG.price + " so‘m.";
+  document.getElementById("p-items").innerHTML = CONFIG.items.map(function (s) { return "<li>" + esc(s) + "</li>"; }).join("");
+  document.getElementById("p-guar").textContent = CONFIG.guarantee + " To‘lov Click yoki karta orqali, rekvizitlar Telegramda yuboriladi.";
+  document.getElementById("p-chan").href = "https://t.me/" + CONFIG.channelUser;
+
+  // band qilish -> Telegram
+  document.getElementById("p-form").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var f = e.target;
+    var text = "Salom! Turon xotirasi Premium uchun joy band qilmoqchiman.\nIsm: " + f.n.value + "\nAloqa: " + f.c.value + "\nYo‘nalish: " + f.t.value + "\nBall (namuna test): " + score + "/" + Q.length;
+    window.open("https://t.me/" + CONFIG.telegramUser + "?text=" + encodeURIComponent(text), "_blank", "noopener");
+  });
+
+  show();
+})();
+</script>
+<!-- ============ PREMIUM BLOK: TUGADI ============ -->
+
 <section class="sec" id="loyiha">
   <div class="wrap about">
     <div>
@@ -557,7 +761,7 @@ form.contact{display:flex;flex-direction:column;gap:var(--s-3)}
         <p style="margin-top:.8rem;color:var(--ink-2);font-size:.92rem;max-width:36ch">Markaziy Osiyo tarixining raqamli muzeyi. O‘quvchi, talaba va tarix ixlosmandlari uchun.</p>
       </div>
       <div><h4>Bo‘limlar</h4><ul><li><a href="#xronologiya">Xronologiya</a></li><li><a href="#xarita">Xarita</a></li><li><a href="#shaxslar">Shaxslar</a></li></ul></div>
-      <div><h4>O‘qish</h4><ul><li><a href="#obidalar">Obidalar albomi</a></li><li><a href="#maqolalar">Maqolalar</a></li><li><a href="/test">Tarix testi</a></li><li><a href="#loyiha">Manbalar</a></li></ul></div>
+      <div><h4>O‘qish</h4><ul><li><a href="#obidalar">Obidalar albomi</a></li><li><a href="#maqolalar">Maqolalar</a></li><li><a href="/test">Tarix testi</a></li><li><a href="#premium">Premium</a></li><li><a href="/bugun">Bugun tarixda</a></li><li><a href="/lugat">Atamalar lug‘ati</a></li><li><a href="/katalog">Barcha sahifalar</a></li><li><a href="#loyiha">Manbalar</a></li></ul></div>
       <div><h4>Mavzular</h4><ul><li><a href="/amir-temur">Amir Temur</a></li><li><a href="/ulugbek">Mirzo Ulug‘bek</a></li><li><a href="/alisher-navoiy">Alisher Navoiy</a></li><li><a href="/registon">Registon maydoni</a></li><li><a href="/ichan-qala">Ichan qal’a</a></li></ul></div>
       <div><h4>Tashqi manbalar</h4><ul><li><a href="https://whc.unesco.org/en/statesparties/uz" target="_blank" rel="noopener">UNESCO: O‘zbekiston</a></li><li><a href="https://uz.wikipedia.org/wiki/O%CA%BBzbekiston_tarixi" target="_blank" rel="noopener">Vikipediya</a></li><li><a href="https://www.natlib.uz" target="_blank" rel="noopener">Milliy kutubxona</a></li></ul></div>
     </div>
@@ -960,24 +1164,24 @@ const PERSONS = [
 ];
 
 const MONUMENTS = [
- {id:"registon", n:"Registon maydoni", c:"Samarqand", y:"1417–1660", d:"Uch madrasa: Ulug‘bek (1417–1420), Sherdor (1619–1636) va Tillakori (1646–1660). Peshtoqlar, minoralar va feruza gumbazlar O‘rta Osiyo shaharsozligining eng mashhur ansambli."},
- {id:"kalon", n:"Kalon minorasi", c:"Buxoro", y:"1127", d:"Qoraxoniy Arslonxon davrida qurilgan, balandligi qariyb 47 metr. Pishiq g‘ishtdan o‘rilgan naqshlar bilan bezalgan; Kalon masjidi va Mir Arab madrasasi bilan Poi Kalon ansamblini tashkil etadi."},
- {id:"kalta", n:"Kalta minor", c:"Xiva", y:"1851–1855", d:"Muhammad Aminxon boshlatgan, tugallanmay qolgan minora. Butun sirti sirkor koshin bilan qoplangan, Ichan qal’aning ramzi."},
- {id:"guriamir", n:"Go‘ri Amir maqbarasi", c:"Samarqand", y:"1403–1404", d:"Dastlab Temurning nabirasi Muhammad Sulton uchun qurilgan, keyinchalik Temuriylar xilxonasiga aylangan. Qovurg‘ali feruza gumbazi baland baraban ustida joylashgan."},
- {id:"somoniy", n:"Ismoil Somoniy maqbarasi", c:"Buxoro", y:"IX asr oxiri – X asr boshi", d:"O‘rta Osiyodagi eng qadimgi saqlangan islomiy maqbaralardan biri. Pishiq g‘ishtning o‘zidan to‘qilgan naqshlar kun davomida yorug‘lik bilan o‘zgarib turadi."},
- {id:"rasadxona", n:"Ulug‘bek rasadxonasi", c:"Samarqand", y:"1420-yillar", d:"Ko‘hak tepaligidagi uch qavatli rasadxonadan meridian bo‘ylab o‘rnatilgan ulkan sekstantning yer ostidagi qismi saqlanib qolgan. 1908-yilda V. L. Vyatkin topgan."},
- {id:"shohizinda", n:"Shohi Zinda", c:"Samarqand", y:"XI–XIX asrlar", d:"Qusam ibn Abbos qabri atrofida shakllangan maqbaralar ko‘chasi. Temuriylar davri koshinkorligining eng nafis namunalari shu yerda."},
- {id:"oqsaroy", n:"Oqsaroy", c:"Shahrisabz", y:"1380–1404", d:"Amir Temurning yozgi saroyi. Bugungacha ulkan peshtoqning ikki ustuni saqlangan; ular ham Temur davri qurilish ko‘lamini his qildiradi."},
- {id:"ichanqala", n:"Ichan qal’a", c:"Xiva", y:"XVII–XIX asrlar", d:"Devor bilan o‘ralgan ichki shahar: masjid, madrasa, saroy va minoralar. 1990-yilda O‘zbekistondan birinchi bo‘lib UNESCO ro‘yxatiga kiritilgan."},
- {id:"fayoztepa", n:"Fayoztepa", c:"Termiz", y:"I–III asrlar", d:"Kushonlar davriga oid buddaviy monastir va stupa. Bu yerdan topilgan Budda va rohiblar haykali O‘zbekistonning noyob san’at yodgorliklaridan biri."},
- {id:"bibixonim", n:"Bibixonim masjidi", c:"Samarqand", y:"1399–1404", d:"Amir Temur Hindiston yurishidan keyin qurdirgan ulkan jome masjidi. Baland peshtoq va feruza gumbazlari Temuriylar me’morchiligining ko‘lamini ko‘rsatadi."},
- {id:"mirarab", n:"Mir Arab madrasasi", c:"Buxoro", y:"1530–1536", d:"Poi Kalon ansamblidagi ikki moviy gumbazli madrasa. Asrlar davomida ilm maskani bo‘lgan va bugun ham faoliyat yuritadi."},
- {id:"ark", n:"Ark qal’asi", c:"Buxoro", y:"Qadimdan XX asrgacha", d:"Buxoro hukmdorlarining qal’a-qarorgohi. Sun’iy tepalik ustida saroy, masjid va davlat mahkamalari joylashgan; bugun muzey."},
- {id:"chorminor", n:"Chor Minor", c:"Buxoro", y:"1807", d:"To‘rt minorali noyob darvozaxona. Har bir minoraning feruza gumbazchasi va bezagi o‘ziga xos."},
- {id:"orda", n:"Xudoyorxon O‘rdasi", c:"Qo‘qon", y:"XIX asrning 60–70-yillari", d:"Qo‘qon xoni Xudoyorxon saroyi. Rangdor koshinli peshtoqi va naqshinkor xonalari Farg‘ona ustalarining mahoratini namoyish etadi."},
- {id:"islomxoja", n:"Islom Xo‘ja minorasi", c:"Xiva", y:"1908–1910", d:"Xivaning eng baland minorasi. Vazir Islom Xo‘ja nomi bilan atalgan majmua madrasa va minoradan iborat."},
- {id:"rabot", n:"Raboti Malik", c:"Navoiy viloyati", y:"1078–1079", d:"Buxoro va Samarqand yo‘lidagi Qoraxoniylar davri karvonsaroyi. Peshtoqi va yaqinidagi sardoba saqlanib qolgan."},
- {id:"ayozqala", n:"Ayozqal’a", c:"Qoraqalpog‘iston", y:"mil. avv. IV – milodiy VII asrlar", d:"Qizilqum chekkasidagi tepalik ustida qurilgan qadimgi Xorazm qal’alari majmuasi. Qo‘sh devorlari va yarim doira burjlari bilan ajralib turadi."}
+ {id:"registon", n:"Registon maydoni", x:["## Tarixi", "«Registon» so‘zi «qumli joy» degani. Maydon asrlar davomida shaharning markazi bo‘lgan: bu yerda savdo qilingan, farmonlar e’lon qilingan va katta yig‘inlar o‘tkazilgan.", "## Tuzilishi", "Eng avval Ulug‘bek madrasasi qurilgan. Ikki asrdan keyin Yalangto‘sh Bahodir uning ro‘parasiga Sherdor, so‘ng shimol tomonga Tillakori madrasasini qurdirgan. Uch bino turli davrda qurilgan bo‘lsa ham yagona ansambl hosil qiladi.", "## Nimaga e’tibor berish kerak", "Ulug‘bek madrasasi peshtog‘idagi yulduzlarga, Sherdordagi yo‘lbars-sher va quyosh tasviriga, Tillakori masjidining zarhal gumbaz ichiga e’tibor bering."], c:"Samarqand", y:"1417–1660", d:"Uch madrasa: Ulug‘bek (1417–1420), Sherdor (1619–1636) va Tillakori (1646–1660). Peshtoqlar, minoralar va feruza gumbazlar O‘rta Osiyo shaharsozligining eng mashhur ansambli."},
+ {id:"kalon", n:"Kalon minorasi", x:["## Tarixi", "Kalon — «ulug‘, katta» degani. Minora Qoraxoniy Arslonxon davrida, 1127-yilda qurib bitkazilgan. Rivoyatga ko‘ra, Chingizxon uning ulug‘vorligidan hayratlanib, buzdirmagan.", "## Tuzilishi", "Pishiq g‘ishtdan o‘rilgan tanasi yuqoriga torayib boradi va halqasimon naqsh kamarlari bilan bezalgan. Ustidagi ravoqli qafasdan azon aytilgan; minora uzoqdan yo‘lovchilarga mo‘ljal ham bo‘lgan.", "## Nimaga e’tibor berish kerak", "Har bir naqsh kamari boshqasini takrorlamaydi. Yonidagi Kalon masjidi va Mir Arab madrasasi bilan birga Poi Kalon ansamblini ko‘ring."], c:"Buxoro", y:"1127", d:"Qoraxoniy Arslonxon davrida qurilgan, balandligi qariyb 47 metr. Pishiq g‘ishtdan o‘rilgan naqshlar bilan bezalgan; Kalon masjidi va Mir Arab madrasasi bilan Poi Kalon ansamblini tashkil etadi."},
+ {id:"kalta", n:"Kalta minor", x:["## Tarixi", "Xiva xoni Muhammad Aminxon 1851-yilda ulkan minora qurishni boshlagan. 1855-yilda xon halok bo‘lgach, ish to‘xtab qolgan va minora «Kalta» nomini olgan.", "## Tuzilishi", "Balandligi qariyb 29 metr, asosining diametri 14 metrdan ortiq. Boshqa minoralardan farqli o‘laroq, butun sirti rangli sirkor koshin bilan qoplangan.", "## Nimaga e’tibor berish kerak", "Feruza, ko‘k va oq koshin kamarlari quyosh holatiga qarab turlicha tovlanadi. Minora yonida Muhammad Aminxon madrasasi joylashgan."], c:"Xiva", y:"1851–1855", d:"Muhammad Aminxon boshlatgan, tugallanmay qolgan minora. Butun sirti sirkor koshin bilan qoplangan, Ichan qal’aning ramzi."},
+ {id:"guriamir", n:"Go‘ri Amir maqbarasi", x:["## Tarixi", "Go‘ri Amir — «Amir qabri». Temur sevimli nabirasi Muhammad Sulton uchun majmua qurdirgan; 1405-yilda o‘zi ham shu yerga dafn etilgan.", "## Tuzilishi", "Maqbarada Temur, Shohrux, Mironshoh, Ulug‘bek va boshqalarning qabr toshlari bor. Temur qabri ustidagi to‘q yashil nefrit tosh ayniqsa mashhur. Haqiqiy qabrlar pastki xonada joylashgan.", "## Nimaga e’tibor berish kerak", "Tashqi qovurg‘ali feruza gumbaz va ichki zarhal bezaklar Temuriylar me’morligining yuksak namunasidir. Bu shakl keyinchalik Hindistondagi Boburiylar me’morligiga ta’sir ko‘rsatgan."], c:"Samarqand", y:"1403–1404", d:"Dastlab Temurning nabirasi Muhammad Sulton uchun qurilgan, keyinchalik Temuriylar xilxonasiga aylangan. Qovurg‘ali feruza gumbazi baland baraban ustida joylashgan."},
+ {id:"somoniy", n:"Ismoil Somoniy maqbarasi", x:["## Tarixi", "Maqbara Ismoil Somoniy davrida, IX asr oxiri – X asr boshida qurilgan va sulola xilxonasiga aylangan. Uzoq vaqt tuproq va qabristonlar orasida qolgani uni buzilishdan saqlagan.", "## Tuzilishi", "Deyarli kub shaklidagi bino yarim sharsimon gumbaz bilan yopilgan, to‘rt tomoni bir xil yechilgan. Devorlar qalin bo‘lib, g‘ishtlar turli burchakda terilib naqsh hosil qilingan.", "## Nimaga e’tibor berish kerak", "Kunning turli vaqtida yorug‘lik va soya g‘isht naqshlarini o‘zgartirib ko‘rsatadi. Bu islom davri me’morligida pishiq g‘ishtning badiiy imkoniyatini ko‘rsatgan ilk durdonalardan."], c:"Buxoro", y:"IX asr oxiri – X asr boshi", d:"O‘rta Osiyodagi eng qadimgi saqlangan islomiy maqbaralardan biri. Pishiq g‘ishtning o‘zidan to‘qilgan naqshlar kun davomida yorug‘lik bilan o‘zgarib turadi."},
+ {id:"rasadxona", n:"Ulug‘bek rasadxonasi", x:["## Tarixi", "Ulug‘bek rasadxonani 1420-yillarda qurdirgan. Uning vafotidan keyin bino qarovsiz qolib, buzilib ketgan va joyi asrlar davomida unutilgan. 1908-yilda V. L. Vyatkin uni topgan.", "## Tuzilishi", "Bino aylana shaklida, uch qavatli bo‘lgan. Asosiy asbob — meridian bo‘ylab qurilgan ulkan yoy; uning bir qismi yer ostida tosh ariqchada o‘rnatilgani uchun saqlanib qolgan.", "## Nimaga e’tibor berish kerak", "Yoy ustidagi daraja bo‘linmalarini ko‘ring. Yonidagi muzeyda rasadxona maketi va «Zij» haqida ma’lumot bor."], c:"Samarqand", y:"1420-yillar", d:"Ko‘hak tepaligidagi uch qavatli rasadxonadan meridian bo‘ylab o‘rnatilgan ulkan sekstantning yer ostidagi qismi saqlanib qolgan. 1908-yilda V. L. Vyatkin topgan."},
+ {id:"shohizinda", n:"Shohi Zinda", x:["## Tarixi", "Shohi Zinda — «Tirik shoh». Nom Payg‘ambarning amakivachchasi Qusam ibn Abbos haqidagi rivoyat bilan bog‘liq. Uning mozori atrofida asrlar davomida maqbaralar qurilgan.", "## Tuzilishi", "Afrosiyob yonbag‘ridagi tor yo‘lak bo‘ylab o‘ndan ortiq maqbara tizilgan. Ko‘pchiligi XIV–XV asrlarda Temur xonadoni ayollari va amirlar uchun qurilgan.", "## Nimaga e’tibor berish kerak", "Har bir peshtoqning koshin bezagi o‘ziga xos: o‘yma sirli sopol, mozaika va mayolika usullarini yonma-yon qiyoslash mumkin."], c:"Samarqand", y:"XI–XIX asrlar", d:"Qusam ibn Abbos qabri atrofida shakllangan maqbaralar ko‘chasi. Temuriylar davri koshinkorligining eng nafis namunalari shu yerda."},
+ {id:"oqsaroy", n:"Oqsaroy", x:["## Tarixi", "Temur Oqsaroyni 1380-yilda o‘z vatani Shahrisabzda qurdira boshlagan; ishga Xorazmdan keltirilgan ustalar ham jalb qilingan. Ispaniya elchisi Klavixo 1404-yilda uni ko‘rib, hashamatini ta’riflagan.", "## Tuzilishi", "Bugun bosh peshtoqning ikki minorasimon ustuni saqlangan; balandligi qariyb 38 metr. Ravoqning kengligi 22 metrdan ortiq bo‘lgan.", "## Nimaga e’tibor berish kerak", "Koshinlardagi yozuv va geometrik naqshlarga qarang. Shahrisabzning tarixiy markazi UNESCO ro‘yxatida."], c:"Shahrisabz", y:"1380–1404", d:"Amir Temurning yozgi saroyi. Bugungacha ulkan peshtoqning ikki ustuni saqlangan; ular ham Temur davri qurilish ko‘lamini his qildiradi."},
+ {id:"ichanqala", n:"Ichan qal’a", x:["## Tarixi", "Ichan qal’a — Xivaning ichki qal’asi. Devor bilan o‘ralgan bu qism xon saroylari, masjid va madrasalar joylashgan shahar yuragi bo‘lgan.", "## Tuzilishi", "Devorning uzunligi ikki kilometrdan ortiq, hududi taxminan 26 gektar. Ichida ellikdan ortiq tarixiy obida va ko‘plab turar joylar bor.", "## Nimaga e’tibor berish kerak", "Toshhovli koshinlari, Juma masjidining yog‘och ustunlari, Pahlavon Mahmud maqbarasi va Islom Xo‘ja minorasidan shahar manzarasini ko‘ring."], c:"Xiva", y:"XVII–XIX asrlar", d:"Devor bilan o‘ralgan ichki shahar: masjid, madrasa, saroy va minoralar. 1990-yilda O‘zbekistondan birinchi bo‘lib UNESCO ro‘yxatiga kiritilgan."},
+ {id:"fayoztepa", n:"Fayoztepa", x:["## Tarixi", "Fayoztepa Qadimgi Termiz hududida 1968-yildan arxeolog L. Albaum boshchiligida o‘rganilgan. Bu buddaviy monastir I–III asrlarda faoliyat ko‘rsatgan.", "## Tuzilishi", "Majmua ibodat qismi, rohiblar hujralari va xo‘jalik xonalaridan iborat bo‘lgan. Alohida stupa keyin muhofaza gumbazi bilan yopilgan.", "## Nimaga e’tibor berish kerak", "Bu yerdan topilgan ohaktosh Budda haykali va devoriy surat parchalari Kushon san’atining muhim namunalaridir."], c:"Termiz", y:"I–III asrlar", d:"Kushonlar davriga oid buddaviy monastir va stupa. Bu yerdan topilgan Budda va rohiblar haykali O‘zbekistonning noyob san’at yodgorliklaridan biri."},
+ {id:"bibixonim", n:"Bibixonim masjidi", x:["## Tarixi", "Temur 1399-yilda Hindiston yurishidan qaytgach, Samarqandda ulkan jome masjidi qurishni buyurgan. Qurilishda turli o‘lkalardan kelgan ustalar va hatto fillar ishlatilgani solnomalarda qayd etilgan.", "## Tuzilishi", "Majmua peshtoq, katta hovli, bosh masjid va ikki kichik masjiddan iborat. Ulkan o‘lchamlar tufayli bino tez shikastlana boshlagan; XX asrda keng ko‘lamda tiklangan.", "## Nimaga e’tibor berish kerak", "Hovli o‘rtasidagi katta tosh lavh Qur’on qo‘yish uchun yasalgan. Masjid nomi Saroymulkxonim bilan bog‘liq rivoyatlar orqali mashhur."], c:"Samarqand", y:"1399–1404", d:"Amir Temur Hindiston yurishidan keyin qurdirgan ulkan jome masjidi. Baland peshtoq va feruza gumbazlari Temuriylar me’morchiligining ko‘lamini ko‘rsatadi."},
+ {id:"mirarab", n:"Mir Arab madrasasi", x:["## Tarixi", "Madrasa XVI asrning 1530-yillarida Shayboniylar davrida qurilgan. Uning nomi ruhoniy peshvo Mir Arab (Shayx Abdulloh Yamaniy) bilan bog‘liq.", "## Tuzilishi", "Kalon masjidiga ro‘parama-ro‘para joylashgan. Ikki qavatli hovli atrofida hujralar, burchaklarda darsxonalar bor.", "## Nimaga e’tibor berish kerak", "Ikki moviy gumbaz va peshtoq koshinlari Kalon minorasi bilan uyg‘un manzara yaratadi. Bu o‘quv yurti bo‘lgani uchun ichkariga kirish cheklangan."], c:"Buxoro", y:"1530–1536", d:"Poi Kalon ansamblidagi ikki moviy gumbazli madrasa. Asrlar davomida ilm maskani bo‘lgan va bugun ham faoliyat yuritadi."},
+ {id:"ark", n:"Ark qal’asi", x:["## Tarixi", "Ark — Buxoroning eng qadimgi qismi. U yerda hayot milodning boshlaridan ham oldin boshlangan; qal’a bir necha marta buzilib, qayta qurilgan.", "## Tuzilishi", "Sun’iy tepalik ustida amir saroyi, taxt xonasi, masjid, devonxonalar va omborlar bo‘lgan. 1920-yildagi hujumda katta qismi vayron bo‘lgan.", "## Nimaga e’tibor berish kerak", "G‘arbiy darvoza, taxt hovlisi va muzey ko‘rgazmalarini ko‘ring. Ibn Sino davridagi kutubxona ham shu hudud bilan bog‘lanadi."], c:"Buxoro", y:"Qadimdan XX asrgacha", d:"Buxoro hukmdorlarining qal’a-qarorgohi. Sun’iy tepalik ustida saroy, masjid va davlat mahkamalari joylashgan; bugun muzey."},
+ {id:"chorminor", n:"Chor Minor", x:["## Tarixi", "Chor Minor 1807-yilda boy savdogar Xalifa Niyozqul mablag‘iga qurilgan madrasa majmuasining kirish qismidir. Madrasaning boshqa binolari deyarli saqlanmagan.", "## Tuzilishi", "To‘rtta minorachaning har biri feruza gumbaz bilan yopilgan, bezaklari turlicha. Aslida ular azon uchun emas, me’moriy bezak va yordamchi xonalar vazifasini bajargan.", "## Nimaga e’tibor berish kerak", "Minoralar bezaklaridagi farqni toping — talqinlardan birida ular turli dinlar ramzi deyiladi, ammo bu isbotlanmagan."], c:"Buxoro", y:"1807", d:"To‘rt minorali noyob darvozaxona. Har bir minoraning feruza gumbazchasi va bezagi o‘ziga xos."},
+ {id:"orda", n:"Xudoyorxon O‘rdasi", x:["## Tarixi", "Xudoyorxon O‘rdasi XIX asrning 60–70-yillarida qurilgan Qo‘qon xonlarining so‘nggi saroyi. Bir necha yildan so‘ng xonlik tugatilgan.", "## Tuzilishi", "Saroy baland poydevor ustida, ko‘plab hovli va yuzdan ortiq xonadan iborat bo‘lgan; bugun ulardan bir qismi saqlangan va muzey sifatida ishlaydi.", "## Nimaga e’tibor berish kerak", "Peshtoqdagi rang-barang koshinlar, shiftlardagi naqsh va ganch o‘ymakorligi Farg‘ona maktabi mahoratini ko‘rsatadi."], c:"Qo‘qon", y:"XIX asrning 60–70-yillari", d:"Qo‘qon xoni Xudoyorxon saroyi. Rangdor koshinli peshtoqi va naqshinkor xonalari Farg‘ona ustalarining mahoratini namoyish etadi."},
+ {id:"islomxoja", n:"Islom Xo‘ja minorasi", x:["## Tarixi", "Islom Xo‘ja Xiva xoni Isfandiyorxonning bosh vaziri bo‘lib, maktab, shifoxona va pochta ochishga harakat qilgan islohotchi edi. Majmua 1908–1910-yillarda qurilgan.", "## Tuzilishi", "Minora balandligi haqida manbalarda 45 metrdan 56 metrgacha ko‘rsatkich uchraydi. U yuqoriga torayib boradi va koshinli halqalar bilan bezalgan.", "## Nimaga e’tibor berish kerak", "Yuqoriga chiqilsa, Ichan qal’aning eng yaxshi manzaralaridan biri ochiladi."], c:"Xiva", y:"1908–1910", d:"Xivaning eng baland minorasi. Vazir Islom Xo‘ja nomi bilan atalgan majmua madrasa va minoradan iborat."},
+ {id:"rabot", n:"Raboti Malik", x:["## Tarixi", "Raboti Malik — «Shoh raboti». U Qoraxoniylar davrida, 1078–1079-yillarda Buxoro–Samarqand yo‘lida qurilgan.", "## Tuzilishi", "Mustahkam devorli majmuada yo‘lovchilar, savdogarlar va ulov uchun joylar bo‘lgan. Bugun bosh peshtoq va poydevorlar saqlangan; yaqinida yopiq suv havzasi — sardoba bor.", "## Nimaga e’tibor berish kerak", "Peshtoqdagi sakkiz qirrali yulduz naqshi va yozuvlarga qarang. Obida 2023-yilda «Ipak yo‘li: Zarafshon–Qoraqum yo‘lagi» tarkibida UNESCO ro‘yxatiga kirgan yodgorliklar qatorida."], c:"Navoiy viloyati", y:"1078–1079", d:"Buxoro va Samarqand yo‘lidagi Qoraxoniylar davri karvonsaroyi. Peshtoqi va yaqinidagi sardoba saqlanib qolgan."},
+ {id:"ayozqala", n:"Ayozqal’a", x:["## Tarixi", "Ayozqal’a Qizilqum chekkasidagi uchta qal’adan iborat majmua. U qadimgi Xorazm chegaralarini ko‘chmanchilar hujumidan himoyalagan istehkomlar tizimiga kirgan.", "## Tuzilishi", "Tepalikdagi qal’a qo‘sh devor, yarim doira burjlar va o‘q otish tirqishlari bilan jihozlangan. Pastroqdagi qal’a keyingi asrlarga oid.", "## Nimaga e’tibor berish kerak", "Tepalikdan cho‘l va Ayozko‘l manzarasi ko‘rinadi. Xom g‘isht yomg‘irga chidamsiz, shuning uchun devorlar ustida yurmaslik kerak."], c:"Qoraqalpog‘iston", y:"mil. avv. IV – milodiy VII asrlar", d:"Qizilqum chekkasidagi tepalik ustida qurilgan qadimgi Xorazm qal’alari majmuasi. Qo‘sh devorlari va yarim doira burjlari bilan ajralib turadi."}
 ];
 
 const ARTICLES = [
@@ -1056,7 +1260,7 @@ const TICKER = [["mil. avv. 530", "To‘maris g‘alabasi"], ["mil. avv. 329", "
 /* ===== SOZLAMALAR (sayt egasi to'ldiradi) ===== */
 const CONFIG = {
   email: "",          // masalan: "muallif@misol.uz"
-  telegram: "",       // masalan: "@turon_xotirasi"
+  telegram: "@Obilov06",
   formEndpoint: ""    // masalan: "https://formspree.io/f/xxxxxxx" — o'z xostingingizda xabarlarni haqiqatan yuborish uchun
 };
 
@@ -1414,6 +1618,8 @@ const TL=(function(){
 })();
 
 const rich = a => (a||[]).map(t=>t.startsWith("## ")?`<h4>${esc(t.slice(3))}</h4>`:`<p>${esc(t)}</p>`).join("");
+const OWN = {temur:"/amir-temur",ulugbek:"/ulugbek",navoiy:"/alisher-navoiy",registon:"/registon",ichanqala:"/ichan-qala"};
+const pageLink = (kind,id) => `<a class="btn" href="${kind!=="maqola"&&OWN[id]?OWN[id]:`/${kind}/${id}`}">To‘liq sahifa →</a>`;
 function openEra(id){
   const i=ERAS.findIndex(e=>e.id===id); if(i<0) return; const e=ERAS[i], prev=ERAS[i-1], next=ERAS[i+1];
   const mp=MAP_PERIODS.find(p=>p.id===e.mp);
@@ -1531,7 +1737,7 @@ function openPerson(id){
   Modal.open(`<div style="display:flex;gap:1.2rem;align-items:center;flex-wrap:wrap">${medalSVG(p,96)}<div style="display:flex;flex-direction:column;gap:.3rem;min-width:0"><span class="eyebrow">${esc(FIELDS.find(f=>f.id===p.f).t)}</span><h2 id="mTitle">${esc(p.n)}</h2><span class="mono" style="color:var(--clay)">${esc(p.y)}</span></div></div>
     <div class="kv"><div><span>Davr</span><b>${esc(e?e.t:"—")}</b></div><div><span>Bog‘liq shahar</span><b>${esc(c?c.n:"—")}</b></div><div><span>Asarlar</span><b>${p.w.length}</b></div></div>
     <div class="prose">${rich(p.b)}<h4>Asarlari va manbalar</h4><ul style="margin:0;padding-left:1.2rem">${p.w.map(w=>`<li><i>${esc(w)}</i></li>`).join("")}</ul></div>
-    <div class="links">${e?`<button class="btn" type="button" data-act="era" data-id="${e.id}">Davr: ${esc(e.t)}</button>`:""}${c?`<button class="btn" type="button" data-act="city" data-id="${c.id}">${ICON.pin} Xaritada: ${esc(c.n)}</button>`:""}<button class="btn" type="button" data-act="copylink" data-id="shaxs-${p.id}">${ICON.link} Havola</button></div>
+    <div class="links">${e?`<button class="btn" type="button" data-act="era" data-id="${e.id}">Davr: ${esc(e.t)}</button>`:""}${c?`<button class="btn" type="button" data-act="city" data-id="${c.id}">${ICON.pin} Xaritada: ${esc(c.n)}</button>`:""}<button class="btn" type="button" data-act="copylink" data-id="shaxs-${p.id}">${ICON.link} Havola</button>${pageLink("shaxs",p.id)}</div>
     <div class="lb-nav" style="border-top:1px solid var(--line);padding-top:1rem">${prev?`<button class="btn" type="button" data-act="person" data-id="${prev.id}">${ICON.left} ${esc(prev.n)}</button>`:"<span></span>"}${next?`<button class="btn" type="button" data-act="person" data-id="${next.id}">${esc(next.n)} ${ICON.right}</button>`:"<span></span>"}</div>`,
   {key:"p-"+id, hash:"shaxs-"+id, back:"shaxslar", keys:{ArrowLeft:()=>prev&&openPerson(prev.id), ArrowRight:()=>next&&openPerson(next.id)}});
 }
@@ -1544,8 +1750,8 @@ function openMonument(id){
   const cid=CITY_BY_NAME[m.c]; const rel=ARTICLES.find(a=>a.img===m.id);
   Modal.open(`<span class="eyebrow">Lavha ${i+1} / ${MONUMENTS.length}</span><div class="lb-img">${monumentSVG(m.id,m.n)}</div>
     <div class="shot__cap"><h2 id="mTitle">${esc(m.n)}</h2></div><span class="mono" style="color:var(--clay)">${esc(m.c)} · ${esc(m.y)}</span>
-    <p class="lead">${esc(m.d)}</p>
-    <div class="links">${cid?`<button class="btn btn--solid" type="button" data-act="city" data-id="${cid}">${ICON.pin} Xaritada: ${esc(m.c)}</button>`:""}${rel?`<button class="btn" type="button" data-act="article" data-id="${rel.id}">Maqola: ${esc(rel.t)}</button>`:""}<button class="btn" type="button" data-act="copylink" data-id="obida-${m.id}">${ICON.link} Havola</button></div>
+    <p class="lead">${esc(m.d)}</p><div class="prose">${rich(m.x)}</div>
+    <div class="links">${cid?`<button class="btn btn--solid" type="button" data-act="city" data-id="${cid}">${ICON.pin} Xaritada: ${esc(m.c)}</button>`:""}${rel?`<button class="btn" type="button" data-act="article" data-id="${rel.id}">Maqola: ${esc(rel.t)}</button>`:""}<button class="btn" type="button" data-act="copylink" data-id="obida-${m.id}">${ICON.link} Havola</button>${pageLink("obida",m.id)}</div>
     <div class="lb-nav" style="border-top:1px solid var(--line);padding-top:1rem"><button class="btn" type="button" data-act="mon" data-id="${prev.id}">${ICON.left} ${esc(prev.n)}</button><button class="btn" type="button" data-act="mon" data-id="${next.id}">${esc(next.n)} ${ICON.right}</button></div>`,
   {key:"m-"+id, hash:"obida-"+id, back:"obidalar", keys:{ArrowLeft:()=>openMonument(prev.id), ArrowRight:()=>openMonument(next.id)}});
 }
@@ -1568,7 +1774,7 @@ function openArticle(id){
   Modal.open(`<div class="lb-img" style="aspect-ratio:16/8">${monumentSVG(a.img,a.t)}</div><div class="a-meta"><b>${esc(a.c)}</b><span>${a.m} daqiqa o‘qish</span><span>Turon xotirasi</span></div>
     <h2 id="mTitle">${esc(a.t)}</h2><p class="lead" style="font-size:1.15rem">${esc(a.lead)}</p><hr class="rule">
     <div class="prose">${a.body.map(([k,t])=>k==="h"?`<h4>${esc(t)}</h4>`:`<p>${esc(t)}</p>`).join("")}</div>
-    <div class="links"><button class="btn" type="button" data-act="copylink" data-id="maqola-${a.id}">${ICON.link} Havolani nusxalash</button></div>
+    <div class="links"><button class="btn" type="button" data-act="copylink" data-id="maqola-${a.id}">${ICON.link} Havolani nusxalash</button>${pageLink("maqola",a.id)}</div>
     <button class="a-row" type="button" data-act="article" data-id="${next.id}" style="margin-top:1rem"><div style="min-width:0"><div class="a-meta"><b>Keyingi maqola</b></div><h4>${esc(next.t)}</h4></div><span class="arr">${ICON.arrow}</span></button>`,
   {key:"a-"+id, hash:"maqola-"+id, back:"maqolalar"});
 }
@@ -1605,6 +1811,7 @@ addEventListener("hashchange",route); route();
   els.forEach(el=>{ const r=el.getBoundingClientRect(); if(r.top>innerHeight){ el.classList.add("rv","pre"); io.observe(el); } });
 })();
 </script>
+<script src="/bugun.js"></script>
 <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
 <script defer src="/_vercel/insights/script.js"></script>
 </body></html>
