@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/premium",
+      "destination": "/premium.html"
+    },
+    {
       "source": "/xotira",
       "destination": "/xotira.html"
     },
