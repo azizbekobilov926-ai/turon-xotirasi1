@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>Turon Xotira tekshiruvi</title><link rel="stylesheet" href="/bosh.css"><link rel="stylesheet" href="/xotira.css"></head>
+<body><main class="w xt"><h1>Xotiralarni tekshirish</h1>
+<form id="login" class="bar"><label for="key">Administrator paroli</label><input id="key" type="password" autocomplete="current-password" required><button class="btn">Kirish</button></form>
+<p id="msg" role="status"></p><ul id="list" class="queue"></ul></main>
+<script>
+(function(){
+const $=id=>document.getElementById(id), esc=s=>String(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+let key="";
+const api=(method,body)=>fetch("/api/xotira",{method,headers:{"x-admin-key":key,"content-type":"application/json"},body:body&&JSON.stringify(body)}).then(async r=>{ const d=await r.json().catch(()=>({})); if(!r.ok) throw new Error(r.status===401?"Parol noto‘g‘ri.":r.status===503?"Baza hali ulanmagan (XOTIRA.md).":r.status===429?"Ko‘p urinish. Kuting.":"Xatolik yuz berdi."); return d; });
+async function load(){
+  try{ const {items}=await api("GET"); const n=items.filter(x=>x.status==="pending").length;
+    $("msg").textContent="Tekshiruvda: "+n+", jami: "+items.length; $("login").hidden=true;
+    $("list").innerHTML=items.map(x=>'<li>'+(x.image?'<a href="'+esc(x.image)+'" target="_blank" rel="noopener"><img src="'+esc(x.image)+'" alt=""></a>':"")+'<div><b>'+esc(x.title)+'</b><span>'+esc([x.status==="pending"?"Tekshiruvda":"Saytda",x.type,x.region,x.district,x.year].filter(Boolean).join(", "))+'</span><p>'+esc(x.story)+'</p><span>Yuborgan: '+esc(x.author||"—")+'. Aloqa: '+esc(x.contact||"—")+'</span><div class="acts">'
+      +'<button class="btn" data-a="'+(x.status==="pending"?"approved":"pending")+'" data-id="'+x.id+'">'+(x.status==="pending"?"Tasdiqlash":"Saytdan yashirish")+'</button><button class="ghost" data-a="delete" data-id="'+x.id+'">Butunlay o‘chirish</button></div></div></li>').join("");
+  }catch(e){ $("msg").textContent=e.message; }
+}
+$("login").addEventListener("submit",e=>{ e.preventDefault(); key=$("key").value; load(); });
+$("list").addEventListener("click",async e=>{ const b=e.target.closest("[data-a]"); if(!b) return;
+  if(b.dataset.a==="delete"&&!b.dataset.sure){ b.dataset.sure=1; b.textContent="Yana bosing: o‘chiriladi"; return; }
+  b.disabled=true;
+  try{ await (b.dataset.a==="delete"?api("DELETE",{id:b.dataset.id}):api("PATCH",{id:b.dataset.id,status:b.dataset.a})); await load(); }catch(err){ $("msg").textContent=err.message; b.disabled=false; }
+});
+})();
+</script></body></html>

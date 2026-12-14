@@ -1,6 +1,14 @@
 {
   "rewrites": [
     {
+      "source": "/xotira",
+      "destination": "/xotira.html"
+    },
+    {
+      "source": "/xotira-admin",
+      "destination": "/xotira-admin.html"
+    },
+    {
       "source": "/edu",
       "destination": "/edu.html"
     },
