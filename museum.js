@@ -1,53 +1,67 @@
 /* TURON MUSEUM — kutubxonasiz WebGL2 virtual zal. Eksponatlar arxivdagi mahalliy rasmlar. */
 (function(){
 "use strict";
+/* Zallar davrlar bo'yicha. L = arxivdagi mahalliy rasm, C = Wikimedia Commons, M = Metropolitan muzeyi */
+const L=(f,note,o)=>Object.assign({f,note},o), C=(file,t,d,note,s)=>({file,t,d,note,s}), M=(id,t,d,note,img)=>({met:id,t,d,note,img});
 const HALLS=[
- {name:"Samarqand rangli suratlarda",wall:[.12,.22,.42],items:[
-  ["shohi-zinda","Ravoq ostida o‘tirgan uch kishi, atrofida koshinli devorlar."],
-  ["sherdor","Qovurg‘ali gumbaz va koshin naqshli minora yaqindan."],
-  ["gazlama-sotuvchisi","Do‘konida matolar orasida o‘tirgan savdogar."],
-  ["talabalar","Hovlida to‘planib o‘tirgan talabalar."],
-  ["qovun-sotuvchisi","Qovunlar terilgan rasta va sotuvchi."],
-  ["keksa-kishi","Keksa kishining to‘liq bo‘yli portreti."]]},
- {name:"Bozor va hunarmandlar",wall:[.40,.15,.13],items:[
-  ["mis-furush","Mis ko‘za va laganlar osilgan do‘konlar."],
-  ["yogoch-idishlar","Yog‘och idishlar, elaklar va arqonlar rastasi."]]},
- {name:"Qo‘lyozma va xaritalar",wall:[.08,.30,.28],items:[
-  ["boburnoma-w596","«Boburnoma» qo‘lyozmasining charm muqovasi."],
-  ["xarita-markaziy-osiyo","Markaziy Osiyoning eski bosma xaritasi."],
-  ["xarita-etnografik","Osiyo Rossiyasining etnografik xaritasi."]]},
- {name:"Afrosiyob devoriy suratlari, Samarqand",wall:[.34,.22,.10],items:[],date:"648–651",src:"Afrosiyob devoriy surati",remote:[
-  ["Ambassadors from Chaganian (central figure, inscription of the neck), and Chach (modern Tashkent) to king Varkhuman of Samarkand. 648-651 CE, Afrasiyab Museum, Samarkand, Uzbekistan.jpg","Chag‘oniyon va Choch elchilari","So‘g‘d hukmdori Varxuman huzuridagi elchilar tasviri."],
-  ["Tang Dynasty emissaries at the court of Varkhuman in Samarkand carrying silk and a string of silkworm cocoons, 648-651 CE, Afrasiyab murals, Samarkand.jpg","Xitoy elchilari","Varxuman saroyiga ipak va pilla olib kelgan elchilar."],
-  ["Turkish officers during a audience with king Varkhuman of Samarkand. 648-651 CE, Afrasiyab, Samarkand.jpg","Turk amaldorlari","Varxuman qabulidagi turk amaldorlari tasviri."],
-  ["Afrasiab - details from The Ambassadors' Painting 3 - great procession.JPG","Katta yurish","«Elchilar devoriy surati»dagi tantanali yurish parchasi."],
-  ["Delegate from Chaganian in the Afrasiab murals 650 CE.jpg","Chag‘oniyon elchisi","Chag‘oniyondan kelgan elchi tasviri."],
-  ["Turkish dignitaries visiting king Varkhuman, One of them is labeled as coming from Argi, Karashahr in modern Xinjiang. 7th century CE.jpg","Turkiy a’yonlar","Varxuman huzuriga kelgan turkiy a’yonlar."],
-  ["Afrasiab-samarcand museum of history-1120665.jpg","Afrosiyob muzeyi ekspozitsiyasi","Samarqanddagi Afrosiyob muzeyidan lavha.",""]]},
- {name:"Surxondaryo topilmalari",wall:[.30,.12,.30],items:[],src:"Surxondaryo yodgorliklari",remote:[
-  ["Termez Dalvarzin Tepe 1st-3rd cent CE Head of a Prince.jpg","Dalvarzintepa shahzodasi boshi","Dalvarzintepadan topilgan shahzoda haykalining boshi.","I–III asrlar"],
-  ["Dalverzin Tepe, Head.jpg","Dalvarzintepa haykal boshi","Dalvarzintepadan topilgan haykal boshi."],
-  ["Balalyk Tepe, National Termez Archaeological Museum in Uzbekistan.jpg","Bololiktepa, Termiz muzeyida","Termiz arxeologiya muzeyidagi Bololiktepa namunasi."],
-  ["Balalyk Tepe painting, 1st half of 7th century CE.jpg","Bololiktepa devoriy surati","Bololiktepa saroyidagi devoriy surat.","VII asrning birinchi yarmi"],
-  ["Balalyk Tepe festivities.jpg","Bololiktepa bazmi","Bazm manzarasi tasvirlangan devoriy surat."],
-  ["Balalyk Tepe mural detail.jpg","Bololiktepa surati parchasi","Devoriy suratning yaqindan ko‘rinishi."]]},
- {name:"Varaxsha va Xorazm",wall:[.10,.24,.34],items:[],src:"Buxoro va Xorazm yodgorliklari",remote:[
-  ["Wall Paintings in the Palace at Varakhsha.jpg","Varaxsha saroyi devoriy surati","Buxoro yaqinidagi Varaxsha saroyidan devoriy surat."],
-  ["Fregio rosso, palazzo di varakhsha, camera 11, pareti sud ed est (parz), VII-VIII sec, 01.JPG","Varaxshaning qizil zali","Saroy devorining qizil fonli bezagi.","VII–VIII asrlar"],
-  ["Koi-Krylgan-Kala.jpg","Qo‘yqirilganqal’a","Xorazmdagi qadimgi qal’a yodgorligi."],
-  ["Koi Krylgan Kala (reconstruction).jpg","Qo‘yqirilganqal’a tiklanishi","Qal’aning zamonaviy rekonstruksiya tasviri, asl eksponat emas."]]}
+ {name:"Qadimgi davr",wall:[.30,.14,.10],items:[
+  C("Koi-Krylgan-Kala.jpg","Qo‘yqirilganqal’a","Qadimgi davr","Xorazmdagi qadimgi qal’a yodgorligi.","Xorazm"),
+  C("Toprak Kala (Khorezm, Ouzbékistan) (5609441904).jpg","Tuproqqal’a xarobalari","Qadimgi davr","Yodgorlikning bizning davrimizda olingan surati.","Xorazm"),
+  C("Termez Dalvarzin Tepe 1st-3rd cent CE Head of a Prince.jpg","Dalvarzintepa shahzodasi boshi","I–III asrlar","Dalvarzintepadan topilgan shahzoda haykalining boshi.","Surxondaryo"),
+  C("Dalverzin Tepe, Head.jpg","Dalvarzintepa haykal boshi","Qadimgi davr","Dalvarzintepadan topilgan haykal boshi.","Surxondaryo")]},
+ {name:"Ilk o‘rta asrlar, VI–VIII asrlar",wall:[.34,.22,.10],items:[
+  C("Ambassadors from Chaganian (central figure, inscription of the neck), and Chach (modern Tashkent) to king Varkhuman of Samarkand. 648-651 CE, Afrasiyab Museum, Samarkand, Uzbekistan.jpg","Chag‘oniyon va Choch elchilari","648–651","So‘g‘d hukmdori Varxuman huzuridagi elchilar tasviri.","Afrosiyob muzeyi, Samarqand"),
+  C("Tang Dynasty emissaries at the court of Varkhuman in Samarkand carrying silk and a string of silkworm cocoons, 648-651 CE, Afrasiyab murals, Samarkand.jpg","Xitoy elchilari","648–651","Varxuman saroyiga ipak va pilla olib kelgan elchilar.","Afrosiyob devoriy surati"),
+  C("Turkish officers during a audience with king Varkhuman of Samarkand. 648-651 CE, Afrasiyab, Samarkand.jpg","Turk amaldorlari","648–651","Varxuman qabulidagi turk amaldorlari tasviri.","Afrosiyob devoriy surati"),
+  C("Afrasiab - details from The Ambassadors' Painting 3 - great procession.JPG","Katta yurish","648–651","Tantanali yurish parchasi.","Afrosiyob devoriy surati"),
+  C("Delegate from Chaganian in the Afrasiab murals 650 CE.jpg","Chag‘oniyon elchisi","648–651","Chag‘oniyondan kelgan elchi tasviri.","Afrosiyob devoriy surati"),
+  C("Turkish dignitaries visiting king Varkhuman, One of them is labeled as coming from Argi, Karashahr in modern Xinjiang. 7th century CE.jpg","Turkiy a’yonlar","VII asr","Varxuman huzuriga kelgan turkiy a’yonlar.","Afrosiyob devoriy surati"),
+  C("Balalyk Tepe painting, 1st half of 7th century CE.jpg","Bololiktepa devoriy surati","VII asrning birinchi yarmi","Bololiktepa saroyidagi devoriy surat.","Surxondaryo"),
+  C("Balalyk Tepe festivities.jpg","Bololiktepa bazmi","VII asr","Bazm manzarasi tasvirlangan devoriy surat.","Surxondaryo"),
+  C("Balalyk Tepe mural detail.jpg","Bololiktepa surati parchasi","VII asr","Devoriy suratning yaqindan ko‘rinishi.","Surxondaryo"),
+  C("Balalyk Tepe, National Termez Archaeological Museum in Uzbekistan.jpg","Bololiktepa, Termiz muzeyida","VII asr","Termiz arxeologiya muzeyidagi Bololiktepa namunasi.","Termiz arxeologiya muzeyi"),
+  C("Wall Paintings in the Palace at Varakhsha.jpg","Varaxsha saroyi devoriy surati","VII–VIII asrlar","Buxoro yaqinidagi Varaxsha saroyidan devoriy surat.","Buxoro"),
+  C("Fregio rosso, palazzo di varakhsha, camera 11, pareti sud ed est (parz), VII-VIII sec, 01.JPG","Varaxshaning qizil zali","VII–VIII asrlar","Saroy devorining qizil fonli bezagi.","Buxoro")]},
+ {name:"Somoniylar davri, X–XI asrlar",wall:[.10,.28,.18],items:[
+  M("449711","Arabcha yozuvli kosa","X asr oxiri – XI asr","Samarqandda yasalgan deb taxmin qilinadi, Nishopurda qazib olingan. Nyu-Yorkda saqlanadi.","https://collectionapi.metmuseum.org/api/collection/v1/iiif/449711/898835/main-image"),
+  M("449721","Yozuvli kosa","X asr","Nishopur yoki Samarqandda yasalgan, Nishopurda qazib olingan. Nyu-Yorkda saqlanadi.","https://collectionapi.metmuseum.org/api/collection/v1/iiif/449721/906126/main-image")]},
+ {name:"Temuriylar va Boburiylar, XV–XVI asrlar",wall:[.08,.30,.28],items:[
+  C("Ulugh Beg, Timurid painting 1425-50.jpg","Ulug‘bek tasviri","1425–1450","Temuriylar davri rassomligida Ulug‘bek.","Temuriylar miniatyurasi"),
+  M("451958","Bobur va Sulton Ali Mirzo uchrashuvi","taxm. 1590","«Boburnoma»dan varaq: Samarqand yaqinidagi uchrashuv. Nyu-Yorkda saqlanadi."),
+  M("451959","Bobur mehmon qabul qilmoqda","taxm. 1590","«Boburnoma»dan varaq. Nyu-Yorkda saqlanadi."),
+  M("458378","Hindistonning uch daraxti","XVI asr oxiri","«Boburnoma»dan varaq. Nyu-Yorkda saqlanadi."),
+  L("boburnoma-w596","«Boburnoma» qo‘lyozmasining charm muqovasi. AQShdagi Uolters muzeyida.")]},
+ {name:"XIX asr Turkistoni",wall:[.40,.15,.13],items:[
+  C("Двери Тимура (Тамерлана).jpg","Temur eshiklari","1871–1872","Rus rassomi V. Vereshchaginning asari.","V. Vereshchagin"),
+  C("Нищие в Самарканде.jpg","Samarqanddagi gadolar","XIX asr","V. Vereshchaginning Samarqand mavzusidagi asari.","V. Vereshchagin"),
+  C("У дверей мечети.jpg","Masjid eshigi oldida","XIX asr","V. Vereshchaginning asari.","V. Vereshchagin"),
+  L("mis-furush","Mis ko‘za va laganlar osilgan do‘konlar."),
+  L("yogoch-idishlar","Yog‘och idishlar, elaklar va arqonlar rastasi."),
+  L("xarita-markaziy-osiyo","Markaziy Osiyoning eski bosma xaritasi."),
+  L("xarita-etnografik","Osiyo Rossiyasining etnografik xaritasi.")]},
+ {name:"XX asr boshi rangli suratlarda",wall:[.12,.22,.42],items:[
+  C("Alim Khan (1880–1944), Emir of Bukhara, photographed by S.M. Prokudin-Gorskiy in 1911.jpg","Buxoro amiri Olimxon","1911","Prokudin-Gorskiy olgan rangli surat.","AQSh Kongressi kutubxonasi to‘plami"),
+  L("shohi-zinda","Ravoq ostida o‘tirgan uch kishi, atrofida koshinli devorlar."),
+  L("sherdor","Qovurg‘ali gumbaz va koshin naqshli minora yaqindan."),
+  L("gazlama-sotuvchisi","Do‘konida matolar orasida o‘tirgan savdogar."),
+  L("talabalar","Hovlida to‘planib o‘tirgan talabalar."),
+  L("qovun-sotuvchisi","Qovunlar terilgan rasta va sotuvchi."),
+  L("keksa-kishi","Keksa kishining to‘liq bo‘yli portreti.")]}
 ];
-const EX=[];
-HALLS.forEach((h,hi)=>{ h.items.forEach(([f,note])=>{ const a=(window.ARXIV||[]).find(x=>x.img&&x.img.includes("/"+f+"."));
-  if(a) EX.push({hall:hi,note,src:a.img,t:a.t,d:a.d,s:a.s,h:a.h,u:a.u}); });
-  (h.remote||[]).forEach(([file,t,note,d])=>{ const n=encodeURIComponent(file); EX.push({hall:hi,note,t,d:d!==undefined?d:(h.date||""),s:h.src+", Wikimedia Commons",h:"Foydalanish shartini fayl sahifasida tekshiring",
-    src:"https://commons.wikimedia.org/wiki/Special:FilePath/"+n+"?width=1024",u:"https://commons.wikimedia.org/wiki/File:"+n,remote:true}); }); });
+const EX=[], met=id=>"https://www.metmuseum.org/art/collection/search/"+id;
+HALLS.forEach((h,hi)=>h.items.forEach(x=>{
+  if(x.f){ const a=(window.ARXIV||[]).find(y=>y.img&&y.img.includes("/"+x.f+"."));
+    if(a) EX.push({hall:hi,note:x.note,src:a.img,t:a.t,d:a.d,s:a.s,h:a.h,u:a.u}); }
+  else if(x.met) EX.push({hall:hi,note:x.note,t:x.t,d:x.d,s:"Metropolitan muzeyi, Nyu-York",h:"Ochiq mulk (Public Domain)",u:met(x.met),src:x.img||"",met:x.met,remote:true});
+  else { const n=encodeURIComponent(x.file); EX.push({hall:hi,note:x.note,t:x.t,d:x.d,s:x.s+", Wikimedia Commons",h:"Foydalanish shartini fayl sahifasida tekshiring",
+    src:"https://commons.wikimedia.org/wiki/Special:FilePath/"+n+"?width=1024",u:"https://commons.wikimedia.org/wiki/File:"+n,remote:true}); }
+}));
 const $=id=>document.getElementById(id);
 
 /* ---------- katalog (WebGL bo'lmasa ham ishlaydi) ---------- */
 const esc=s=>String(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 $("cat").innerHTML=HALLS.map((h,hi)=>'<section><h3>'+esc(h.name)+'</h3><ul>'+EX.map((e,i)=>e.hall!==hi?"":
-  '<li><button type="button" data-ex="'+i+'"><img src="'+e.src+'" alt="" loading="lazy" onerror="this.style.visibility=\'hidden\'"><span>'+esc(e.t)+'</span></button></li>').join("")+'</ul></section>').join("");
+  '<li><button type="button" data-ex="'+i+'"><img '+(e.src?'src="'+e.src+'" ':'')+'alt="" loading="lazy" onerror="this.style.visibility=\'hidden\'"><span>'+esc(e.t)+'</span></button></li>').join("")+'</ul></section>').join("");
 let cur=-1, go=()=>{};
 function card(i){ const e=EX[i]; cur=i;
   $("c-title").textContent=e?e.t:"Muzeyga xush kelibsiz";
@@ -139,17 +153,22 @@ function hang(e,i,source,a){ let w=3.2,h=w/a; if(h>2.7){h=2.7;w=h*a;} e.pw=w;e.p
 EX.forEach((e,i)=>{ const img=new Image();
   if(e.remote){ hang(e,i,framed(null,"Surat yuklanmoqda…"),4/3); done();
     const swap=c=>{ const t=mkTex(c,false), old=T["ex"+i]; T["ex"+i]=t; gl.deleteTexture(old); draw(); };
-    img.crossOrigin="anonymous"; img.onload=()=>swap(framed(img)); img.onerror=()=>swap(framed(null,"Surat bu yerda ochilmadi. Manbada ko‘ring.")); img.src=e.src; return; }
+    const fail=()=>swap(framed(null,"Surat bu yerda ochilmadi. Manbada ko‘ring."));
+    img.crossOrigin="anonymous"; img.onload=()=>swap(framed(img)); img.onerror=fail;
+    if(e.src) img.src=e.src;
+    else fetch("https://collectionapi.metmuseum.org/public/collection/v1/objects/"+e.met).then(r=>r.json()).then(j=>{ if(!j.primaryImageSmall) return fail();
+      img.src=e.src=j.primaryImageSmall; const c=document.querySelector('#cat [data-ex="'+i+'"] img'); if(c){ c.style.visibility=""; c.src=e.src; } }).catch(fail);
+    return; }
   img.onload=()=>{ hang(e,i,img,img.width/img.height); done(); }; img.onerror=()=>{ lamps[i]=[0,-99,0]; done(); }; img.src=e.src; });
 function done(){ if(--left) return; upload(); draw(); }
 
 /* ---------- WebGL ---------- */
 function sh(t,src){ const s=gl.createShader(t); gl.shaderSource(s,"#version 300 es\nprecision highp float;\n"+src); gl.compileShader(s); if(!gl.getShaderParameter(s,gl.COMPILE_STATUS)) throw Error(gl.getShaderInfoLog(s)); return s; }
-const N=Math.max(1,EX.length), pr=gl.createProgram();
+const NL=12, pr=gl.createProgram();
 gl.attachShader(pr,sh(gl.VERTEX_SHADER,`layout(location=0) in vec3 p; layout(location=1) in vec3 n; layout(location=2) in vec2 u; uniform mat4 vp; out vec3 P,Nn; out vec2 U; void main(){P=p;Nn=n;U=u;gl_Position=vp*vec4(p,1.);}`));
-gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,`in vec3 P,Nn; in vec2 U; uniform sampler2D t; uniform vec3 col,eye; uniform float glow; uniform vec3 lamp[${N}]; out vec4 o;
+gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,`in vec3 P,Nn; in vec2 U; uniform sampler2D t; uniform vec3 col,eye; uniform float glow; uniform vec3 lamp[${NL}]; out vec4 o;
 void main(){ vec3 n=normalize(Nn); if(dot(n,eye-P)<0.) n=-n; vec3 base=texture(t,U).rgb*col;
-float l=0.; for(int i=0;i<${N};i++){ vec3 d=lamp[i]-P; float r=length(d); if(r>8.) continue; vec3 L=d/r; vec3 axis=normalize(vec3(-sign(lamp[i].x)*.5,.87,0.));
+float l=0.; for(int i=0;i<${NL};i++){ vec3 d=lamp[i]-P; float r=length(d); if(r>8.) continue; vec3 L=d/r; vec3 axis=normalize(vec3(-sign(lamp[i].x)*.5,.87,0.));
  float cone=smoothstep(.72,.97,dot(L,axis)); l+=max(dot(n,L),0.)*cone*10./(1.+r*r); }
 float amb=.5+.16*n.y+.08*abs(n.x);
 vec3 c=base*(amb*vec3(.95,.95,1.)+l*vec3(1.,.9,.72)); c=mix(c,base,glow);
@@ -159,7 +178,7 @@ const U=n=>gl.getUniformLocation(pr,n), uVp=U("vp"), uCol=U("col"), uGlow=U("glo
 let meshes=[];
 function upload(){ meshes=[...parts.values()].map(p=>{ const vao=gl.createVertexArray(); gl.bindVertexArray(vao); const b=gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER,b); gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(p.v),gl.STATIC_DRAW);
     [[3,0],[3,12],[2,24]].forEach(([n,o],i)=>{gl.enableVertexAttribArray(i);gl.vertexAttribPointer(i,n,gl.FLOAT,false,32,o)}); return {vao,n:p.v.length/8,tex:p.tex,col:p.col,glow:p.glow}; });
-  gl.uniform3fv(uLamp,new Float32Array(Array.from({length:N},(_,i)=>lamps[i]||[0,-99,0]).flat())); }
+  }
 const FOV=1.05, cam={x:0,z:START+1,yaw:0,pitch:0};
 let queued=false, path=null, tour=false, timer=0;
 function draw(){ if(!queued){ queued=true; requestAnimationFrame(render); } }
@@ -176,6 +195,8 @@ function render(now){ queued=false;
     if(k>=1){ path=null; if(tour) timer=setTimeout(()=>step(1),6000); } }
   const dpr=Math.min(2,devicePixelRatio||1), w=cv.clientWidth*dpr|0, h=cv.clientHeight*dpr|0; if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h}
   const m=mats(); gl.viewport(0,0,w,h); gl.enable(gl.DEPTH_TEST); gl.clearColor(.04,.05,.09,1); gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+  const near=lamps.filter(Boolean).sort((a,b)=>Math.abs(a[2]-m.eye[2])-Math.abs(b[2]-m.eye[2])).slice(0,NL); while(near.length<NL) near.push([0,-99,0]);
+  gl.uniform3fv(uLamp,new Float32Array(near.flat()));
   gl.uniformMatrix4fv(uVp,false,m.vp); gl.uniform3fv(uEye,m.eye);
   for(const p of meshes){ gl.bindTexture(gl.TEXTURE_2D,T[p.tex]); gl.uniform3fv(uCol,p.col); gl.uniform1f(uGlow,p.glow); gl.bindVertexArray(p.vao); gl.drawArrays(gl.TRIANGLES,0,p.n); }
   if(path) draw(); }
