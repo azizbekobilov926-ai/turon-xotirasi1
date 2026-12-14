@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="uz"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Turon arxiv | Turon xotirasi</title>
+<meta name="description" content="Qo‘lyozmalar, eski suratlar, xaritalar va ilmiy maqolalar, manbasi va foydalanish huquqi bilan.">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#ECE6DA">
+<link rel="canonical" href="https://turon-xotirasi1.vercel.app/arxiv">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Turon xotirasi">
+<meta property="og:locale" content="uz_UZ">
+<meta property="og:url" content="https://turon-xotirasi1.vercel.app/arxiv">
+<meta property="og:title" content="Turon arxiv | Turon xotirasi">
+<meta property="og:description" content="Qo‘lyozmalar, eski suratlar, xaritalar va ilmiy maqolalar, manbasi va foydalanish huquqi bilan.">
+<meta property="og:image" content="https://turon-xotirasi1.vercel.app/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="/sahifa.css">
+<style>
+.ar h1{font-size:clamp(2.4rem,7vw,3.8rem)}
+.ar-tabs{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.4rem 0 .8rem}
+.ar-tab{font:inherit;font-size:.9rem;background:var(--card);color:var(--ink);border:1px solid var(--line-2);border-radius:999px;padding:.4rem .9rem;cursor:pointer}
+.ar-tab[aria-pressed="true"]{background:#1F4A8F;border-color:#1F4A8F;color:#fff}
+#ar-q{width:100%;max-width:420px;font:inherit;padding:.7rem 1rem;background:var(--card);color:var(--ink);border:1px solid var(--line-2);border-radius:2px}
+.ar-grid{display:grid;gap:1rem;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));margin:1rem 0 3rem}
+.ar-card{display:flex;flex-direction:column;gap:.35rem;background:var(--card);border:1px solid var(--line);border-radius:2px;padding:.8rem .9rem 1rem;text-decoration:none;color:var(--ink)}
+.ar-card[hidden]{display:none}
+.ar-card:hover{border-color:var(--lapis)}
+.ar-pic{aspect-ratio:4/3;background:var(--paper-2);display:flex;align-items:center;justify-content:center;overflow:hidden;color:var(--ink-3);font-size:.85rem}
+.ar-pic img{width:100%;height:100%;object-fit:contain}
+.ar-card b{font-family:var(--f-display);font-size:1.3rem;font-weight:600;line-height:1.2}
+.ar-card i{font-size:.85rem;color:var(--ink-2)}
+.ar-meta{font-size:.78rem;color:var(--ink-3);line-height:1.4}
+@media (max-width:719px){.top{position:static}}
+</style>
+</head><body>
+<header class="top"><div class="wrap top__in">
+  <a class="brand" href="/"><svg viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6"><rect x="8" y="8" width="24" height="24"/><rect x="8" y="8" width="24" height="24" transform="rotate(45 20 20)"/><circle cx="20" cy="20" r="5"/></g></svg><b>Turon xotirasi</b></a>
+  <nav aria-label="Asosiy"><a href="/#xronologiya">Xronologiya</a><a href="/#xarita">Xarita</a><a href="/#shaxslar">Shaxslar</a><a href="/#obidalar">Obidalar</a><a href="/#maqolalar">Maqolalar</a><a href="/test">Test</a><a href="/ai">Turon AI</a><a href="/arxiv" aria-current="page">Arxiv</a></nav>
+</div></header>
+<main class="wrap ar">
+<p class="kicker">1-versiya</p>
+<h1>Turon arxiv</h1>
+<p class="lead">Qo‘lyozmalar, eski suratlar, xaritalar va ilmiy maqolalar.</p>
+<p class="meta">Har bir materialda manbasi va foydalanish huquqi ko‘rsatilgan. Asl nusxa karta bosilganda ochiladi.</p>
+<div class="ar-tabs" id="ar-tabs"></div>
+<input id="ar-q" type="search" placeholder="Qidirish: Samarqand, Bobur…" aria-label="Arxivdan qidirish">
+<p class="meta" id="ar-count" role="status"></p>
+<div class="ar-grid" id="ar-grid"></div>
+</main>
+
+<footer class="foot"><div class="wrap">
+  <span>© 2026 Turon xotirasi. Ta’lim maqsadlarida foydalanish mumkin.</span>
+  <span>Ma’lumotlar Narshaxiy, Beruniy, Yazdiy, Bobur, Abulg‘oziy asarlari va akademik nashrlarga tayanadi. <a href="/#loyiha">Manbalar</a></span>
+</div></footer>
+<script src="/arxiv-data.js"></script>
+<script src="/arxiv.js"></script>
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body></html>

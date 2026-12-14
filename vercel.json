@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/arxiv",
+      "destination": "/arxiv.html"
+    },
+    {
       "source": "/ai",
       "destination": "/ai.html"
     },
