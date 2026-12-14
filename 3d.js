@@ -21,6 +21,7 @@ const M={
   green: tex((g,s)=>{ bricks(g,s,"#2e8f7f"); diamonds(g,s,"#d9d2b4",5,64); diamonds(g,s,"#1d3d7d",10,128); }),
   dark: tex((g,s)=>{ fill(g,"#3b3540",0,0,s,s); diamonds(g,s,"rgba(60,130,150,.35)",5,64); }),
   ground: tex((g,s)=>{ fill(g,"#cbb999",0,0,s,s); g.strokeStyle="rgba(90,70,45,.22)"; g.lineWidth=2; for(let i=0;i<=s;i+=64){ g.strokeRect(i,0,0,s); g.strokeRect(0,i,s,0); } }),
+  weave: tex((g,s)=>{ fill(g,"#c9a06a",0,0,s,s); for(let y=0,j=0;y<s;y+=32,j++) for(let x=0,i=0;x<s;x+=32,i++){ for(let k=0;k<4;k++){ fill(g,"rgba(80,45,15,.34)",(i+j)%2?x:x+k*8,(i+j)%2?y+k*8:y,(i+j)%2?32:3,(i+j)%2?3:32); } fill(g,"#e3c28e",x+13,y+13,6,6); } }),
   wood: tex((g,s)=>fill(g,"#3a2a1e",0,0,s,s))
 };
 
@@ -44,7 +45,7 @@ function box(m,x0,y0,z0,x1,y1,z1,s){
 /* aylanma jism: prof = [[radius,y],...] */
 function lathe(m,cx,cz,prof,seg=36,ribs=0,depth=0,reps=4){
   const pt=(i,k)=>{ const a=i/seg*Math.PI*2; const r=prof[k][0]*(ribs?1+depth*Math.abs(Math.sin(a*ribs/2)):1); return [cx+Math.sin(a)*r, prof[k][1], cz+Math.cos(a)*r]; };
-  const nr=(i,k)=>{ if(ribs) return null; const a=i/seg*Math.PI*2, p=prof[Math.max(0,k-1)], q=prof[Math.min(prof.length-1,k+1)]; const dr=q[0]-p[0], dy=q[1]-p[1], l=Math.hypot(dr,dy)||1; return [Math.sin(a)*dy/l,-dr/l,Math.cos(a)*dy/l]; };
+  const nr=(i,k)=>{ if(ribs||seg<=8) return null; const a=i/seg*Math.PI*2, p=prof[Math.max(0,k-1)], q=prof[Math.min(prof.length-1,k+1)]; const dr=q[0]-p[0], dy=q[1]-p[1], l=Math.hypot(dr,dy)||1; return [Math.sin(a)*dy/l,-dr/l,Math.cos(a)*dy/l]; };
   let v=0; for(let k=0;k<prof.length-1;k++){ const len=Math.hypot(prof[k+1][0]-prof[k][0],prof[k+1][1]-prof[k][1])/4;
     for(let i=0;i<seg;i++){ const u0=i/seg*reps,u1=(i+1)/seg*reps, a=pt(i,k),b=pt(i+1,k),c=pt(i+1,k+1),d=pt(i,k+1);
       tri(m,a,b,c,[u0,-v],[u1,-v],[u1,-v-len],nr(i,k),nr(i+1,k),nr(i+1,k+1)); tri(m,a,c,d,[u0,-v],[u1,-v-len],[u0,-v-len],nr(i,k),nr(i+1,k+1),nr(i,k+1)); }
@@ -70,9 +71,9 @@ function minaret(x,z,h,r){
   lathe("girih",x,z,[[r,0],[r*.76,h*.86]],28,0,0,4); lathe("band",x,z,[[r*.8,h*.76],[r*.78,h*.84]],28,0,0,6);
   lathe("wood",x,z,[[r*.76,h*.86],[r*1.02,h*.92]],14,14,.12); lathe("tile",x,z,[[r*1.12,h*.92],[r*1.12,h*.95],[r*.6,h*.96]],28);
 }
-function dome(x,z,y,r,ribbed){
-  lathe("band",x,z,[[r*.86,y],[r*.86,y+r*.35]],36,0,0,8); lathe("girih",x,z,[[r*.86,y+r*.35],[r*.86,y+r*.8]],36,0,0,8);
-  const b=y+r*.8, pr=[[.86,0],[1.0,.22],[1.06,.5],[1.0,.82],[.82,1.1],[.55,1.33],[.26,1.48],[.04,1.58]].map(([a,c])=>[a*r,b+c*r]);
+function dome(x,z,y,r,ribbed,drum=.8){
+  lathe("band",x,z,[[r*.86,y],[r*.86,y+r*.35]],36,0,0,8); lathe("girih",x,z,[[r*.86,y+r*.35],[r*.86,y+r*drum]],36,0,0,8);
+  const b=y+r*drum, pr=[[.86,0],[1.0,.22],[1.06,.5],[1.0,.82],[.82,1.1],[.55,1.33],[.26,1.48],[.04,1.58]].map(([a,c])=>[a*r,b+c*r]);
   lathe("dome",x,z,pr,ribbed?128:40,ribbed?32:0,.06,8); lathe("wood",x,z,[[.18,b+r*1.56],[.5,b+r*1.66],[.1,b+r*1.76],[.05,b+r*2]],8);
 }
 /* peshtoq (bosh portal) */
@@ -121,6 +122,58 @@ const SITES={
       [["green",4],["band",1.3],["tile",3.5],["dome",1.8],["green",3],["girih",2],["tile",4],["band",1.3],["green",3.6],["dome",2]].forEach(([m,h])=>{ lathe(m,0,0,[[R(y),y],[R(y+h),y+h]],64,0,0,10); lathe("brick",0,0,[[R(y+h)+.12,y+h-.15],[R(y+h)+.12,y+h]],64); y+=h; });
       lathe("brick",0,0,[[R(y),y],[.1,y+.3]],64);
       place(-15,-3,0,()=>{ archWall(0,0,14,11,0,7,4.5,8.5,2,"girih","dark"); box("brick",-7,0,-14,7,11,-2.05); dome(0,-7,11,3.6,false); });
+    } }
+  ,guriamir:{ name:"Go‘ri Amir maqbarasi", city:"Samarqand", cam:{t:[0,16,0],d:78,yaw:.3,pitch:.14},
+    facts:["1403–1404-yillarda qurila boshlagan","Temuriylar xilxonasi: Temur, Shohrux, Mironshoh, Ulug‘bek","Qovurg‘ali feruza gumbaz baland barabanda"], page:"/obida/guriamir",
+    build(){
+      lathe("girih",0,0,[[11,0],[11,13]],8,0,0,16); lathe("band",0,0,[[11.2,11.8],[11.2,13]],8,0,0,16); lathe("brick",0,0,[[11.2,13],[6,13.2]],8);
+      dome(0,0,13,8,true,1.25);
+      portal(0,13,18,13.2,3.5); minaret(-17,6,27,2); minaret(17,6,27,2);
+      for(const x of [-11.5,11.5]) place(x,13.2,0,()=>{ archWall(0,0,9,8,0,4,3,5.6,1.2,"girih","dark",12); box("brick",-4.5,0,-3,4.5,8,-1.25); });
+    } },
+  somoniy:{ name:"Ismoil Somoniy maqbarasi", city:"Buxoro", cam:{t:[0,7,0],d:36,yaw:.55,pitch:.2},
+    facts:["IX asr oxiri – X asr boshi","Somoniylar sulolasi xilxonasi","Pishiq g‘ishtdan to‘qilgan naqshlar"], page:"/obida/somoniy",
+    build(){
+      for(let i=0;i<4;i++) place(0,0,i*Math.PI/2,()=>{ archWall(0,0,10,8.4,5.4,4.6,3.8,6.6,1.6,"weave","dark",18);
+        for(let k=0;k<10;k++) archWall(-4.5+k,8.4,1,1.8,5.4,.6,.7,1.3,.5,"weave","dark",6);
+        box("weave",-5.2,10.2,4.6,5.2,10.8,5.6,2); });
+      box("weave",-3.7,0,-3.7,3.7,10.6,3.7);
+      for(const x of [-5.3,5.3]) for(const z of [-5.3,5.3]){ lathe("weave",x,z,[[.95,0],[.8,10.8]],20); lathe("weave",x*.88,z*.88,[[.9,10.8],[.85,11.5],[.55,12.1],[.05,12.4]],20); }
+      lathe("weave",0,0,[[4.6,10.8],[4.5,12],[3.9,13.6],[2.8,14.8],[1.4,15.5],[.05,15.8]],48,0,0,8);
+    } },
+  chorminor:{ name:"Chor Minor", city:"Buxoro", cam:{t:[0,8,0],d:44,yaw:.45,pitch:.2},
+    facts:["1807-yilda qurilgan","Xalifa Niyozqul mablag‘iga bunyod etilgan","Madrasa majmuasining kirish qismi"], page:"/obida/chorminor",
+    build(){
+      for(let i=0;i<4;i++) place(0,0,i*Math.PI/2,()=>archWall(0,0,10,10,5,4.4,4,7,1.6,"brick","dark",16));
+      box("brick",-3.3,0,-3.3,3.3,9.9,3.3); box("band",-5.1,10,-5.1,5.1,10.8,5.1,1);
+      [["girih",-1,-1],["tile",1,-1],["green",-1,1],["brick",1,1]].forEach(([m,a,b])=>{ const x=a*5.2,z=b*5.2;
+        lathe("brick",x,z,[[2.1,0],[2,12]],24); lathe(m,x,z,[[2.02,12],[2,14.5]],24); lathe("band",x,z,[[2.08,14.5],[2.08,15.4]],24);
+        lathe("dome",x,z,[[1.8,15.4],[2.15,16.2],[2.05,17.4],[1.5,18.4],[.7,19.1],[.05,19.4]],48,16,.06); });
+    } },
+  islomxoja:{ name:"Islom Xo‘ja minorasi", city:"Xiva", cam:{t:[2,22,0],d:88,yaw:.35,pitch:.12},
+    facts:["1908–1910-yillarda qurilgan","Xivaning eng baland minorasi","Balandligi manbalarda 45–56 metr deb ko‘rsatiladi"], page:"/obida/islomxoja",
+    build(){
+      lathe("brick",0,0,[[5,0],[4.8,1.5],[4.4,1.5]],48,0,0,10); const R=y=>4.5-(y-1.5)/42*2.4; let y=1.5;
+      [["brick",5],["green",1.5],["brick",3],["tile",2],["brick",4],["dome",1.2],["brick",4],["girih",2.5],["brick",3.5],["green",2],["brick",3.5],["tile",1.5],["brick",3],["band",1.3],["brick",2.5],["green",1.5]].forEach(([m,h])=>{ lathe(m,0,0,[[R(y),y],[R(y+h),y+h]],48,0,0,m==="brick"?8:6); y+=h; });
+      lathe("girih",0,0,[[R(y),y],[2.9,y+1.6],[2.5,y+1.8]],32); for(let i=0;i<8;i++) place(0,0,i/8*Math.PI*2,()=>{ X.ty=y+1.8; archWall(0,0,1.86,3,2.25,1.2,1.4,2.3,.6,"brick","dark",10); });
+      lathe("band",0,0,[[2.45,y+4.8],[2.6,y+5.6]],32); lathe("dome",0,0,[[2.6,y+5.6],[1.8,y+6.6],[.3,y+7.3],[.05,y+8.4]],32);
+      place(17,-3,0,()=>{ portal(0,11,13,1,3); arcade(5.5,17.5,3,4.6,0); arcade(-12,-5.5,2,4.6,0); dome(9,-7,9,3.4,false); });
+    } },
+  bibixonim:{ name:"Bibixonim masjidi", city:"Samarqand", cam:{t:[0,14,-8],d:125,yaw:.28,pitch:.27},
+    facts:["1399–1404-yillarda qurilgan","Peshtoq, keng hovli, bosh va ikki kichik masjid","XX asrda keng ko‘lamda tiklangan"], page:"/obida/bibixonim",
+    build(){
+      place(0,-34,0,()=>{ portal(0,30,36,1.5,7); minaret(-17,1,39,2.6); minaret(17,1,39,2.6); box("girih",-22,0,-30,22,16,-12); dome(0,-21,16,11,false,1.2); });
+      for(const side of [-1,1]){ place(side*30,0,-side*Math.PI/2,()=>{ portal(0,15,18,1,4); box("brick",-9,0,-16,9,11,-6); dome(0,-10,11,5.6,true,1); });
+        place(side*30,0,-side*Math.PI/2,()=>{ for(const e of [-1,1]) arcade(e<0?-34:7.5,e<0?-7.5:30,5,5,0); }); }
+      place(0,34,0,()=>{ portal(0,22,27,1,4); arcade(-30,-11,4,5,0); arcade(11,30,4,5,0); });
+      for(const x of [-32,32]) for(const z of [-34,34]) minaret(x,z,24,1.9);
+      box("brick",-2.2,0,-1.5,2.2,1.2,1.5); box("weave",-2.6,1.2,-1.8,-.2,2.6,1.8,2); box("weave",.2,1.2,-1.8,2.6,2.6,1.8,2);
+    } },
+  oqsaroy:{ name:"Oqsaroy peshtoqi (taxminiy tiklash)", city:"Shahrisabz", cam:{t:[0,22,0],d:100,yaw:.3,pitch:.1},
+    facts:["1380-yilda qurila boshlagan","Bugun ikki ulkan ustun saqlangan (qariyb 38 m)","Ravoq kengligi 22 metrdan ortiq bo‘lgan; bu yerda u taxminan tiklangan"], page:"/obida/oqsaroy",
+    build(){
+      portal(0,41,48,0,9);
+      for(const x of [-24,24]){ lathe("girih",x,0,[[5.6,0],[5.4,7]],8,0,0,8); minaret(x,0,50,4.4); }
     } }
 };
 
