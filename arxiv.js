@@ -9,6 +9,7 @@
     if (!src) return;
     var img = new Image(); img.alt = alt; img.loading = 'lazy';
     img.onload = function () { box.textContent = ''; box.appendChild(img); };
+    img.onerror = function () { box.textContent = 'Rasm ochilmadi — asl sahifada ko‘ring'; };
     img.src = src; box.appendChild(img);
   }
   function load(it, box) {
@@ -22,7 +23,7 @@
     }).catch(function () {});
   }
   var cards = window.ARXIV.map(function (it) {
-    var a = el('a', 'ar-card'); a.href = it.u; if (!it.img) { a.target = '_blank'; a.rel = 'noopener'; }
+    var a = el('a', 'ar-card'); a.href = it.u; if (it.k !== 'maqola') { a.target = '_blank'; a.rel = 'noopener'; }
     var pic = el('div', 'ar-pic'); pic.appendChild(el('span', '', KINDS[it.k])); a.appendChild(pic);
     a.appendChild(el('span', 'card__k', KINDS[it.k] + (it.d ? ' · ' + it.d : '')));
     a.appendChild(el('b', '', it.t));

@@ -2,63 +2,63 @@
 window.ARXIV=[
  {
   "k": "surat",
-  "t": "Samarqandlik gazlama sotuvchisi",
-  "o": "Prokudin-Gorskiy to‘plami. Torgovets materiiami. Samarkand",
-  "d": "1905–1915",
-  "s": "AQSh Kongressi kutubxonasi",
-  "h": "Nashrga ma’lum cheklov yo‘q (Kongress kutubxonasi)",
-  "u": "https://www.loc.gov/item/2018680238/",
-  "loc": "2018680238"
- },
- {
-  "k": "surat",
-  "t": "Samarqandlik talabalar guruhi",
-  "o": "Prokudin-Gorskiy to‘plami. Gruppa studentov. Samarkand",
-  "d": "1905–1915",
-  "s": "AQSh Kongressi kutubxonasi",
-  "h": "Nashrga ma’lum cheklov yo‘q (Kongress kutubxonasi)",
-  "u": "https://www.loc.gov/item/2018680220/",
-  "loc": "2018680220"
- },
- {
-  "k": "surat",
   "t": "Samarqandlik qovun sotuvchisi",
   "o": "Prokudin-Gorskiy to‘plami. Torgovets dyniami. Samarkand",
   "d": "1905–1915",
   "s": "AQSh Kongressi kutubxonasi",
   "h": "Nashrga ma’lum cheklov yo‘q (Kongress kutubxonasi)",
-  "u": "https://www.loc.gov/item/2018680241/",
-  "loc": "2018680241"
+  "u": "https://www.loc.gov/pictures/resource/prokc.21728/",
+  "img": "https://tile.loc.gov/storage-services/service/pnp/prokc/21700/21728r.jpg"
  },
  {
   "k": "surat",
-  "t": "Samarqandlik keksa kishi",
-  "o": "Prokudin-Gorskiy to‘plami. Starik sart (Babaika). Samarkand",
+  "t": "Samarqandlik non sotuvchisi",
+  "o": "Prokudin-Gorskiy to‘plami. Torgovets lepeshkami. Samarkand",
   "d": "1905–1915",
   "s": "AQSh Kongressi kutubxonasi",
   "h": "Nashrga ma’lum cheklov yo‘q (Kongress kutubxonasi)",
-  "u": "https://www.loc.gov/item/2018680195/",
-  "loc": "2018680195"
+  "u": "https://www.loc.gov/pictures/resource/prokc.21765/",
+  "img": "https://tile.loc.gov/storage-services/service/pnp/prokc/21700/21765r.jpg"
  },
  {
   "k": "surat",
-  "t": "Shohi Zinda majmuasiga kirish",
-  "o": "Prokudin-Gorskiy to‘plami. U vkhoda v prokhode mertvykh. Samarkand",
+  "t": "Registondagi sarrof",
+  "o": "Prokudin-Gorskiy to‘plami. Meniala na Registane. Samarkand",
   "d": "1905–1915",
   "s": "AQSh Kongressi kutubxonasi",
   "h": "Nashrga ma’lum cheklov yo‘q (Kongress kutubxonasi)",
-  "u": "https://www.loc.gov/item/2018680147/",
-  "loc": "2018680147"
+  "u": "https://www.loc.gov/pictures/resource/prokc.21739/",
+  "img": "https://tile.loc.gov/storage-services/service/pnp/prokc/21700/21739r.jpg"
  },
  {
   "k": "surat",
-  "t": "Tillakoridan Sherdor minorasi va gumbazi",
-  "o": "Prokudin-Gorskiy to‘plami. Chast minareta i kupola Shir-Dor s Tillia-Kari",
+  "t": "Registonda",
+  "o": "Prokudin-Gorskiy to‘plami. Na Registane. Samarkand",
   "d": "1905–1915",
   "s": "AQSh Kongressi kutubxonasi",
   "h": "Nashrga ma’lum cheklov yo‘q (Kongress kutubxonasi)",
-  "u": "https://www.loc.gov/item/2018680128/",
-  "loc": "2018680128"
+  "u": "https://www.loc.gov/pictures/resource/prokc.21726/",
+  "img": "https://tile.loc.gov/storage-services/service/pnp/prokc/21700/21726r.jpg"
+ },
+ {
+  "k": "surat",
+  "t": "Tillakoridan Samarqand manzarasi",
+  "o": "Prokudin-Gorskiy to‘plami. Vid s Tillia-Kari na Samarkand",
+  "d": "1905–1915",
+  "s": "AQSh Kongressi kutubxonasi",
+  "h": "Nashrga ma’lum cheklov yo‘q (Kongress kutubxonasi)",
+  "u": "https://www.loc.gov/pictures/resource/prokc.21763/",
+  "img": "https://tile.loc.gov/storage-services/service/pnp/prokc/21700/21763r.jpg"
+ },
+ {
+  "k": "surat",
+  "t": "Go‘ri Amir darvozasi bezagi",
+  "o": "Prokudin-Gorskiy to‘plami. Detal vorot. Gur-Emir. Samarkand",
+  "d": "1905–1915",
+  "s": "AQSh Kongressi kutubxonasi",
+  "h": "Nashrga ma’lum cheklov yo‘q (Kongress kutubxonasi)",
+  "u": "https://www.loc.gov/pictures/resource/prokc.21842/",
+  "img": "https://tile.loc.gov/storage-services/service/pnp/prokc/21800/21842r.jpg"
  },
  {
   "k": "surat",
@@ -68,7 +68,7 @@ window.ARXIV=[
   "s": "AQSh Kongressi kutubxonasi",
   "h": "Nashrga ma’lum cheklov yo‘q (Kongress kutubxonasi)",
   "u": "https://www.loc.gov/item/2007678925/",
-  "loc": "2007678925"
+  "img": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/14900/14979r.jpg"
  },
  {
   "k": "surat",
@@ -78,7 +78,7 @@ window.ARXIV=[
   "s": "AQSh Kongressi kutubxonasi",
   "h": "Nashrga ma’lum cheklov yo‘q (Kongress kutubxonasi)",
   "u": "https://www.loc.gov/item/2007681353/",
-  "loc": "2007681353"
+  "img": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/15000/15007r.jpg"
  },
  {
   "k": "qolyozma",
@@ -118,6 +118,46 @@ window.ARXIV=[
   "s": "Walters san’at muzeyi",
   "h": "Foydalanish shartini muzey sahifasida tekshiring",
   "u": "https://art.thewalters.org/detail/1759/memoirs-of-babur-2/"
+ },
+ {
+  "k": "xarita",
+  "t": "Markaziy Osiyo va Turkiston xaritasi",
+  "o": "Map of Central Asia",
+  "d": "1889",
+  "s": "Wikimedia Commons",
+  "h": "Foydalanish shartini fayl sahifasida tekshiring",
+  "u": "https://commons.wikimedia.org/wiki/File:1889_map_of_Central_Asia%2C_Comprising_Turkestan%2C_Afghanistan._Beluchistan%2C_%26_N.W._India.jpg",
+  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/1889%20map%20of%20Central%20Asia%2C%20Comprising%20Turkestan%2C%20Afghanistan.%20Beluchistan%2C%20%26%20N.W.%20India.jpg?width=640"
+ },
+ {
+  "k": "xarita",
+  "t": "Rus Turkistoni xaritasi",
+  "o": "Russian Turkestan",
+  "d": "",
+  "s": "Wikimedia Commons",
+  "h": "Foydalanish shartini fayl sahifasida tekshiring",
+  "u": "https://commons.wikimedia.org/wiki/File:BE-Russian-Turkestan-map.jpg",
+  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/BE-Russian-Turkestan-map.jpg?width=640"
+ },
+ {
+  "k": "xarita",
+  "t": "Turkiston va Kaspiyorti temir yo‘li",
+  "o": "Map of Turkestan, showing route of Trans-Caspian Railway",
+  "d": "",
+  "s": "Wikimedia Commons",
+  "h": "Foydalanish shartini fayl sahifasida tekshiring",
+  "u": "https://commons.wikimedia.org/wiki/File:MAP_OF_TURKESTAN%2C_SHOWING_ROUTE_OF_TRANS-CASPIAN_RAILWAY.jpg",
+  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/MAP%20OF%20TURKESTAN%2C%20SHOWING%20ROUTE%20OF%20TRANS-CASPIAN%20RAILWAY.jpg?width=640"
+ },
+ {
+  "k": "xarita",
+  "t": "G‘arbiy Osiyo va Turkiston xaritasi",
+  "o": "Carte d’Asie Occidentale",
+  "d": "1860",
+  "s": "Wikimedia Commons",
+  "h": "Foydalanish shartini fayl sahifasida tekshiring",
+  "u": "https://commons.wikimedia.org/wiki/File:1860_Carte_d'Asie_Occidentale._Turquie_D'Asie%2C_Arabie%2C_Perse%2C_Turkestan%2C_Afghanistan_%26_Beloutchistan.jpg",
+  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/1860%20Carte%20d'Asie%20Occidentale.%20Turquie%20D'Asie%2C%20Arabie%2C%20Perse%2C%20Turkestan%2C%20Afghanistan%20%26%20Beloutchistan.jpg?width=640"
  },
  {
   "k": "xarita",
