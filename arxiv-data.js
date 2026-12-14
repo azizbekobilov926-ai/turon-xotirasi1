@@ -98,7 +98,7 @@ window.ARXIV=[
   "s": "AQSh Kongressi kutubxonasi",
   "h": "Nashrga ma’lum cheklov yo‘q (Kongress kutubxonasi)",
   "u": "https://www.loc.gov/item/2007678925/",
-  "img": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/14900/14979r.jpg"
+  "img": "/arxiv-rasm/mis-furush.jpg"
  },
  {
   "k": "surat",
@@ -108,7 +108,27 @@ window.ARXIV=[
   "s": "AQSh Kongressi kutubxonasi",
   "h": "Nashrga ma’lum cheklov yo‘q (Kongress kutubxonasi)",
   "u": "https://www.loc.gov/item/2007681353/",
-  "img": "https://tile.loc.gov/storage-services/service/pnp/ppmsca/15000/15007r.jpg"
+  "img": "/arxiv-rasm/yogoch-idishlar.jpg"
+ },
+ {
+  "k": "surat",
+  "t": "Shohi Zinda yo‘lagida",
+  "o": "Prokudin-Gorskiy to‘plami",
+  "d": "1905–1915",
+  "s": "AQSh Kongressi kutubxonasi",
+  "h": "Nashrga ma’lum cheklov yo‘q (Kongress kutubxonasi)",
+  "u": "https://www.loc.gov/pictures/search/?q=ppem-02127",
+  "img": "/arxiv-rasm/shohi-zinda.jpg"
+ },
+ {
+  "k": "surat",
+  "t": "Sherdor madrasasi gumbazi va minorasi",
+  "o": "Prokudin-Gorskiy to‘plami",
+  "d": "1905–1915",
+  "s": "AQSh Kongressi kutubxonasi",
+  "h": "Nashrga ma’lum cheklov yo‘q (Kongress kutubxonasi)",
+  "u": "https://www.loc.gov/pictures/search/?q=ppmsc-04440",
+  "img": "/arxiv-rasm/sherdor.jpg"
  },
  {
   "k": "qolyozma",
@@ -147,7 +167,8 @@ window.ARXIV=[
   "d": "XVI asr",
   "s": "Walters san’at muzeyi",
   "h": "Foydalanish shartini muzey sahifasida tekshiring",
-  "u": "https://art.thewalters.org/detail/1759/memoirs-of-babur-2/"
+  "u": "https://art.thewalters.org/detail/1759/memoirs-of-babur-2/",
+  "img": "/arxiv-rasm/boburnoma-w596.webp"
  },
  {
   "k": "xarita",
