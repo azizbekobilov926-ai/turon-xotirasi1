@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turon Museum — virtual muzey va masofaviy ekskursiya</title>
+<meta name="description" content="Virtual muzey: Samarqandning rangli eski suratlari, hunarmandlar, qo‘lyozma va xaritalar. Zalda yuring yoki ekskursiyani boshlang.">
+<link rel="canonical" href="https://turon-xotirasi1.vercel.app/museum"><link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<script>try{var t=localStorage.getItem("turon-theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;600;700&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/bosh.css">
+<style>
+.hall{background:#0a0d17;color:#F3F4F1;padding-bottom:1.5rem}
+.stage{position:relative;height:min(74svh,760px);min-height:380px;background:#0a0d17}
+.stage canvas{width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+.ctl{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);display:flex;gap:6px}
+.ctl button,.tour button{font:700 1rem var(--body);background:rgba(10,14,28,.72);color:#F3F4F1;border:1px solid #c9a455;min-width:46px;height:46px;cursor:pointer;border-radius:2px;padding:0 .8rem}
+.tour{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:1rem}
+.tour #tour{background:var(--ochre);color:#14213A;border-color:var(--ochre)}
+.plq{padding-top:1.2rem;min-height:12.5rem;max-width:760px}
+.plq h2{font-size:clamp(1.5rem,3vw,2.1rem)}.plq p{margin-top:.3rem}.plq .m{color:#e2c583}.plq .l{color:#9aa5bf;font-size:.95rem}.plq a{color:#e2c583}
+.cat section{margin-top:2rem}.cat h3{font-size:1.5rem;margin-bottom:.8rem}
+.cat ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:1rem}
+.cat button{all:unset;cursor:pointer;display:block;width:100%}.cat button:focus-visible{outline:3px solid var(--ochre)}
+.cat img{width:100%;aspect-ratio:4/3;object-fit:cover;border:6px solid var(--card);outline:1px solid var(--line)}
+.cat span{display:block;margin-top:.5rem;line-height:1.3;font-weight:500}
+@media (max-width:860px){.stage{height:58svh}}
+</style></head><body>
+<header class="hd"><div class="w hd__in">
+  <a class="brand" href="/"><svg viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="8" y="8" width="24" height="24"/><rect x="8" y="8" width="24" height="24" transform="rotate(45 20 20)"/><circle cx="20" cy="20" r="5"/></g></svg>Turon xotirasi</a>
+  <nav class="nav" aria-label="Asosiy menyu"><a href="/muzey#xronologiya">Tarix</a><a href="/xarita">Xarita</a><a href="/arxiv">Arxiv</a><a href="/3d">3D</a><a href="/museum">Muzey</a><a href="/ai">Turon AI</a><a href="/test">Test</a>
+    <details class="more"><summary>Yana</summary><div><a href="/muzey#shaxslar">Shaxslar</a><a href="/muzey#obidalar">Obidalar</a><a href="/muzey#maqolalar">Maqolalar</a><a href="/bugun">Bugun tarixda</a><a href="/lugat">Lug‘at</a><a href="/katalog">Katalog</a><a href="/muallif">Muallif ishlari</a><a href="/muzey#premium">Premium</a><a href="/muzey#loyiha">Loyiha haqida</a></div></details></nav>
+  <button class="ib" id="theme" type="button" aria-label="Kun yoki tun rejimi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+  <button class="ib burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menyu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+</div>
+<nav class="menu w" id="menu" aria-label="Mobil menyu" hidden><a href="/muzey#xronologiya">Tarix</a><a href="/xarita">Xarita</a><a href="/arxiv">Arxiv</a><a href="/3d">3D</a><a href="/museum">Muzey</a><a href="/ai">Turon AI</a><a href="/test">Test</a><a href="/muzey#shaxslar">Shaxslar</a><a href="/muzey#obidalar">Obidalar</a><a href="/muzey#maqolalar">Maqolalar</a><a href="/bugun">Bugun tarixda</a><a href="/lugat">Lug‘at</a><a href="/katalog">Katalog</a><a href="/muallif">Muallif ishlari</a><a href="/muzey#premium">Premium</a><a href="/muzey#loyiha">Loyiha haqida</a></nav>
+</header>
+<main>
+<h1 style="position:absolute;left:-999px">Turon Museum</h1>
+<div class="w" id="err" hidden style="padding:2rem 0">Bu brauzerda 3D zal ishlamadi (WebGL2 kerak). Eksponatlarni quyidagi katalogdan ko‘ring.</div>
+<div class="hall">
+<div class="stage" id="stage"><canvas id="cv" tabindex="0" aria-label="Virtual muzey zali. Sudrab atrofga qarang, strelkalar bilan yuring, suratni bosing."></canvas>
+<div class="ctl"><button type="button" id="left" aria-label="Chapga burilish">↶</button><button type="button" id="fwd" aria-label="Oldinga">▲</button><button type="button" id="back" aria-label="Orqaga">▼</button><button type="button" id="right" aria-label="O‘ngga burilish">↷</button><button type="button" id="full">To‘liq ekran</button></div></div>
+<div class="w plq" aria-live="polite">
+<div class="tour"><button type="button" id="tour">Ekskursiyani boshlash</button><button type="button" id="prev">Oldingi</button><button type="button" id="next">Keyingi</button></div>
+<h2 id="c-title"></h2><p class="m" id="c-meta"></p><p id="c-note"></p><p class="l"><span id="c-lic"></span> <a id="c-link" href="/arxiv" target="_blank" rel="noopener" hidden>Manbani ochish</a></p>
+</div></div>
+<div class="w cat sec"><div class="head"><h2>Eksponatlar</h2><p>Birini tanlang, zalda o‘sha surat oldiga olib boramiz.</p></div><div id="cat"></div></div>
+</main>
+<footer class="ft"><div class="w"><p>Suratlar manbasi va foydalanish sharti har bir eksponat yonida ko‘rsatilgan. To‘liq ro‘yxat: <a href="/arxiv">Turon arxiv</a>.</p></div></footer>
+<script src="/arxiv-data.js"></script><script src="/museum.js"></script>
+<script>
+(function(){var r=document.documentElement,b=document.getElementById("burger"),m=document.getElementById("menu");
+b.addEventListener("click",function(){var o=m.hidden;m.hidden=!o;b.setAttribute("aria-expanded",o)});
+document.getElementById("theme").addEventListener("click",function(){var c=r.getAttribute("data-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"),n=c==="dark"?"light":"dark";r.setAttribute("data-theme",n);try{localStorage.setItem("turon-theme",n)}catch(e){}});
+document.addEventListener("click",function(e){var d=document.querySelector(".more");if(d.open&&!d.contains(e.target))d.open=false});})();
+</script>
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body></html>
