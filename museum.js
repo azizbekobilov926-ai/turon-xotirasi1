@@ -15,11 +15,18 @@ const HALLS=[
  {name:"Qo‘lyozma va xaritalar",wall:[.08,.30,.28],items:[
   ["boburnoma-w596","«Boburnoma» qo‘lyozmasining charm muqovasi."],
   ["xarita-markaziy-osiyo","Markaziy Osiyoning eski bosma xaritasi."],
-  ["xarita-etnografik","Osiyo Rossiyasining etnografik xaritasi."]]}
+  ["xarita-etnografik","Osiyo Rossiyasining etnografik xaritasi."]]},
+ {name:"Afrosiyob muzeyi, Samarqand",wall:[.34,.22,.10],items:[],remote:[
+  ["Ambassadors from Chaganian (central figure, inscription of the neck), and Chach (modern Tashkent) to king Varkhuman of Samarkand. 648-651 CE, Afrasiyab Museum, Samarkand, Uzbekistan.jpg","Chag‘oniyon va Choch elchilari","So‘g‘d hukmdori Varxuman huzuridagi elchilar tasviri."],
+  ["Tang Dynasty emissaries at the court of Varkhuman in Samarkand carrying silk and a string of silkworm cocoons, 648-651 CE, Afrasiyab murals, Samarkand.jpg","Xitoy elchilari","Varxuman saroyiga ipak va pilla olib kelgan elchilar."],
+  ["Turkish officers during a audience with king Varkhuman of Samarkand. 648-651 CE, Afrasiyab, Samarkand.jpg","Turk amaldorlari","Varxuman qabulidagi turk amaldorlari tasviri."],
+  ["Afrasiab - details from The Ambassadors' Painting 3 - great procession.JPG","Katta yurish","«Elchilar devoriy surati»dagi tantanali yurish parchasi."]]}
 ];
 const EX=[];
-HALLS.forEach((h,hi)=>h.items.forEach(([f,note])=>{ const a=(window.ARXIV||[]).find(x=>x.img&&x.img.includes("/"+f+"."));
-  if(a) EX.push({hall:hi,note,src:a.img,t:a.t,d:a.d,s:a.s,h:a.h,u:a.u}); }));
+HALLS.forEach((h,hi)=>{ h.items.forEach(([f,note])=>{ const a=(window.ARXIV||[]).find(x=>x.img&&x.img.includes("/"+f+"."));
+  if(a) EX.push({hall:hi,note,src:a.img,t:a.t,d:a.d,s:a.s,h:a.h,u:a.u}); });
+  (h.remote||[]).forEach(([file,t,note])=>{ const n=encodeURIComponent(file); EX.push({hall:hi,note,t,d:"648–651",s:"Afrosiyob muzeyi devoriy surati, Wikimedia Commons",h:"Foydalanish shartini fayl sahifasida tekshiring",
+    src:"https://commons.wikimedia.org/wiki/Special:FilePath/"+n+"?width=1024",u:"https://commons.wikimedia.org/wiki/File:"+n,remote:true}); }); });
 const $=id=>document.getElementById(id);
 
 /* ---------- katalog (WebGL bo'lmasa ham ishlaydi) ---------- */
@@ -100,16 +107,25 @@ quad("wall",[.82,.8,.74],[-W,H,START-1],[W,H,START-1],[W,H,START+2],[-W,H,START+
 
 /* suratlar */
 let left=EX.length;
-EX.forEach((e,i)=>{ const img=new Image(); img.onload=()=>{ const a=img.width/img.height; let w=3.2,h=w/a; if(h>2.7){h=2.7;w=h*a;} e.pw=w;e.ph=h;
-    const s=e.side, x=s*(W-.09), cy=2.45; const k="ex"+i; T[k]=mkTex(img,false);
+/* 4:3 ramka ichiga rasmni cho'zmasdan joylaydi; rasm yo'q bo'lsa yozuv */
+function framed(img,msg){ const c=document.createElement("canvas"); c.width=1024; c.height=768; const g=c.getContext("2d"); g.fillStyle="#e9e2cf"; g.fillRect(0,0,1024,768);
+  if(img){ const k=Math.min(1024/img.width,768/img.height), w=img.width*k, h=img.height*k; g.drawImage(img,(1024-w)/2,(768-h)/2,w,h); }
+  else { g.fillStyle="#3b3540"; g.font="600 44px Georgia, serif"; g.textAlign="center"; g.fillText(msg,512,390,940); }
+  return c; }
+function hang(e,i,source,a){ let w=3.2,h=w/a; if(h>2.7){h=2.7;w=h*a;} e.pw=w;e.ph=h;
+    const s=e.side, x=s*(W-.09), cy=2.45; const k="ex"+i; T[k]=mkTex(source,false);
     const q=(dx,hw,hh,tex,col,glow)=>{ const X=x-s*dx; quad(tex,col,[X,cy-hh,e.z-s*hw],[X,cy-hh,e.z+s*hw],[X,cy+hh,e.z+s*hw],[X,cy+hh,e.z-s*hw],null,glow); };
     const bx=(y0,y1,z0,z1,col,d)=>box("plain",col,Math.min(s*W,s*(W-d)),y0,z0,Math.max(s*W,s*(W-d)),y1,z1);
     const m=.14,f=.13,ow=w/2+m,oh=h/2+m;
     q(-.02,ow,oh,"plain",CREAM,0); q(.01,w/2,h/2,k,[1,1,1],.18);
     bx(cy+oh,cy+oh+f,e.z-ow-f,e.z+ow+f,GOLD,.2); bx(cy-oh-f,cy-oh,e.z-ow-f,e.z+ow+f,GOLD,.2); bx(cy-oh,cy+oh,e.z-ow-f,e.z-ow,GOLD,.2); bx(cy-oh,cy+oh,e.z+ow,e.z+ow+f,GOLD,.2);
     bx(cy-oh-.55,cy-oh-.33,e.z-.35,e.z+.35,[.86,.72,.42],.11);
-    lamps[i]=[s*(W-1.7),5.4,e.z]; done(); };
-  img.onerror=()=>{ lamps[i]=[0,-99,0]; done(); }; img.src=e.src; });
+    lamps[i]=[s*(W-1.7),5.4,e.z]; }
+EX.forEach((e,i)=>{ const img=new Image();
+  if(e.remote){ hang(e,i,framed(null,"Surat yuklanmoqda…"),4/3); done();
+    const swap=c=>{ const t=mkTex(c,false), old=T["ex"+i]; T["ex"+i]=t; gl.deleteTexture(old); draw(); };
+    img.crossOrigin="anonymous"; img.onload=()=>swap(framed(img)); img.onerror=()=>swap(framed(null,"Surat bu yerda ochilmadi. Manbada ko‘ring.")); img.src=e.src; return; }
+  img.onload=()=>{ hang(e,i,img,img.width/img.height); done(); }; img.onerror=()=>{ lamps[i]=[0,-99,0]; done(); }; img.src=e.src; });
 function done(){ if(--left) return; upload(); draw(); }
 
 /* ---------- WebGL ---------- */
@@ -127,7 +143,7 @@ gl.linkProgram(pr); gl.useProgram(pr);
 const U=n=>gl.getUniformLocation(pr,n), uVp=U("vp"), uCol=U("col"), uGlow=U("glow"), uEye=U("eye"), uLamp=U("lamp");
 let meshes=[];
 function upload(){ meshes=[...parts.values()].map(p=>{ const vao=gl.createVertexArray(); gl.bindVertexArray(vao); const b=gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER,b); gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(p.v),gl.STATIC_DRAW);
-    [[3,0],[3,12],[2,24]].forEach(([n,o],i)=>{gl.enableVertexAttribArray(i);gl.vertexAttribPointer(i,n,gl.FLOAT,false,32,o)}); return {vao,n:p.v.length/8,tex:T[p.tex],col:p.col,glow:p.glow}; });
+    [[3,0],[3,12],[2,24]].forEach(([n,o],i)=>{gl.enableVertexAttribArray(i);gl.vertexAttribPointer(i,n,gl.FLOAT,false,32,o)}); return {vao,n:p.v.length/8,tex:p.tex,col:p.col,glow:p.glow}; });
   gl.uniform3fv(uLamp,new Float32Array(Array.from({length:N},(_,i)=>lamps[i]||[0,-99,0]).flat())); }
 const FOV=1.05, cam={x:0,z:START+1,yaw:0,pitch:0};
 let queued=false, path=null, tour=false, timer=0;
@@ -146,7 +162,7 @@ function render(now){ queued=false;
   const dpr=Math.min(2,devicePixelRatio||1), w=cv.clientWidth*dpr|0, h=cv.clientHeight*dpr|0; if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h}
   const m=mats(); gl.viewport(0,0,w,h); gl.enable(gl.DEPTH_TEST); gl.clearColor(.04,.05,.09,1); gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
   gl.uniformMatrix4fv(uVp,false,m.vp); gl.uniform3fv(uEye,m.eye);
-  for(const p of meshes){ gl.bindTexture(gl.TEXTURE_2D,p.tex); gl.uniform3fv(uCol,p.col); gl.uniform1f(uGlow,p.glow); gl.bindVertexArray(p.vao); gl.drawArrays(gl.TRIANGLES,0,p.n); }
+  for(const p of meshes){ gl.bindTexture(gl.TEXTURE_2D,T[p.tex]); gl.uniform3fv(uCol,p.col); gl.uniform1f(uGlow,p.glow); gl.bindVertexArray(p.vao); gl.drawArrays(gl.TRIANGLES,0,p.n); }
   if(path) draw(); }
 const turn=(from,to)=>from+Math.atan2(Math.sin(to-from),Math.cos(to-from));
 go=function(i){ const e=EX[i]; if(!e||!e.pw) return; clearTimeout(timer);
