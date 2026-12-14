@@ -30,3 +30,4 @@ dialog h2{font-size:1.7rem;margin-bottom:.6rem}dialog p{margin-bottom:.6rem}dial
 .acts{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.8rem}
 @media (max-width:640px){.queue li{grid-template-columns:1fr}.queue li>div{grid-column:auto}.wall{columns:150px}.bar input,.bar select{flex:1 1 100%}}
 #form,#form label{grid-template-columns:minmax(0,1fr)}#form input:not([type=checkbox]),#form select,#form textarea{width:100%}#form .ck{grid-template-columns:auto minmax(0,1fr)}
+dialog{margin:auto}
