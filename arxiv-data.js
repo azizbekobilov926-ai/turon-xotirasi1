@@ -8,7 +8,27 @@ window.ARXIV=[
   "s": "AQSh Kongressi kutubxonasi",
   "h": "Nashrga ma’lum cheklov yo‘q (Kongress kutubxonasi)",
   "u": "https://www.loc.gov/item/2018680238/",
-  "img": "/arxiv/gazlama-sotuvchisi.jpg"
+  "img": "/arxiv-rasm/gazlama-sotuvchisi.jpg"
+ },
+ {
+  "k": "surat",
+  "t": "Samarqandlik talabalar guruhi",
+  "o": "Prokudin-Gorskiy to‘plami. Gruppa studentov. Samarkand",
+  "d": "1905–1915",
+  "s": "AQSh Kongressi kutubxonasi",
+  "h": "Nashrga ma’lum cheklov yo‘q (Kongress kutubxonasi)",
+  "u": "https://www.loc.gov/item/2018680220/",
+  "img": "/arxiv-rasm/talabalar.jpg"
+ },
+ {
+  "k": "surat",
+  "t": "Samarqandlik keksa kishi",
+  "o": "Prokudin-Gorskiy to‘plami. Starik sart (Babaika). Samarkand",
+  "d": "1905–1915",
+  "s": "AQSh Kongressi kutubxonasi",
+  "h": "Nashrga ma’lum cheklov yo‘q (Kongress kutubxonasi)",
+  "u": "https://www.loc.gov/item/2018680195/",
+  "img": "/arxiv-rasm/keksa-kishi.jpg"
  },
  {
   "k": "surat",
@@ -18,7 +38,7 @@ window.ARXIV=[
   "s": "AQSh Kongressi kutubxonasi",
   "h": "Nashrga ma’lum cheklov yo‘q (Kongress kutubxonasi)",
   "u": "https://www.loc.gov/pictures/resource/prokc.21728/",
-  "img": "https://tile.loc.gov/storage-services/service/pnp/prokc/21700/21728r.jpg"
+  "img": "/arxiv-rasm/qovun-sotuvchisi.jpg"
  },
  {
   "k": "surat",
@@ -185,7 +205,8 @@ window.ARXIV=[
   "d": "",
   "s": "David Rumsey Map Collection, Stanford",
   "h": "CC BY-NC-SA 3.0: faqat notijorat, manbasi ko‘rsatilgan holda",
-  "u": "https://davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~306231~90076607:Karta-Aziatskoi-Rossii---Turkestana"
+  "u": "https://davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~306231~90076607:Karta-Aziatskoi-Rossii---Turkestana",
+  "img": "/arxiv-rasm/xarita-etnografik.jpg"
  },
  {
   "k": "xarita",
@@ -194,7 +215,8 @@ window.ARXIV=[
   "d": "",
   "s": "David Rumsey Map Collection, Stanford",
   "h": "CC BY-NC-SA 3.0: faqat notijorat, manbasi ko‘rsatilgan holda",
-  "u": "https://davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~37975~1210988:Central-Asia-"
+  "u": "https://davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~37975~1210988:Central-Asia-",
+  "img": "/arxiv-rasm/xarita-markaziy-osiyo.jpg"
  },
  {
   "k": "maqola",
