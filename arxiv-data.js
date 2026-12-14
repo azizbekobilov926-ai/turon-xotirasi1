@@ -212,12 +212,13 @@ window.ARXIV=[
  },
  {
   "k": "xarita",
-  "t": "Turkiston xaritasi",
+  "t": "Turkili (Turkiston) xaritasi, tuzuvchi: A. Zaki Validiy To‘g‘on",
   "o": "Turkili haritası. Map of Turkestan",
-  "d": "",
+  "d": "1940-yillar",
   "s": "David Rumsey Map Collection, Stanford",
   "h": "CC BY-NC-SA 3.0: faqat notijorat, manbasi ko‘rsatilgan holda",
-  "u": "https://davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~357975~90124910:Turkili-haritas--Map-of-Turkestan"
+  "u": "https://davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~357975~90124910:Turkili-haritas--Map-of-Turkestan",
+  "img": "/arxiv-rasm/xarita-turkili.jpg"
  },
  {
   "k": "xarita",
