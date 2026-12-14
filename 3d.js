@@ -175,6 +175,17 @@ const SITES={
       portal(0,41,48,0,9);
       for(const x of [-24,24]){ lathe("girih",x,0,[[5.6,0],[5.4,7]],8,0,0,8); minaret(x,0,50,4.4); }
     } }
+  ,temurmuzey:{ name:"Temuriylar tarixi davlat muzeyi", city:"Toshkent", cam:{t:[0,14,0],d:82,yaw:.22,pitch:.17},
+    facts:["1996-yil 18-oktabrda ochilgan","Feruza gumbazli doira shaklidagi bino","5000 dan ortiq eksponat, 2000 dan ortig‘i namoyishda"], page:"/museum#temuriylar",
+    build(){
+      lathe("brick",0,0,[[23,0],[23,1],[19,1]],64,0,0,24); lathe("tile",0,0,[[14.6,1],[14.6,10]],64,0,0,16);
+      for(let i=0;i<24;i++) place(0,0,i/24*Math.PI*2,()=>{ X.ty=1; archWall(0,0,4.72,9,17.8,3.2,5,7.8,1.2,"brick","dark",14); X.ty=0; });
+      lathe("band",0,0,[[18.1,10],[18.1,11.6]],64,0,0,24); lathe("brick",0,0,[[18.4,11.6],[18.4,12],[11,12.3]],64,0,0,24);
+      for(let i=0;i<24;i++) place(0,0,(i+.5)/24*Math.PI*2,()=>{ box("girih",-.55,12,16.9,.55,13.6,17.9,1); });
+      lathe("girih",0,0,[[11,12.2],[11,16]],64,0,0,16);
+      dome(0,0,16,9.6,true,.85);
+      place(0,19,0,()=>{ portal(0,11,14,1,3); });
+    } }
 };
 
 /* ---------- WebGL ---------- */
