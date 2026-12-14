@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/ai",
+      "destination": "/ai.html"
+    },
+    {
       "source": "/amir-temur",
       "destination": "/amir-temur.html"
     },
