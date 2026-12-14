@@ -284,6 +284,10 @@ p{margin:0}
 .dyk svg.star{width:64px;height:64px;color:var(--gold)}
 .dyk p{font-family:var(--f-display);font-size:clamp(1.3rem,2.2vw,1.8rem);line-height:1.3}
 @media (max-width:720px){.dyk{grid-template-columns:1fr}}
+#muallif{grid-template-columns:minmax(0,1fr) auto}
+#muallif .btn{white-space:nowrap;justify-self:start}
+@media (max-width:720px){#muallif{grid-template-columns:1fr}}
+@media (min-width:981px) and (max-width:1180px){.nav{gap:.8rem}.nav a{font-size:.83rem;white-space:nowrap}.brand b{white-space:nowrap}}
 
 /* about */
 .about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:var(--s-7)}
@@ -367,6 +371,7 @@ form.contact{display:flex;flex-direction:column;gap:var(--s-3)}
       <a href="#loyiha">Loyiha haqida</a>
       <a href="/test">Test</a>
       <a href="#premium">Premium</a>
+      <a href="/muallif">Muallif</a>
     </nav>
     <div class="top__act">
       <button class="iconbtn" id="themeBtn" type="button" aria-label="Rang mavzusini almashtirish" title="Kun / tun">
@@ -394,6 +399,7 @@ form.contact{display:flex;flex-direction:column;gap:var(--s-3)}
     <a href="#loyiha">Loyiha haqida <span>06</span></a>
     <a href="/test">Tarix testi <span>07</span></a>
     <a href="#premium">Premium <span>08</span></a>
+    <a href="/muallif">Muallif ishlari <span>09</span></a>
   </nav>
 </div>
 
@@ -721,6 +727,11 @@ form.contact{display:flex;flex-direction:column;gap:var(--s-3)}
 </script>
 <!-- ============ PREMIUM BLOK: TUGADI ============ -->
 
+<div class="wrap"><div class="dyk" id="muallif">
+  <div><span class="eyebrow">Muallif ishlari</span><p>Uslubiy qo‘llanma, risola va 10 ta ilmiy maqola: Zafarnoma, «Buxoro tarixi», temuriylar va jadidlar haqida.</p></div>
+  <a class="btn" href="/muallif">Ishlarni ko‘rish</a>
+</div></div>
+
 <section class="sec" id="loyiha">
   <div class="wrap about">
     <div>
@@ -761,7 +772,7 @@ form.contact{display:flex;flex-direction:column;gap:var(--s-3)}
         <p style="margin-top:.8rem;color:var(--ink-2);font-size:.92rem;max-width:36ch">Markaziy Osiyo tarixining raqamli muzeyi. O‘quvchi, talaba va tarix ixlosmandlari uchun.</p>
       </div>
       <div><h4>Bo‘limlar</h4><ul><li><a href="#xronologiya">Xronologiya</a></li><li><a href="#xarita">Xarita</a></li><li><a href="#shaxslar">Shaxslar</a></li></ul></div>
-      <div><h4>O‘qish</h4><ul><li><a href="#obidalar">Obidalar albomi</a></li><li><a href="#maqolalar">Maqolalar</a></li><li><a href="/test">Tarix testi</a></li><li><a href="#premium">Premium</a></li><li><a href="/bugun">Bugun tarixda</a></li><li><a href="/lugat">Atamalar lug‘ati</a></li><li><a href="/katalog">Barcha sahifalar</a></li><li><a href="#loyiha">Manbalar</a></li></ul></div>
+      <div><h4>O‘qish</h4><ul><li><a href="#obidalar">Obidalar albomi</a></li><li><a href="#maqolalar">Maqolalar</a></li><li><a href="/test">Tarix testi</a></li><li><a href="#premium">Premium</a></li><li><a href="/muallif">Muallif ishlari</a></li><li><a href="/bugun">Bugun tarixda</a></li><li><a href="/lugat">Atamalar lug‘ati</a></li><li><a href="/katalog">Barcha sahifalar</a></li><li><a href="#loyiha">Manbalar</a></li></ul></div>
       <div><h4>Mavzular</h4><ul><li><a href="/amir-temur">Amir Temur</a></li><li><a href="/ulugbek">Mirzo Ulug‘bek</a></li><li><a href="/alisher-navoiy">Alisher Navoiy</a></li><li><a href="/registon">Registon maydoni</a></li><li><a href="/ichan-qala">Ichan qal’a</a></li></ul></div>
       <div><h4>Tashqi manbalar</h4><ul><li><a href="https://whc.unesco.org/en/statesparties/uz" target="_blank" rel="noopener">UNESCO: O‘zbekiston</a></li><li><a href="https://uz.wikipedia.org/wiki/O%CA%BBzbekiston_tarixi" target="_blank" rel="noopener">Vikipediya</a></li><li><a href="https://www.natlib.uz" target="_blank" rel="noopener">Milliy kutubxona</a></li></ul></div>
     </div>

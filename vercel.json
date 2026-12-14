@@ -21,6 +21,10 @@
       "destination": "/ichan-qala.html"
     },
     {
+      "source": "/muallif",
+      "destination": "/muallif.html"
+    },
+    {
       "source": "/test",
       "destination": "/test.html"
     },
