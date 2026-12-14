@@ -29,7 +29,7 @@ function lesson(id){
   +'<p class="intro">'+esc(e.s)+'</p>'
   +'<h3>Manbalar va davomi</h3><div class="srcs"><a href="/muzey#davr-'+id+'"><b>Davr sahifasi</b><span>Turon xotirasi</span></a><a href="/xarita"><b>Xaritada ko‘rish</b><span>Turon Map</span></a><a href="/arxiv"><b>Hujjat va suratlar</b><span>Turon arxiv</span></a></div>'
   +(pics.length?'<h3>Galereya</h3><div class="gal">'+pics.map(p=>'<a href="/arxiv-rasm/'+p[0]+'" target="_blank" rel="noopener"><img src="/arxiv-rasm/'+p[0]+'" alt="'+esc(p[1])+'" loading="lazy"><span>'+esc(p[1])+'</span></a>').join("")+'</div>':"")
-  +vids.map(v=>'<h3>Videodars: '+esc(v.title)+'</h3><div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/'+encodeURIComponent(v.youtube)+'" title="'+esc(v.title)+'" allowfullscreen loading="lazy"></iframe></div>').join("")
+  +vids.map(v=>'<h3>Videodars: '+esc(v.title)+'</h3><div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/'+encodeURIComponent(v.youtube)+'" title="'+esc(v.title)+'" allowfullscreen loading="lazy"></iframe></div><p class="note"><a href="https://www.youtube.com/watch?v='+encodeURIComponent(v.youtube)+'" target="_blank" rel="noopener">YouTube’da ochish</a></p>').join("")
   +'<div class="prose">'+(e.x||[]).map(t=>t.startsWith("## ")?"<h3>"+esc(t.slice(3))+"</h3>":"<p>"+esc(t)+"</p>").join("")+'</div>'
   +'<h3>Asosiy voqealar</h3><ul class="ev">'+e.ev.map(([d,t])=>'<li><b>'+esc(d)+'</b><span>'+esc(t)+'</span></li>').join("")+'</ul>'
   +(e.ps.length?'<h3>Davr siymolari</h3><p class="ppl">'+e.ps.map(p=>'<a href="/muzey#shaxs-'+p[0]+'">'+esc(p[1])+'</a>').join("")+'</p>':"")
@@ -62,7 +62,8 @@ function show(name){ document.querySelectorAll("[data-tab]").forEach(b=>b.setAtt
 $("tests").innerHTML=D.eras.map((e,i)=>'<li><button type="button" data-test="'+e.id+'"><b>'+esc(e.t)+'</b><span>'+D.q.filter(q=>q.e===e.id).length+' ta savol</span></button></li>').join("");
 $("tests").addEventListener("click",ev=>{ const b=ev.target.closest("[data-test]"); if(!b) return; show("dars"); lesson(b.dataset.test); history.replaceState(null,"","#"+cur); $("quiz").previousElementSibling.scrollIntoView({block:"start"}); });
 /* ---------- videolar ---------- */
-if(V.length) $("videos").innerHTML='<ul class="books">'+V.map(v=>{ const e=D.eras.find(e=>e.id===v.era); return '<li><a href="https://www.youtube.com/watch?v='+encodeURIComponent(v.youtube)+'" target="_blank" rel="noopener"><b>'+esc(v.title)+'</b><span>'+esc([e&&e.t,v.author].filter(Boolean).join(", "))+'</span></a></li>'; }).join("")+'</ul>';
+const vli=v=>{ const e=D.eras.find(e=>e.id===v.era); return '<li><a href="https://www.youtube.com/watch?v='+encodeURIComponent(v.youtube)+'" target="_blank" rel="noopener"><b>'+esc(v.title)+'</b><span>'+esc([e&&e.t,v.author,"YouTube"].filter(Boolean).join(", "))+'</span></a></li>'; };
+if(V.length) $("videos").innerHTML='<p class="note">Videolar YouTube’dagi mualliflarga tegishli, Turon xotirasi ularni tayyorlamagan.</p><h2>Mavzular bo‘yicha</h2><ul class="tiles vl">'+V.filter(v=>v.era).map(vli).join("")+'</ul><h2>To‘liq kurslar</h2><ul class="tiles vl">'+V.filter(v=>!v.era).map(vli).join("")+'</ul>';
 
 /* ---------- o'qituvchilar ---------- */
 $("t-era").innerHTML=D.eras.map(e=>'<option value="'+e.id+'">'+esc(e.t)+'</option>').join("");

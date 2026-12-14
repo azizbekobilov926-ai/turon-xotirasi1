@@ -48,3 +48,4 @@ fieldset p{color:var(--mute);font-size:1rem}.score{font:700 1.5rem var(--disp);m
 @media (max-width:860px){.course{grid-template-columns:minmax(0,1fr)}.side{position:static;max-height:420px}.opts{grid-template-columns:1fr}.ev li{grid-template-columns:1fr;gap:0}}
 @media print{.hd,.ft,.tabs,.edu h1,.tools2,.note{display:none!important}.sheet:not(:empty){border:0;padding:0;max-width:none}.edu{width:100%;padding:0}body{background:#fff;color:#111}.key{break-before:page;border:0}}
 .sheet td:last-child,.sheet th:last-child{white-space:nowrap}
+#videos h2{font-size:1.5rem;margin:1.2rem 0 .8rem}.vl a{display:block;height:100%;box-sizing:border-box;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:.9rem 1rem;text-decoration:none}.vl a:hover{border-color:var(--lapis)}
