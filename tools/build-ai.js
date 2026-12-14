@@ -4,7 +4,7 @@ const fs = require('fs'), vm = require('vm'), path = require('path');
 const root = path.join(__dirname, '..');
 const read = f => fs.readFileSync(path.join(root, f), 'utf8');
 
-const index = read('index.html');
+const index = read('muzey.html');
 const a = index.indexOf('const GROUPS'), b = index.indexOf('const CONFIG = {', a);
 const ctx = {}; vm.createContext(ctx);
 vm.runInContext(index.slice(a, b) + ';this.d={ERAS,PERSONS,MONUMENTS,ARTICLES,CITIES,DYK}', ctx);
