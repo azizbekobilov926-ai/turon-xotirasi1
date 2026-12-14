@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/3d",
+      "destination": "/3d.html"
+    },
+    {
       "source": "/muzey",
       "destination": "/muzey.html"
     },
