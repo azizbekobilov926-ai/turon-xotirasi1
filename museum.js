@@ -159,6 +159,7 @@ go=function(i){ const e=EX[i]; if(!e||!e.pw) return; clearTimeout(timer);
 function setTour(on){ tour=on; clearTimeout(timer); $("tour").textContent=on?"Ekskursiyani to‘xtatish":"Ekskursiyani boshlash"; }
 function step(d){ const i=((cur<0?(d>0?-1:0):cur)+d+EX.length)%EX.length; card(i); go(i); }
 $("tour").addEventListener("click",()=>{ setTour(!tour); if(tour) step(1); });
+$("cat").addEventListener("click",()=>setTour(false),true);
 $("next").addEventListener("click",()=>{ setTour(false); step(1); }); $("prev").addEventListener("click",()=>{ setTour(false); step(-1); });
 function manual(){ path=null; if(tour) setTour(false); clearTimeout(timer); }
 function walk(f,s){ manual(); let x=cam.x+Math.sin(cam.yaw)*f+Math.cos(cam.yaw)*s, z=cam.z-Math.cos(cam.yaw)*f+Math.sin(cam.yaw)*s;
