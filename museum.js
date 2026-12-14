@@ -16,23 +16,38 @@ const HALLS=[
   ["boburnoma-w596","«Boburnoma» qo‘lyozmasining charm muqovasi."],
   ["xarita-markaziy-osiyo","Markaziy Osiyoning eski bosma xaritasi."],
   ["xarita-etnografik","Osiyo Rossiyasining etnografik xaritasi."]]},
- {name:"Afrosiyob muzeyi, Samarqand",wall:[.34,.22,.10],items:[],remote:[
+ {name:"Afrosiyob devoriy suratlari, Samarqand",wall:[.34,.22,.10],items:[],date:"648–651",src:"Afrosiyob devoriy surati",remote:[
   ["Ambassadors from Chaganian (central figure, inscription of the neck), and Chach (modern Tashkent) to king Varkhuman of Samarkand. 648-651 CE, Afrasiyab Museum, Samarkand, Uzbekistan.jpg","Chag‘oniyon va Choch elchilari","So‘g‘d hukmdori Varxuman huzuridagi elchilar tasviri."],
   ["Tang Dynasty emissaries at the court of Varkhuman in Samarkand carrying silk and a string of silkworm cocoons, 648-651 CE, Afrasiyab murals, Samarkand.jpg","Xitoy elchilari","Varxuman saroyiga ipak va pilla olib kelgan elchilar."],
   ["Turkish officers during a audience with king Varkhuman of Samarkand. 648-651 CE, Afrasiyab, Samarkand.jpg","Turk amaldorlari","Varxuman qabulidagi turk amaldorlari tasviri."],
-  ["Afrasiab - details from The Ambassadors' Painting 3 - great procession.JPG","Katta yurish","«Elchilar devoriy surati»dagi tantanali yurish parchasi."]]}
+  ["Afrasiab - details from The Ambassadors' Painting 3 - great procession.JPG","Katta yurish","«Elchilar devoriy surati»dagi tantanali yurish parchasi."],
+  ["Delegate from Chaganian in the Afrasiab murals 650 CE.jpg","Chag‘oniyon elchisi","Chag‘oniyondan kelgan elchi tasviri."],
+  ["Turkish dignitaries visiting king Varkhuman, One of them is labeled as coming from Argi, Karashahr in modern Xinjiang. 7th century CE.jpg","Turkiy a’yonlar","Varxuman huzuriga kelgan turkiy a’yonlar."],
+  ["Afrasiab-samarcand museum of history-1120665.jpg","Afrosiyob muzeyi ekspozitsiyasi","Samarqanddagi Afrosiyob muzeyidan lavha.",""]]},
+ {name:"Surxondaryo topilmalari",wall:[.30,.12,.30],items:[],src:"Surxondaryo yodgorliklari",remote:[
+  ["Termez Dalvarzin Tepe 1st-3rd cent CE Head of a Prince.jpg","Dalvarzintepa shahzodasi boshi","Dalvarzintepadan topilgan shahzoda haykalining boshi.","I–III asrlar"],
+  ["Dalverzin Tepe, Head.jpg","Dalvarzintepa haykal boshi","Dalvarzintepadan topilgan haykal boshi."],
+  ["Balalyk Tepe, National Termez Archaeological Museum in Uzbekistan.jpg","Bololiktepa, Termiz muzeyida","Termiz arxeologiya muzeyidagi Bololiktepa namunasi."],
+  ["Balalyk Tepe painting, 1st half of 7th century CE.jpg","Bololiktepa devoriy surati","Bololiktepa saroyidagi devoriy surat.","VII asrning birinchi yarmi"],
+  ["Balalyk Tepe festivities.jpg","Bololiktepa bazmi","Bazm manzarasi tasvirlangan devoriy surat."],
+  ["Balalyk Tepe mural detail.jpg","Bololiktepa surati parchasi","Devoriy suratning yaqindan ko‘rinishi."]]},
+ {name:"Varaxsha va Xorazm",wall:[.10,.24,.34],items:[],src:"Buxoro va Xorazm yodgorliklari",remote:[
+  ["Wall Paintings in the Palace at Varakhsha.jpg","Varaxsha saroyi devoriy surati","Buxoro yaqinidagi Varaxsha saroyidan devoriy surat."],
+  ["Fregio rosso, palazzo di varakhsha, camera 11, pareti sud ed est (parz), VII-VIII sec, 01.JPG","Varaxshaning qizil zali","Saroy devorining qizil fonli bezagi.","VII–VIII asrlar"],
+  ["Koi-Krylgan-Kala.jpg","Qo‘yqirilganqal’a","Xorazmdagi qadimgi qal’a yodgorligi."],
+  ["Koi Krylgan Kala (reconstruction).jpg","Qo‘yqirilganqal’a tiklanishi","Qal’aning zamonaviy rekonstruksiya tasviri, asl eksponat emas."]]}
 ];
 const EX=[];
 HALLS.forEach((h,hi)=>{ h.items.forEach(([f,note])=>{ const a=(window.ARXIV||[]).find(x=>x.img&&x.img.includes("/"+f+"."));
   if(a) EX.push({hall:hi,note,src:a.img,t:a.t,d:a.d,s:a.s,h:a.h,u:a.u}); });
-  (h.remote||[]).forEach(([file,t,note])=>{ const n=encodeURIComponent(file); EX.push({hall:hi,note,t,d:"648–651",s:"Afrosiyob muzeyi devoriy surati, Wikimedia Commons",h:"Foydalanish shartini fayl sahifasida tekshiring",
+  (h.remote||[]).forEach(([file,t,note,d])=>{ const n=encodeURIComponent(file); EX.push({hall:hi,note,t,d:d!==undefined?d:(h.date||""),s:h.src+", Wikimedia Commons",h:"Foydalanish shartini fayl sahifasida tekshiring",
     src:"https://commons.wikimedia.org/wiki/Special:FilePath/"+n+"?width=1024",u:"https://commons.wikimedia.org/wiki/File:"+n,remote:true}); }); });
 const $=id=>document.getElementById(id);
 
 /* ---------- katalog (WebGL bo'lmasa ham ishlaydi) ---------- */
 const esc=s=>String(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 $("cat").innerHTML=HALLS.map((h,hi)=>'<section><h3>'+esc(h.name)+'</h3><ul>'+EX.map((e,i)=>e.hall!==hi?"":
-  '<li><button type="button" data-ex="'+i+'"><img src="'+e.src+'" alt="" loading="lazy"><span>'+esc(e.t)+'</span></button></li>').join("")+'</ul></section>').join("");
+  '<li><button type="button" data-ex="'+i+'"><img src="'+e.src+'" alt="" loading="lazy" onerror="this.style.visibility=\'hidden\'"><span>'+esc(e.t)+'</span></button></li>').join("")+'</ul></section>').join("");
 let cur=-1, go=()=>{};
 function card(i){ const e=EX[i]; cur=i;
   $("c-title").textContent=e?e.t:"Muzeyga xush kelibsiz";
@@ -134,7 +149,7 @@ const N=Math.max(1,EX.length), pr=gl.createProgram();
 gl.attachShader(pr,sh(gl.VERTEX_SHADER,`layout(location=0) in vec3 p; layout(location=1) in vec3 n; layout(location=2) in vec2 u; uniform mat4 vp; out vec3 P,Nn; out vec2 U; void main(){P=p;Nn=n;U=u;gl_Position=vp*vec4(p,1.);}`));
 gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,`in vec3 P,Nn; in vec2 U; uniform sampler2D t; uniform vec3 col,eye; uniform float glow; uniform vec3 lamp[${N}]; out vec4 o;
 void main(){ vec3 n=normalize(Nn); if(dot(n,eye-P)<0.) n=-n; vec3 base=texture(t,U).rgb*col;
-float l=0.; for(int i=0;i<${N};i++){ vec3 d=lamp[i]-P; float r=length(d); vec3 L=d/r; vec3 axis=normalize(vec3(-sign(lamp[i].x)*.5,.87,0.));
+float l=0.; for(int i=0;i<${N};i++){ vec3 d=lamp[i]-P; float r=length(d); if(r>8.) continue; vec3 L=d/r; vec3 axis=normalize(vec3(-sign(lamp[i].x)*.5,.87,0.));
  float cone=smoothstep(.72,.97,dot(L,axis)); l+=max(dot(n,L),0.)*cone*10./(1.+r*r); }
 float amb=.5+.16*n.y+.08*abs(n.x);
 vec3 c=base*(amb*vec3(.95,.95,1.)+l*vec3(1.,.9,.72)); c=mix(c,base,glow);
@@ -148,7 +163,7 @@ function upload(){ meshes=[...parts.values()].map(p=>{ const vao=gl.createVertex
 const FOV=1.05, cam={x:0,z:START+1,yaw:0,pitch:0};
 let queued=false, path=null, tour=false, timer=0;
 function draw(){ if(!queued){ queued=true; requestAnimationFrame(render); } }
-function mats(){ const a=cv.clientWidth/cv.clientHeight, f=1/Math.tan((a<1?1.25:FOV)/2), n=.1,far=120;
+function mats(){ const a=cv.clientWidth/cv.clientHeight, f=1/Math.tan((a<1?1.25:FOV)/2), n=.1,far=220;
   const cy=Math.cos(cam.yaw),sy=Math.sin(cam.yaw),cp=Math.cos(cam.pitch),sp=Math.sin(cam.pitch);
   const fw=[sy*cp,sp,-cy*cp], r=[cy,0,sy], up=[-sy*sp,cp,cy*sp], e=[cam.x,2.3,cam.z], d=(u,v)=>u[0]*v[0]+u[1]*v[1]+u[2]*v[2];
   const V=[r[0],up[0],-fw[0],0, r[1],up[1],-fw[1],0, r[2],up[2],-fw[2],0, -d(r,e),-d(up,e),d(fw,e),1];
