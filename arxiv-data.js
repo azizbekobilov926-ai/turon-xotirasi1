@@ -2,6 +2,16 @@
 window.ARXIV=[
  {
   "k": "surat",
+  "t": "Samarqandlik gazlama sotuvchisi",
+  "o": "Prokudin-Gorskiy to‘plami. Torgovets materiiami. Samarkand",
+  "d": "1905–1915",
+  "s": "AQSh Kongressi kutubxonasi",
+  "h": "Nashrga ma’lum cheklov yo‘q (Kongress kutubxonasi)",
+  "u": "https://www.loc.gov/item/2018680238/",
+  "img": "/arxiv/gazlama-sotuvchisi.jpg"
+ },
+ {
+  "k": "surat",
   "t": "Samarqandlik qovun sotuvchisi",
   "o": "Prokudin-Gorskiy to‘plami. Torgovets dyniami. Samarkand",
   "d": "1905–1915",
