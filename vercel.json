@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/edu",
+      "destination": "/edu.html"
+    },
+    {
       "source": "/museum",
       "destination": "/museum.html"
     },

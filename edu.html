@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Turon Edu — tarix darslari, testlar va o‘qituvchilar uchun materiallar</title>
+<meta name="description" content="O‘zbekiston tarixi bo‘yicha 22 dars, testlar, elektron kitoblar, o‘qituvchilar uchun dars ishlanmasi va test varaqalari.">
+<link rel="canonical" href="https://turon-xotirasi1.vercel.app/edu"><link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<script>try{var t=localStorage.getItem("turon-theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;600;700&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/bosh.css"><link rel="stylesheet" href="/edu.css">
+</head><body>
+<header class="hd"><div class="w hd__in">
+  <a class="brand" href="/"><svg viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="8" y="8" width="24" height="24"/><rect x="8" y="8" width="24" height="24" transform="rotate(45 20 20)"/><circle cx="20" cy="20" r="5"/></g></svg>Turon xotirasi</a>
+  <nav class="nav" aria-label="Asosiy menyu"><a href="/muzey#xronologiya">Tarix</a><a href="/xarita">Xarita</a><a href="/arxiv">Arxiv</a><a href="/3d">3D</a><a href="/museum">Muzey</a><a href="/edu">Edu</a><a href="/ai">Turon AI</a><a href="/test">Test</a>
+    <details class="more"><summary>Yana</summary><div><a href="/muzey#shaxslar">Shaxslar</a><a href="/muzey#obidalar">Obidalar</a><a href="/muzey#maqolalar">Maqolalar</a><a href="/bugun">Bugun tarixda</a><a href="/lugat">Lug‘at</a><a href="/katalog">Katalog</a><a href="/muallif">Muallif ishlari</a><a href="/muzey#premium">Premium</a><a href="/muzey#loyiha">Loyiha haqida</a></div></details></nav>
+  <button class="ib" id="theme" type="button" aria-label="Kun yoki tun rejimi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+  <button class="ib burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menyu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+</div>
+<nav class="menu w" id="menu" aria-label="Mobil menyu" hidden><a href="/muzey#xronologiya">Tarix</a><a href="/xarita">Xarita</a><a href="/arxiv">Arxiv</a><a href="/3d">3D</a><a href="/museum">Muzey</a><a href="/edu">Edu</a><a href="/ai">Turon AI</a><a href="/test">Test</a><a href="/muzey#shaxslar">Shaxslar</a><a href="/muzey#obidalar">Obidalar</a><a href="/muzey#maqolalar">Maqolalar</a><a href="/bugun">Bugun tarixda</a><a href="/lugat">Lug‘at</a><a href="/katalog">Katalog</a><a href="/muallif">Muallif ishlari</a><a href="/muzey#premium">Premium</a><a href="/muzey#loyiha">Loyiha haqida</a></nav>
+</header>
+<main class="w edu">
+<h1>Turon Edu</h1>
+<div class="tabs" role="tablist"><button type="button" role="tab" data-tab="dars" aria-selected="true">Darslar</button><button type="button" role="tab" data-tab="test" aria-selected="false">Testlar</button><button type="button" role="tab" data-tab="kitob" aria-selected="false">Elektron kitoblar</button><button type="button" role="tab" data-tab="video" aria-selected="false">Videodarslar</button><button type="button" role="tab" data-tab="ustoz" aria-selected="false">O‘qituvchilarga</button></div>
+
+<div data-pane="dars" class="course">
+<aside class="side" aria-label="Darslar ro‘yxati"><h2>O‘zbekiston tarixi</h2><div id="prog" class="prog"></div><div id="mods"></div></aside>
+<div class="main"><article id="lesson"></article>
+<form class="askai" action="/ai" method="get"><label for="eq">Darsdan savolingiz qoldimi?</label><div><input id="eq" name="q" required maxlength="300" placeholder="Turon AI’dan so‘rang"><button>So‘rash</button></div></form></div>
+</div>
+
+<section data-pane="test" hidden><p class="note">Mavzuni tanlang: dars ichidagi 5 savollik test ochiladi. Barcha davrlar bo‘yicha umumiy imtihon <a href="/test">Tarix testi</a> sahifasida.</p><ul id="tests" class="tiles"></ul></section>
+
+<section data-pane="kitob" hidden><p class="note">Sayt muallifining ilmiy ishlari va uslubiy qo‘llanmasi.</p><ul class="books"><li><a href="/ishlar/zafarnoma-qollanma.pdf" target="_blank" rel="noopener"><img src="/ishlar/muqova/zafarnoma-qollanma.jpg" alt="" loading="lazy"><b>Nizomiddin Shomiyning «Zafarnoma» asari O‘rta Osiyo tarixshunosligini o‘rganishdagi ahamiyati</b><span>PDF, o‘qish yoki yuklab olish</span></a></li><li><a href="/ishlar/buxoro-tarixi-risola.pdf" target="_blank" rel="noopener"><img src="/ishlar/muqova/buxoro-tarixi-risola.jpg" alt="" loading="lazy"><b>Abu Bakr an-Narshaxiyning «Buxoro tarixi» asarida ko‘rsatilgan manbalarning ahamiyati to‘g‘risida (IX–XII asrlar)</b><span>PDF, o‘qish yoki yuklab olish</span></a></li><li><a href="/ishlar/karmana-poykent-afrosiyob.pdf" target="_blank" rel="noopener"><img src="/ishlar/muqova/karmana-poykent-afrosiyob.jpg" alt="" loading="lazy"><b>Qadimgi Karmana, Poykent, Afrosiyob kabi shaharlardagi arxeologik topilmalar asosida hunarmandchilik va savdo tahlili</b><span>PDF, o‘qish yoki yuklab olish</span></a></li><li><a href="/ishlar/sharq-renessansi.pdf" target="_blank" rel="noopener"><img src="/ishlar/muqova/sharq-renessansi.jpg" alt="" loading="lazy"><b>O‘rta Osiyodagi birinchi renessansning shakllanish omillari va uning jahon sivilizatsiyasidagi o‘rni</b><span>PDF, o‘qish yoki yuklab olish</span></a></li><li><a href="/ishlar/mutafakkirlar.pdf" target="_blank" rel="noopener"><img src="/ishlar/muqova/mutafakkirlar.jpg" alt="" loading="lazy"><b>IX–XII asrlarda adabiyot, me’morchilik va din ravnaqi. O‘rta Osiyolik buyuk islomshunos mutafakkirlar</b><span>PDF, o‘qish yoki yuklab olish</span></a></li><li><a href="/ishlar/sharq-olimlari.pdf" target="_blank" rel="noopener"><img src="/ishlar/muqova/sharq-olimlari.jpg" alt="" loading="lazy"><b>Sharq olimlarining G‘arb sivilizatsiyasi va ilm-fani rivojiga qo‘shgan hissasi</b><span>PDF, o‘qish yoki yuklab olish</span></a></li><li><a href="/ishlar/mogullar-istilosi.pdf" target="_blank" rel="noopener"><img src="/ishlar/muqova/mogullar-istilosi.jpg" alt="" loading="lazy"><b>Movarounnahr va Xurosonning mo‘g‘ullar tomonidan bosib olinishi</b><span>PDF, o‘qish yoki yuklab olish</span></a></li><li><a href="/ishlar/temuriylar-ilm-fan.pdf" target="_blank" rel="noopener"><img src="/ishlar/muqova/temuriylar-ilm-fan.jpg" alt="" loading="lazy"><b>Temuriylar davrida ilm-fanning ravnaqi va madaniyat va san’atning rivojlanishi</b><span>PDF, o‘qish yoki yuklab olish</span></a></li><li><a href="/ishlar/temuriylar-sanati.pdf" target="_blank" rel="noopener"><img src="/ishlar/muqova/temuriylar-sanati.jpg" alt="" loading="lazy"><b>Temur va temuriylar davlatida me’morchilik, tasviriy san’at va amaliy san’at</b><span>PDF, o‘qish yoki yuklab olish</span></a></li><li><a href="/ishlar/temur-yevropa-diplomatiyasi.pdf" target="_blank" rel="noopener"><img src="/ishlar/muqova/temur-yevropa-diplomatiyasi.jpg" alt="" loading="lazy"><b>Amir Temurning Yevropa davlatlari bilan diplomatik aloqalari: geosiyosiy manfaatlar va tarixiy ahamiyati</b><span>PDF, o‘qish yoki yuklab olish</span></a></li><li><a href="/ishlar/jadidlar-pedagogikasi.pdf" target="_blank" rel="noopener"><img src="/ishlar/muqova/jadidlar-pedagogikasi.jpg" alt="" loading="lazy"><b>Jadidlar davri pedagogikasi va ularning pedagogik qarashlari</b><span>PDF, o‘qish yoki yuklab olish</span></a></li><li><a href="/ishlar/sovet-davri.pdf" target="_blank" rel="noopener"><img src="/ishlar/muqova/sovet-davri.jpg" alt="" loading="lazy"><b>Sovetlar davrida O‘zbekistonning iqtisodiy va ma’naviy qaramligi hamda uning oqibatlari</b><span>PDF, o‘qish yoki yuklab olish</span></a></li></ul></section>
+
+<section data-pane="video" hidden><div id="videos"><div class="empty"><h2>Videodarslar hali qo‘shilmagan</h2><p>O‘zingiz yozgan yoki muallifi ruxsat bergan YouTube darslarining havolasini yuboring, ular tegishli darsga joylanadi.</p></div></div></section>
+
+<section data-pane="ustoz" hidden><p class="note">Davrni tanlang va tayyor shablon oling. Uni sinfingiz va dasturingizga moslab tahrirlang.</p>
+<div class="tools2"><label>Davr <select id="t-era"></select></label><button type="button" class="btn" id="mkplan">Dars ishlanmasi</button><button type="button" class="btn" id="mktest">10 savollik test varaqasi</button><button type="button" class="ghost" id="print" hidden>Chop etish yoki PDF</button></div>
+<div id="sheet" class="sheet"></div>
+<p class="note">Qo‘shimcha: <a href="/ishlar/zafarnoma-qollanma.pdf" target="_blank" rel="noopener">«Zafarnoma» bo‘yicha uslubiy qo‘llanma (PDF)</a></p></section>
+</main>
+<footer class="ft"><div class="w"><p>© 2026 Turon xotirasi. Ta’lim maqsadlarida foydalanish mumkin.</p></div></footer>
+<script src="/edu-data.js"></script><script src="/edu-video.js"></script><script src="/edu.js"></script>
+<script>
+(function(){var r=document.documentElement,b=document.getElementById("burger"),m=document.getElementById("menu");
+b.addEventListener("click",function(){var o=m.hidden;m.hidden=!o;b.setAttribute("aria-expanded",o)});
+document.getElementById("theme").addEventListener("click",function(){var c=r.getAttribute("data-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"),n=c==="dark"?"light":"dark";r.setAttribute("data-theme",n);try{localStorage.setItem("turon-theme",n)}catch(e){}});
+document.addEventListener("click",function(e){var d=document.querySelector(".more");if(d.open&&!d.contains(e.target))d.open=false});})();
+</script>
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body></html>
