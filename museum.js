@@ -48,6 +48,10 @@ const HALLS=[
   L("qovun-sotuvchisi","Qovunlar terilgan rasta va sotuvchi."),
   L("keksa-kishi","Keksa kishining to‘liq bo‘yli portreti.")]}
 ];
+/* Rasmi saytda saqlangan eksponatlar oldinda; tashqi manbadan yuklanadiganlar muzey oxirida */
+{ const loc=x=>!!x.f, near=HALLS.map(h=>({...h,items:h.items.filter(loc)})).filter(h=>h.items.length),
+    far=HALLS.map(h=>({...h,name:h.name+": tashqi manbalar",far:true,items:h.items.filter(x=>!loc(x))})).filter(h=>h.items.length);
+  HALLS.splice(0,HALLS.length,...near,...far); }
 const EX=[], met=id=>"https://www.metmuseum.org/art/collection/search/"+id;
 HALLS.forEach((h,hi)=>h.items.forEach(x=>{
   if(x.f){ const a=(window.ARXIV||[]).find(y=>y.img&&y.img.includes("/"+x.f+"."));
