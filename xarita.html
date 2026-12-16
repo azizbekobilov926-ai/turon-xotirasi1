@@ -31,6 +31,7 @@
 .route{fill:none;stroke:var(--clay);stroke-width:2;stroke-dasharray:7 6}
 .state{fill-opacity:.22;stroke-width:2;cursor:pointer}
 .sname{font-family:var(--f-display);font-style:italic;font-size:19px;fill:var(--ink);pointer-events:none}
+.now{fill:none;stroke:#7A1F1F;stroke-width:1.6;stroke-dasharray:6 4;stroke-linejoin:round;pointer-events:none}.now.uz{stroke:#B3261E;stroke-width:3.2;stroke-dasharray:none}.nowname{font-size:15px;font-weight:700;letter-spacing:.5px;fill:#7A1F1F;paint-order:stroke;stroke:var(--paper-2);stroke-width:4px;pointer-events:none}.nowname.uz{font-size:18px;fill:#B3261E}.nowcap rect{fill:#7A1F1F}.nowcap text{font-size:12px;font-weight:700;fill:#7A1F1F;paint-order:stroke;stroke:var(--paper-2);stroke-width:3px}.nowcap{pointer-events:none}
 .city{cursor:pointer}.city circle{fill:var(--lapis)}.city text{font-size:12px;fill:var(--ink)}
 .war{cursor:pointer}.war circle{fill:#B3261E}.war path{stroke:#fff;stroke-width:2.4;fill:none}.war.far{opacity:.35}
 .mp-ctl{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;align-items:center;margin-top:1.2rem}
@@ -56,7 +57,7 @@ h4{font-family:var(--f-mono);font-size:.74rem;letter-spacing:.1em;text-transform
 <p class="meta">Yilni suring. Davlat hududlari taxminiy: o‘sha davrlarda aniq chegara chiziqlari bo‘lmagan.</p>
 <div id="mp-year"></div>
 <input type="range" id="mp-range" min="-330" max="1920" step="5" value="1400" aria-label="Yil">
-<div class="mp-ctl"><label><input type="checkbox" id="mp-war" checked> Janglar</label><label><input type="checkbox" id="mp-city" checked> Shaharlar</label><label><input type="checkbox" id="mp-route" checked> Ipak yo‘li</label></div>
+<div class="mp-ctl"><label><input type="checkbox" id="mp-war" checked> Janglar</label><label><input type="checkbox" id="mp-city" checked> Shaharlar</label><label><input type="checkbox" id="mp-route" checked> Ipak yo‘li</label><label><input type="checkbox" id="mp-now"> Bugungi chegaralar</label></div>
 <div class="mp-grid">
 <div class="mp-box"><svg id="mp" viewBox="0 0 1000 690" aria-label="Turon tarixiy xaritasi"></svg><div class="mp-zoom"><button type="button" id="mp-in" aria-label="Yaqinlashtirish">+</button><button type="button" id="mp-out" aria-label="Uzoqlashtirish">−</button></div></div>
 <aside class="mp-info" id="mp-info" aria-live="polite"></aside>
@@ -66,9 +67,10 @@ h4{font-family:var(--f-mono);font-size:.74rem;letter-spacing:.1em;text-transform
 
 <footer class="foot"><div class="wrap">
   <span>© 2026 Turon xotirasi. Ta’lim maqsadlarida foydalanish mumkin.</span>
-  <span>Ma’lumotlar Narshaxiy, Beruniy, Yazdiy, Bobur, Abulg‘oziy asarlari va akademik nashrlarga tayanadi. <a href="/#loyiha">Manbalar</a></span>
+  <span>Bugungi chegaralar: Natural Earth (ochiq mulk). Ma’lumotlar Narshaxiy, Beruniy, Yazdiy, Bobur, Abulg‘oziy asarlari va akademik nashrlarga tayanadi. <a href="/#loyiha">Manbalar</a></span>
 </div></footer>
 <script src="/xarita-data.js"></script>
+<script src="/xarita-hozir.js"></script>
 <script src="/xarita.js"></script>
 <script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
 <script defer src="/_vercel/insights/script.js"></script>

@@ -25,6 +25,11 @@
       var mx = 0, my = 0; s.poly.forEach(function (q) { var z = P(q[0], q[1]); mx += z[0] / s.poly.length; my += z[1] / s.poly.length; });
       svg.appendChild(el('text', { x: mx, y: my, 'class': 'sname', 'text-anchor': 'middle' }, s.n.replace(/ \(.*\)| davlati| saltanati| sulolasi/g, '')));
     });
+    var NOW = window.XARITA_HOZIR, now = NOW && $('mp-now').checked;
+    if (now) {
+      NOW.lines.forEach(function (l) { svg.appendChild(el('path', { d: d(l[1]), 'class': 'now' + (l[0] ? ' uz' : '') })); });
+      NOW.names.forEach(function (n) { var q = P(n[1], n[2]); svg.appendChild(el('text', { x: q[0], y: q[1], 'class': 'nowname' + (n[3] ? ' uz' : ''), 'text-anchor': 'middle' }, n[0])); });
+    }
     ['AMU', 'SYR', 'ZAR', 'MUR'].forEach(function (k) { svg.appendChild(el('path', { d: d(D.geo[k]), 'class': 'river' })); });
     if ($('mp-route').checked) D.routes.forEach(function (r) { svg.appendChild(el('path', { d: r.map(function (c, i) { var q = city(c); return (i ? 'L' : 'M') + q[0].toFixed(1) + ',' + q[1].toFixed(1); }).join(''), 'class': 'route' })); });
     if ($('mp-city').checked) D.cities.forEach(function (c) {
@@ -38,6 +43,7 @@
       g.appendChild(el('circle', { cx: q[0], cy: q[1], r: 11 })); g.appendChild(el('path', { d: 'M' + (q[0] - 5) + ',' + (q[1] - 5) + 'l10,10M' + (q[0] + 5) + ',' + (q[1] - 5) + 'l-10,10' }));
       marker(g, j[1], function () { info('j', j); }); svg.appendChild(g);
     });
+    if (now) NOW.caps.forEach(function (c) { var q = P(c[1], c[2]), g = el('g', { 'class': 'nowcap' }); g.appendChild(el('rect', { x: q[0] - 5, y: q[1] - 5, width: 10, height: 10 })); g.appendChild(el('text', { x: q[0] + 9, y: q[1] - 7 }, c[0])); svg.appendChild(g); });
     svg.setAttribute('viewBox', [vb.x, vb.y, vb.w, vb.h].join(' '));
     $('mp-year').textContent = yl(year);
   }
@@ -63,6 +69,7 @@
     } else {
       box.appendChild(h('h3', '', yl(year)));
       if (!active().length) box.appendChild(h('p', '', 'Bu yil uchun xaritada davlat hududi kiritilmagan.'));
+      if ($('mp-now').checked) box.appendChild(h('p', 'mp-note', 'Qizil uzuq chiziqlar — bugungi davlat chegaralari, qalin chiziq — O‘zbekiston. Kvadrat belgilar — bugungi poytaxtlar. Orol dengizi xaritada tarixiy hajmida: bugun u ancha qurigan.'));
       list(box, 'Davlatlar', active(), function (s) { return s.n; }, function (s) { info('s', s); });
       list(box, 'Shu davr janglari (±40 yil)', D.battles.filter(near), function (j) { return j[0] + ' · ' + j[1]; }, function (j) { info('j', j); });
     }
@@ -81,7 +88,7 @@
   $('mp-in').addEventListener('click', function () { zoom(.7); });
   $('mp-out').addEventListener('click', function () { zoom(1 / .7); });
   $('mp-range').addEventListener('input', function () { year = +this.value; draw(); info(); });
-  ['mp-route', 'mp-city', 'mp-war'].forEach(function (id) { $(id).addEventListener('change', draw); });
+  ['mp-route', 'mp-city', 'mp-war', 'mp-now'].forEach(function (id) { $(id).addEventListener('change', function () { draw(); if (!picked || id === 'mp-now') info(); }); });
   list($('mp-lists'), 'Davlatni tanlang', D.states, function (s) { return s.n; }, function (s) { go(Math.round((s.from + s.to) / 2)); info('s', s); svg.scrollIntoView({ block: 'center' }); });
   list($('mp-lists'), 'Janglar', D.battles, function (j) { return (j[0] < 0 ? 'mil. avv. ' + -j[0] : j[0]) + ' · ' + j[1] + (j[2] === null ? ' (xaritadan tashqarida)' : ''); }, function (j) { go(j[0]); info('j', j); svg.scrollIntoView({ block: 'center' }); });
   draw(); info();
