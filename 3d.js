@@ -22,8 +22,26 @@ const M={
   dark: tex((g,s)=>{ fill(g,"#3b3540",0,0,s,s); diamonds(g,s,"rgba(60,130,150,.35)",5,64); }),
   ground: tex((g,s)=>{ fill(g,"#cbb999",0,0,s,s); g.strokeStyle="rgba(90,70,45,.22)"; g.lineWidth=2; for(let i=0;i<=s;i+=64){ g.strokeRect(i,0,0,s); g.strokeRect(0,i,s,0); } }),
   weave: tex((g,s)=>{ fill(g,"#c9a06a",0,0,s,s); for(let y=0,j=0;y<s;y+=32,j++) for(let x=0,i=0;x<s;x+=32,i++){ for(let k=0;k<4;k++){ fill(g,"rgba(80,45,15,.34)",(i+j)%2?x:x+k*8,(i+j)%2?y+k*8:y,(i+j)%2?32:3,(i+j)%2?3:32); } fill(g,"#e3c28e",x+13,y+13,6,6); } }),
-  wood: tex((g,s)=>fill(g,"#3a2a1e",0,0,s,s))
+  wood: tex((g,s)=>fill(g,"#3a2a1e",0,0,s,s)),
+  rstar: tex((g,s)=>{ bricks(g,s,"#c4a077"); for(let x=0;x<=s;x+=64) for(let y=0;y<=s;y+=64){ star(g,x,y,24,"#8a5a36"); star(g,x,y,15,"#d6b88e"); star(g,x,y,6,"#8a5a36"); star(g,x+32,y+32,9,"#9b6c45"); } }),
+  water: tex((g,s)=>{ fill(g,"#2f8f9a",0,0,s,s); g.strokeStyle="rgba(220,250,250,.35)"; g.lineWidth=3; for(let y=10;y<s;y+=22){ g.beginPath(); for(let x=0;x<=s;x+=8) g.lineTo(x,y+Math.sin(x/s*Math.PI*8+y)*4); g.stroke(); } }),
+  soil: tex((g,s)=>{ fill(g,"#b09a72",0,0,s,s); for(let i=0;i<900;i++) fill(g,i%3?"rgba(90,75,45,.25)":"rgba(240,225,190,.3)",(i*97)%s,(i*53+i*i*7)%s,3,3); }),
+  rock: tex((g,s)=>{ fill(g,"#8d7560",0,0,s,s); for(let i=0;i<1400;i++) fill(g,i%3?"rgba(50,35,25,.22)":"rgba(230,205,170,.2)",(i*83)%s,(i*41+i*i*11)%s,2+i%6,2+i%3); }),
+  petro: tex(petro,512)
 };
+
+/* Sarmishsoy uslubidagi SHARTLI tasvirlar (asl petrogliflar nusxasi emas) */
+function petro(g,s){ fill(g,"#5b3d31",0,0,s,s); for(let i=0;i<2600;i++) fill(g,i%2?"rgba(30,15,10,.25)":"rgba(160,110,80,.18)",(i*89)%s,(i*37+i*i*13)%s,3,3);
+  g.strokeStyle="#ecd9bc"; g.fillStyle="#ecd9bc"; g.lineWidth=7; g.lineCap="round"; g.lineJoin="round";
+  const L=(...p)=>{ g.beginPath(); g.moveTo(p[0],p[1]); for(let i=2;i<p.length;i+=2) g.lineTo(p[i],p[i+1]); g.stroke(); };
+  const goat=(x,y,k)=>{ g.save(); g.translate(x,y); g.scale(k,k); L(-50,0,40,0); L(-40,0,-46,38); L(-24,0,-20,38); L(24,0,18,38); L(40,0,46,38); L(40,0,58,-24,76,-18); L(-50,0,-64,-12);
+    g.beginPath(); g.arc(30,-30,36,-2.9,-.2); g.stroke(); g.beginPath(); g.arc(20,-26,48,-2.8,-.5); g.stroke(); g.restore(); };
+  const man=(x,y)=>{ g.beginPath(); g.arc(x,y-46,11,0,7); g.fill(); L(x,y-36,x,y+6); L(x,y+6,x-18,y+40); L(x,y+6,x+18,y+40); L(x,y-24,x+34,y-28); L(x,y-22,x+28,y-8);
+    g.beginPath(); g.arc(x+30,y-26,26,-1.3,1.3); g.stroke(); L(x+10,y-26,x+68,y-30); };
+  goat(150,140,1.1); goat(370,100,.75); goat(360,400,1); man(90,330);
+  g.beginPath(); g.arc(440,230,26,0,7); g.stroke(); for(let i=0;i<8;i++){ const a=i*Math.PI/4; L(440+Math.cos(a)*34,230+Math.sin(a)*34,440+Math.cos(a)*48,230+Math.sin(a)*48); }
+  L(190,270,330,270); L(205,270,200,315); L(240,270,245,315); L(295,270,290,315); L(320,270,328,315); L(330,270,362,248); L(352,252,345,222,365,205); L(362,250,385,228,372,210); L(190,270,172,300);
+  L(130,450,185,440,215,455); L(150,447,145,478); L(195,446,202,478); }
 
 /* ---------- geometriya ---------- */
 let B={}, X={ang:0,tx:0,ty:0,tz:0};
@@ -89,6 +107,16 @@ function portal(cx,w,h,z,depth){
 function arcade(x0,x1,n,fh,z){ const w=(x1-x0)/n;
   for(let f=0;f<2;f++) for(let i=0;i<n;i++) archWall(x0+w*(i+.5),f*fh,w,fh,z,w*.64,fh*.55,fh*.86,1.8,"girih","dark",12);
   box("band",x0,fh*2,z-1,x1,fh*2+1,z+.25,1); box("brick",x0,0,z-10,x1,fh*2,z-1.85); }
+
+/* notekis qoya */
+function rock(m,cx,cz,rx,h,rz,seed){ const S=10,K=5; let t=seed*9301+49297; const r=()=>(t=(t*9301+49297)%233280)/233280;
+  const g=[]; for(let k=0;k<=K;k++){ const f=k/K, rad=k===K?.12:Math.pow(1-f*f*.85,.6); g.push([]); for(let i=0;i<S;i++){ const a=i/S*Math.PI*2, j=.72+r()*.55; g[k].push([cx+Math.sin(a)*rx*rad*j, k?h*f*(.85+r()*.3):0, cz+Math.cos(a)*rz*rad*j]); } }
+  const uv=p=>[(p[0]+p[2])/7,-p[1]/7];
+  for(let k=0;k<K;k++) for(let i=0;i<S;i++){ const a=g[k][i],b=g[k][(i+1)%S],c=g[k+1][(i+1)%S],d=g[k+1][i]; tri(m,a,b,c,uv(a),uv(b),uv(c)); tri(m,a,c,d,uv(a),uv(c),uv(d)); }
+  const top=[cx,h,cz]; for(let i=0;i<S;i++){ const a=g[K][i],b=g[K][(i+1)%S]; tri(m,a,b,top,uv(a),uv(b),uv(top)); }
+}
+function flat(m,x0,z0,x1,z1,y,s=6){ quad(m,[x0,y,z1],[x1,y,z1],[x1,y,z0],[x0,y,z0],s); }
+const roundDome=(m,x,z,y,r)=>lathe(m,x,z,[[1,0],[.99,.22],[.92,.45],[.77,.66],[.55,.84],[.3,.95],[.02,1]].map(([a,b])=>[a*r,y+b*r]),40,0,0,10);
 
 /* ---------- obidalar ---------- */
 const SITES={
@@ -186,6 +214,50 @@ const SITES={
       dome(0,0,16,9.6,true,.85);
       place(0,19,0,()=>{ portal(0,11,14,1,3); });
     } }
+  ,rabot:{ name:"Raboti Malik va sardoba", city:"Navoiy viloyati", cam:{t:[2,6,6],d:80,yaw:.32,pitch:.25},
+    facts:["XI asrning 70-yillarida, Qoraxoniylar davrida qurilgan","Peshtoq va sardoba saqlangan; devor qismi taxminiy tiklangan","2023-yildan UNESCO Jahon merosi tarkibida"], page:"/navoiy#rabot",
+    build(){
+      archWall(0,0,12,14,0,7.4,6,11,2.7,"brick","dark");
+      archWall(0,0,7.4,11,-2.2,3.6,3.6,6.2,1.4,"brick","dark");
+      for(const x of [-7.5,7.5]) box("rstar",x-1.5,0,-3.8,x+1.5,15,.5,3);
+      box("rstar",-6,14,-3.8,6,16,.3,3); box("brick",-6,0,-5,6,14,-3.65);
+      for(let i=0;i<9;i++){ const x=-12-i*3.1; lathe("brick",x,-2,[[1.5,0],[1.4,8.6]],20,0,0,3); }
+      box("brick",-38.5,0,-4,-9,9.8,-2.2); box("rstar",-38.5,9.8,-4,-9,11,-.6,3);
+      box("brick",9,0,-3,36,1.6,-1.5); box("brick",34.5,0,-52,36,1.3,-3); box("brick",-38.5,0,-52,-37,2,-4); box("brick",-37,0,-52,34.5,1.1,-50.5);
+      for(const z of [-18,-34]) for(const x of [-24,-8,8,22]) box("brick",x-4,0,z,x+4,.9,z+1.2);
+      flat("soil",-90,9,90,16,.05);
+      lathe("brick",21,30,[[7,0],[6.8,3]],40,0,0,10); roundDome("brick",21,30,3,6.6);
+      place(21,37,0,()=>{ archWall(0,0,4.6,5.2,.4,2.4,2.4,4,1.4,"brick","dark"); });
+    } }
+  ,chashma:{ name:"Chashma majmuasi", city:"Nurota", cam:{t:[0,6,-4],d:74,yaw:.3,pitch:.3},
+    facts:["Muqaddas buloq atrofidagi ziyoratgoh","Panjvaqta va Juma masjidlari, XVI asr","Juma masjidi gumbazi qariyb 16 metr"], page:"/navoiy#chashma",
+    build(){
+      place(-11,-12,0,()=>{ for(let i=-2;i<=2;i++) archWall(i*4,0,4,7,9,2.6,3.6,5.8,1.6,"brick","dark",12);
+        box("brick",-10,0,-9,10,7,7.35); box("brick",-10,7,-9,10,7.7,9.2);
+        lathe("brick",0,-1,[[8.3,7.7],[8.3,10.2]],16,0,0,16); roundDome("brick",0,-1,10.2,8); lathe("wood",0,-1,[[.25,18.1],[.45,18.8],[.05,20]],8);
+        for(const x of [-8,8]) for(const z of [-7,6]) roundDome("brick",x,z,7.7,1.7); });
+      place(17,-10,-.25,()=>{ box("brick",-7,0,-8,7,5.6,-1);
+        for(let i=0;i<5;i++) lathe("wood",-6+i*3,3,[[.3,0],[.22,5.2],[.55,5.6]],10);
+        box("wood",-7.4,5.6,-1.2,7.4,6.1,3.8); roundDome("tile",0,-4.5,5.6,3); });
+      flat("water",-10,6,10,17,.25); box("brick",-10.8,0,5.2,10.8,.8,6); box("brick",-10.8,0,17,-1.3,.8,17.8); box("brick",1.3,0,17,10.8,.8,17.8);
+      box("brick",-10.8,0,6,-10,.8,17); box("brick",10,0,6,10.8,.8,17);
+      flat("water",-1.3,17,1.3,48,.12); for(const x of [-1.9,1.3]) box("brick",x,0,17.8,x+.6,.5,48);
+      lathe("brick",15,11,[[2,0],[2,1],[1.5,1],[1.5,.4]],24); flat("water",13.8,9.8,16.2,12.2,.5);
+      rock("soil",-16,-44,22,13,12,3); rock("soil",14,-46,24,10,13,8);
+      for(const [x,h] of [[-24,4],[-18,6],[-12,3]]) box("brick",x,9,-45,x+4,9+h,-42);
+    } }
+  ,sarmish:{ name:"Sarmishsoy qoyatosh tasvirlari (shartli manzara)", city:"Nurota tumani", cam:{t:[0,4.5,-6],d:52,yaw:.05,pitch:.2},
+    facts:["10 000 dan ortiq qoyatosh tasviri","Ko‘pchiligi bronza davriga oid","Rasmlar shartli chizilgan, asl nusxa emas"], page:"/navoiy#sarmishsoy",
+    build(){
+      flat("soil",-60,-70,60,50,.03);
+      flat("water",-2.2,-60,1.2,45,.09);
+      for(let i=0;i<8;i++){ const z=22-i*11; rock("rock",-21-(i%3)*2,z,9,9+(i*5)%9,8,i+1); rock("rock",21+(i%2)*3,z-5,9,8+(i*7)%10,8,i+21); }
+      for(let i=0;i<5;i++) rock("rock",-32+i*16,-66,13,16+(i*3)%8,9,i+41);
+      const slab=(x,z,a,w,h,seed)=>place(x,z,a,()=>{ rock("rock",0,-3.6,w*.72,h*1.25,2.6,seed);
+        const A=[-w/2,.6,0],B2=[w/2,.6,0],C=[w/2*.92,h,-.7],D=[-w/2*.95,h*.94,-.7]; tri("petro",A,B2,C,[0,1],[1,1],[1,0]); tri("petro",A,C,D,[0,1],[1,0],[0,0]); });
+      slab(-9,3,.42,11,9,5); slab(10,-5,-.5,10,8.4,9); slab(-2,-24,.08,13,11,13);
+      for(let i=0;i<14;i++) rock("rock",(i%2?1:-1)*(4+(i*7)%9),20-i*4.3,1+(i%3)*.5,.8+(i%4)*.35,1.2,i+60);
+    } }
 };
 
 /* ---------- WebGL ---------- */
@@ -255,5 +327,5 @@ document.getElementById("spin").addEventListener("click",e=>{ auto=!auto; e.curr
 document.getElementById("in").addEventListener("click",()=>zoom(.85)); document.getElementById("out").addEventListener("click",()=>zoom(1.18));
 document.getElementById("spin").setAttribute("aria-pressed",auto);
 addEventListener("resize",draw);
-const h=location.hash.slice(1); load(SITES[h]?h:"registon");
+const h=location.hash.slice(1); const first=document.querySelector("[data-site]"); load(SITES[h]?h:first?first.dataset.site:"registon");
 })();

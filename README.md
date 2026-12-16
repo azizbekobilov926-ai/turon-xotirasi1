@@ -12,7 +12,7 @@ Sayt: https://turon-xotirasi1.vercel.app/
 | Turon AI | `/ai` | Tarixga oid savol-javob |
 | Turon Arxiv | `/arxiv` | 36 ta yozuv: surat, xarita, qo‘lyozma va ilmiy ishlar |
 | Turon Map | `/xarita` | Interaktiv tarixiy xarita |
-| Turon 3D | `/3d` | 10 ta binoning soddalashtirilgan, taxminiy 3D modeli |
+| Turon 3D | `/3d` | 13 ta obidaning soddalashtirilgan, taxminiy 3D modeli |
 | Turon Museum | `/museum` | 6 zalli virtual muzey, 37 eksponat |
 | Turon Edu | `/edu` | 22 dars, testlar, elektron kitoblar, videodarslar, o‘qituvchilar uchun materiallar |
 | Test | `/test` | Tarix bo‘yicha 175 savol |

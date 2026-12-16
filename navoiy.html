@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Navoiy meros yo‘li: Raboti Malik, Chashma, Sarmishsoy | Turon xotirasi</title>
+<meta name="description" content="Navoiy viloyati yodgorliklari: Raboti Malik karvonsaroyi, Nurota Chashma majmuasi va Sarmishsoy qoyatosh tasvirlari, 3D modellari bilan.">
+<link rel="canonical" href="https://turon-xotirasi1.vercel.app/navoiy"><link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<meta property="og:title" content="Navoiy meros yo‘li | Turon xotirasi"><meta property="og:image" content="https://turon-xotirasi1.vercel.app/arxiv-rasm/navoiy-rabot.jpg">
+<script>try{var t=localStorage.getItem("turon-theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;600;700&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/bosh.css">
+<style>
+.nvh{background:var(--night);color:var(--on);padding:2.5rem 0 3rem}.nvh h1{font-size:clamp(2.8rem,7vw,5rem)}
+.nvh .lead{margin-bottom:1.6rem}.nvh nav{display:flex;flex-wrap:wrap;gap:.6rem}
+.nv{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:start}
+.nv>*{min-width:0}.nv p{margin-top:.8rem}.nv__k{color:var(--feruza);font-weight:700}
+.nv__view{position:relative;aspect-ratio:3/2;background:#9ec4e8;border:1px solid var(--line)}.nv__view>img{width:100%;height:100%;object-fit:cover}
+.nv__on{position:absolute;left:10px;bottom:10px}.nv__on,.tools button{font:700 1rem var(--body);background:var(--card);color:var(--ink);border:1px solid var(--line);padding:.55rem .95rem;cursor:pointer;border-radius:2px}
+.stage{position:absolute;inset:0}.stage canvas{width:100%;height:100%;display:block;touch-action:pan-y;cursor:grab}
+.tools{position:absolute;right:10px;bottom:10px;display:flex;gap:6px}.tools button[aria-pressed="true"]{background:var(--ochre);color:#14213A}
+@media (max-width:600px){.stage .tools{right:6px;bottom:6px;gap:4px}.stage .tools button{font-size:.85rem;padding:.3rem .6rem}}
+.nv .idx{margin:1.2rem 0}.idx li>div{display:flex;justify-content:space-between;gap:1rem;padding:.55rem 0;border-bottom:1px solid var(--line)}.idx li>div b{font-size:1.1rem}.idx li>div span{white-space:normal;text-align:right}
+.src{font-size:1rem;color:var(--mute)}.src a{text-underline-offset:4px}
+@media (max-width:860px){.nv{grid-template-columns:minmax(0,1fr);gap:1.4rem}}
+</style></head><body>
+<header class="hd"><div class="w hd__in">
+  <a class="brand" href="/"><svg viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="8" y="8" width="24" height="24"/><rect x="8" y="8" width="24" height="24" transform="rotate(45 20 20)"/><circle cx="20" cy="20" r="5"/></g></svg>Turon xotirasi</a>
+  <nav class="nav" aria-label="Asosiy menyu"><a href="/muzey#xronologiya">Tarix</a><a href="/xarita">Xarita</a><a href="/arxiv">Arxiv</a><a href="/3d">3D</a><a href="/museum">Muzey</a><a href="/edu">Edu</a><a href="/ai">Turon AI</a><a href="/test">Test</a>
+    <details class="more"><summary>Yana</summary><div><a href="/muzey#shaxslar">Shaxslar</a><a href="/muzey#obidalar">Obidalar</a><a href="/muzey#maqolalar">Maqolalar</a><a href="/bugun">Bugun tarixda</a><a href="/lugat">Lug‘at</a><a href="/navoiy">Navoiy</a><a href="/katalog">Katalog</a><a href="/muallif">Muallif ishlari</a><a href="/premium">Premium</a><a href="/muzey#loyiha">Loyiha haqida</a></div></details></nav>
+  <button class="ib" id="theme" type="button" aria-label="Kun yoki tun rejimi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+  <button class="ib burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menyu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+</div>
+<nav class="menu w" id="menu" aria-label="Mobil menyu" hidden><a href="/muzey#xronologiya">Tarix</a><a href="/xarita">Xarita</a><a href="/arxiv">Arxiv</a><a href="/3d">3D</a><a href="/museum">Muzey</a><a href="/edu">Edu</a><a href="/ai">Turon AI</a><a href="/test">Test</a><a href="/muzey#shaxslar">Shaxslar</a><a href="/muzey#obidalar">Obidalar</a><a href="/muzey#maqolalar">Maqolalar</a><a href="/bugun">Bugun tarixda</a><a href="/lugat">Lug‘at</a><a href="/navoiy">Navoiy</a><a href="/katalog">Katalog</a><a href="/muallif">Muallif ishlari</a><a href="/premium">Premium</a><a href="/muzey#loyiha">Loyiha haqida</a></nav>
+</header>
+<main>
+<div class="nvh"><div class="w"><h1>Navoiy meros yo‘li</h1><p class="lead">Qoyatoshdagi ilk tasvirlardan karvon yo‘lidagi peshtoqqacha: viloyatning uch yodgorligi bir sahifada.</p>
+<nav aria-label="Yodgorliklar"><a class="btn" href="#rabot">Raboti Malik</a><a class="btn" href="#chashma">Chashma</a><a class="btn" href="#sarmishsoy">Sarmishsoy</a></nav></div></div>
+<section class="sec" id="rabot"><div class="w nv">
+  <div class="nv__view" data-v="rabot"><img src="/arxiv-rasm/navoiy-rabot.jpg" alt="Raboti Malik peshtoqi va sardobaning soddalashtirilgan 3D modeli" width="1200" height="800" loading="lazy"><button type="button" class="nv__on">3D ni yoqish</button></div>
+  <div><p class="nv__k">Karmana · XI asr</p><h2>Raboti Malik</h2><p>Buxoroga boradigan karvon yo‘li bo‘yidagi bu majmuani Qoraxoniy hukmdor Shamsulmulk Nasr ibn Ibrohim XI asrning 70-yillarida qurdirgan. U karvonsaroy va hukmdor qarorgohi sifatida tilga olinadi.</p><p>Bugun bosh peshtoq va poydevorlar saqlangan. Yaqinidagi gumbazli sardoba yo‘lovchilarni ichimlik suvi bilan ta’minlagan.</p>
+  <ul class="idx"><li><div><b>Joyi</b><span>Karmana tumani</span></div></li><li><div><b>Sardoba chuqurligi</b><span>12–13 metr</span></div></li><li><div><b>UNESCO</b><span>2023, Zarafshon–Qoraqum yo‘lagi</span></div></li></ul>
+  </div>
+</div></section><section class="sec" id="chashma"><div class="w nv">
+  <div class="nv__view" data-v="chashma"><img src="/arxiv-rasm/navoiy-chashma.jpg" alt="Nurotadagi Chashma majmuasining soddalashtirilgan 3D modeli" width="1200" height="800" loading="lazy"><button type="button" class="nv__on">3D ni yoqish</button></div>
+  <div><p class="nv__k">Nurota · buloq va masjidlar</p><h2>Chashma majmuasi</h2><p>Nurota shahri muqaddas sanaladigan buloq atrofida shakllangan. Majmuaga Chashma bulog‘i, Panjvaqta va Juma masjidlari, hammom va maqbaralar kiradi.</p><p>Yonida Nur qal’asi xarobalari bor; uni rivoyat va ayrim manbalar Aleksandr Makedonskiy davriga bog‘laydi. Bu yerga har yili ko‘plab ziyoratchilar keladi.</p>
+  <ul class="idx"><li><div><b>Panjvaqta masjidi</b><span>XVI asr</span></div></li><li><div><b>Juma masjidi</b><span>XVI asr</span></div></li><li><div><b>Juma masjidi gumbazi</b><span>qariyb 16 metr</span></div></li></ul>
+  </div>
+</div></section><section class="sec" id="sarmishsoy"><div class="w nv">
+  <div class="nv__view" data-v="sarmish"><img src="/arxiv-rasm/navoiy-sarmish.jpg" alt="Sarmishsoy darasi va qoyatosh tasvirlarining shartli 3D manzarasi" width="1200" height="800" loading="lazy"><button type="button" class="nv__on">3D ni yoqish</button></div>
+  <div><p class="nv__k">Qoratog‘ · tosh davridan boshlab</p><h2>Sarmishsoy</h2><p>Nurota tumanidagi bu darada 10 000 dan ortiq qoyatosh tasviri bor. Ularda hayvonlar, ov manzaralari, odamlar, qurollar va ramzlar aks etgan; ko‘pchiligi bronza davriga oid.</p><p>Sarmishsoy UNESCO Jahon merosining dastlabki ro‘yxatida turibdi. 2026-yil noyabrda uni asosiy ro‘yxatga nomzod qilib tayyorlash muhokama qilindi. Borganingizda tasvirlarga qo‘l tekkizmang.</p>
+  <ul class="idx"><li><div><b>Muhofaza maqomi</b><span>2004-yildan muzey-qo‘riqxona</span></div></li><li><div><b>Maydoni</b><span>5000 gektar</span></div></li><li><div><b>Tasvirlar</b><span>10 000 dan ortiq</span></div></li></ul>
+  </div>
+</div></section>
+<section class="sec"><div class="w src"><p>Modelni yon tomonga surib aylantiring, + va − bilan yaqinlashtiring. 3D modellar soddalashtirilgan o‘quv modellari: o‘lchamlar va joylashuv taxminiy, ilmiy rekonstruksiya emas.</p>
+<p>Manbalar: <a href="https://whc.unesco.org/en/tentativelists/5308">UNESCO: Raboti Malik</a>, <a href="https://uza.uz/ar/posts/qadimiy-karvon-yolidagi-zamonaviy-manzil_912922">O‘zA: Raboti Malik va sardoba</a>, <a href="https://eurasia.travel/uzbekistan/nurata/chashma-complex/">Eurasia.travel: Chashma</a>, <a href="https://whc.unesco.org/fr/listesindicatives/6784">UNESCO: Sarmishsoy</a>.</p></div></section>
+<div id="store" hidden>
+<div class="stage" id="stage"><canvas id="cv" tabindex="0" aria-label="3D model. Barmoq yoki sichqoncha bilan yon tomonga suring."></canvas>
+<div class="tools"><button type="button" id="spin">Aylanish</button><button type="button" id="in" aria-label="Yaqinlashtirish">+</button><button type="button" id="out" aria-label="Uzoqlashtirish">−</button></div></div>
+<button type="button" data-site="rabot"></button><button type="button" data-site="chashma"></button><button type="button" data-site="sarmish"></button>
+<div id="err"></div><h2 id="name"></h2><p id="city"></p><ul id="facts"></ul><a id="page" href="#">sahifa</a>
+</div>
+<script src="/3d.js"></script>
+<script>
+(function(){
+var st=document.getElementById("stage"),err=document.getElementById("err"),views=[].slice.call(document.querySelectorAll(".nv__view")),cur=null;
+err.hidden=true;
+if(!document.createElement("canvas").getContext("webgl2")){views.forEach(function(v){v.querySelector(".nv__on").hidden=true});return}
+function show(v){ if(v===cur)return; if(cur)cur.querySelector(".nv__on").hidden=false; cur=v;
+  v.appendChild(st); v.querySelector(".nv__on").hidden=true;
+  var k=location.pathname+location.hash; document.querySelector('[data-site="'+v.dataset.v+'"]').click(); history.replaceState(null,"",k); dispatchEvent(new Event("resize")); }
+views.forEach(function(v){v.querySelector(".nv__on").addEventListener("click",function(){show(v)})});
+var h=location.hash;
+show(views.filter(function(v){return v.closest("section").id===h.slice(1)})[0]||views[0]);
+if(h)history.replaceState(null,"",h);
+if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.intersectionRatio>=.75){var k=location.hash;show(e.target);history.replaceState(null,"",k||location.pathname)}})},{threshold:.75});views.forEach(function(v){io.observe(v)})}
+var go=document.getElementById("cv");go.addEventListener("click",function(){go.focus({preventScroll:true})});
+})();
+</script>
+</main>
+<footer class="ft"><div class="w">© 2026 Turon xotirasi. Ta’lim maqsadlarida foydalanish mumkin.</div></footer>
+
+<script>
+(function(){var r=document.documentElement,b=document.getElementById("burger"),m=document.getElementById("menu");
+b.addEventListener("click",function(){var o=m.hidden;m.hidden=!o;b.setAttribute("aria-expanded",o)});
+document.getElementById("theme").addEventListener("click",function(){var c=r.getAttribute("data-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"),n=c==="dark"?"light":"dark";r.setAttribute("data-theme",n);try{localStorage.setItem("turon-theme",n)}catch(e){}});
+document.addEventListener("click",function(e){var d=document.querySelector(".more");if(d.open&&!d.contains(e.target))d.open=false});})();
+</script>
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body></html>
