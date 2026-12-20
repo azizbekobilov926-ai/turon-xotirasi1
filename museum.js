@@ -48,17 +48,19 @@ const HALLS=[
   L("qovun-sotuvchisi","Qovunlar terilgan rasta va sotuvchi."),
   L("keksa-kishi","Keksa kishining to‘liq bo‘yli portreti.")]}
 ];
+/* Tashqi manbalardan olingan suratlarning saytdagi nusxalari (arxiv-rasm/tashqi) */
+const LOCAL={"wm:Tang Dynasty emissaries at the court of Varkhuman in Samarkand carrying silk and a string of silkworm cocoons, 648-651 CE, Afrasiyab murals, Samarkand.jpg": "/arxiv-rasm/tashqi/tang-dynasty-emissaries-at-the-court-of-varkhuman.webp", "wm:Turkish dignitaries visiting king Varkhuman, One of them is labeled as coming from Argi, Karashahr in modern Xinjiang. 7th century CE.jpg": "/arxiv-rasm/tashqi/turkish-dignitaries-visiting-king-varkhuman-one-of.webp", "met:449711": "/arxiv-rasm/tashqi/met-449711.webp", "met:449721": "/arxiv-rasm/tashqi/met-449721.webp", "met:451958": "/arxiv-rasm/tashqi/met-451958.webp", "met:451959": "/arxiv-rasm/tashqi/met-451959.webp", "met:458378": "/arxiv-rasm/tashqi/met-458378.webp"};
 /* Rasmi saytda saqlangan eksponatlar oldinda; tashqi manbadan yuklanadiganlar muzey oxirida */
-{ const loc=x=>!!x.f, near=HALLS.map(h=>({...h,items:h.items.filter(loc)})).filter(h=>h.items.length),
+{ const loc=x=>!!(x.f||LOCAL[x.file?"wm:"+x.file:"met:"+x.met]), near=HALLS.map(h=>({...h,items:h.items.filter(loc)})).filter(h=>h.items.length),
     far=HALLS.map(h=>({...h,name:h.name+": tashqi manbalar",far:true,items:h.items.filter(x=>!loc(x))})).filter(h=>h.items.length);
   HALLS.splice(0,HALLS.length,...near,...far); }
 const EX=[], met=id=>"https://www.metmuseum.org/art/collection/search/"+id;
 HALLS.forEach((h,hi)=>h.items.forEach(x=>{
   if(x.f){ const a=(window.ARXIV||[]).find(y=>y.img&&y.img.includes("/"+x.f+"."));
     if(a) EX.push({hall:hi,note:x.note,src:a.img,t:a.t,d:a.d,s:a.s,h:a.h,u:a.u}); }
-  else if(x.met) EX.push({hall:hi,note:x.note,t:x.t,d:x.d,s:"Metropolitan muzeyi, Nyu-York",h:"Ochiq mulk (Public Domain)",u:met(x.met),src:x.img||"",met:x.met,remote:true});
-  else { const n=encodeURIComponent(x.file); EX.push({hall:hi,note:x.note,t:x.t,d:x.d,s:x.s+", Wikimedia Commons",h:"Foydalanish shartini fayl sahifasida tekshiring",
-    src:"https://commons.wikimedia.org/wiki/Special:FilePath/"+n+"?width=1024",u:"https://commons.wikimedia.org/wiki/File:"+n,remote:true}); }
+  else if(x.met){ const lm=LOCAL["met:"+x.met]; EX.push({hall:hi,note:x.note,t:x.t,d:x.d,s:"Metropolitan muzeyi, Nyu-York",h:"Ochiq mulk (Public Domain)",u:met(x.met),src:lm||x.img||"",met:x.met,remote:!lm}); }
+  else { const n=encodeURIComponent(x.file), lw=LOCAL["wm:"+x.file]; EX.push({hall:hi,note:x.note,t:x.t,d:x.d,s:x.s+", Wikimedia Commons",h:"Foydalanish shartini fayl sahifasida tekshiring",
+    src:lw||"https://commons.wikimedia.org/wiki/Special:FilePath/"+n+"?width=1024",u:"https://commons.wikimedia.org/wiki/File:"+n,remote:!lw}); }
 }));
 const $=id=>document.getElementById(id);
 

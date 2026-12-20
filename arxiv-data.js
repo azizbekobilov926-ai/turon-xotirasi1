@@ -48,7 +48,7 @@ window.ARXIV=[
   "s": "AQSh Kongressi kutubxonasi",
   "h": "Nashrga ma’lum cheklov yo‘q (Kongress kutubxonasi)",
   "u": "https://www.loc.gov/pictures/resource/prokc.21765/",
-  "img": "https://tile.loc.gov/storage-services/service/pnp/prokc/21700/21765r.jpg"
+  "img": "/arxiv-rasm/tashqi/loc-21765r.webp"
  },
  {
   "k": "surat",
@@ -58,7 +58,7 @@ window.ARXIV=[
   "s": "AQSh Kongressi kutubxonasi",
   "h": "Nashrga ma’lum cheklov yo‘q (Kongress kutubxonasi)",
   "u": "https://www.loc.gov/pictures/resource/prokc.21739/",
-  "img": "https://tile.loc.gov/storage-services/service/pnp/prokc/21700/21739r.jpg"
+  "img": "/arxiv-rasm/tashqi/loc-21739r.webp"
  },
  {
   "k": "surat",
@@ -68,7 +68,7 @@ window.ARXIV=[
   "s": "AQSh Kongressi kutubxonasi",
   "h": "Nashrga ma’lum cheklov yo‘q (Kongress kutubxonasi)",
   "u": "https://www.loc.gov/pictures/resource/prokc.21726/",
-  "img": "https://tile.loc.gov/storage-services/service/pnp/prokc/21700/21726r.jpg"
+  "img": "/arxiv-rasm/tashqi/loc-21726r.webp"
  },
  {
   "k": "surat",
@@ -78,7 +78,7 @@ window.ARXIV=[
   "s": "AQSh Kongressi kutubxonasi",
   "h": "Nashrga ma’lum cheklov yo‘q (Kongress kutubxonasi)",
   "u": "https://www.loc.gov/pictures/resource/prokc.21763/",
-  "img": "https://tile.loc.gov/storage-services/service/pnp/prokc/21700/21763r.jpg"
+  "img": "/arxiv-rasm/tashqi/loc-21763r.webp"
  },
  {
   "k": "surat",
@@ -88,7 +88,7 @@ window.ARXIV=[
   "s": "AQSh Kongressi kutubxonasi",
   "h": "Nashrga ma’lum cheklov yo‘q (Kongress kutubxonasi)",
   "u": "https://www.loc.gov/pictures/resource/prokc.21842/",
-  "img": "https://tile.loc.gov/storage-services/service/pnp/prokc/21800/21842r.jpg"
+  "img": "/arxiv-rasm/tashqi/loc-21842r.webp"
  },
  {
   "k": "surat",
@@ -138,7 +138,8 @@ window.ARXIV=[
   "s": "Metropolitan muzeyi",
   "h": "Ochiq mulk (Public Domain)",
   "u": "https://www.metmuseum.org/art/collection/search/451958",
-  "met": "451958"
+  "met": "451958",
+  "img": "/arxiv-rasm/tashqi/met-451958.webp"
  },
  {
   "k": "qolyozma",
@@ -148,7 +149,8 @@ window.ARXIV=[
   "s": "Metropolitan muzeyi",
   "h": "Ochiq mulk (Public Domain)",
   "u": "https://www.metmuseum.org/art/collection/search/451959",
-  "met": "451959"
+  "met": "451959",
+  "img": "/arxiv-rasm/tashqi/met-451959.webp"
  },
  {
   "k": "qolyozma",
@@ -158,7 +160,8 @@ window.ARXIV=[
   "s": "Metropolitan muzeyi",
   "h": "Ochiq mulk (Public Domain)",
   "u": "https://www.metmuseum.org/art/collection/search/458378",
-  "met": "458378"
+  "met": "458378",
+  "img": "/arxiv-rasm/tashqi/met-458378.webp"
  },
  {
   "k": "qolyozma",
