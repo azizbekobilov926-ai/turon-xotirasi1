@@ -6,9 +6,9 @@ const store={get(){ try{ return JSON.parse(localStorage.getItem("turon-edu"))||{
 let done=store.get(), cur=D.eras[0].id;
 const shuffle=a=>{ a=a.slice(); for(let i=a.length-1;i>0;i--){ const j=Math.random()*(i+1)|0; [a[i],a[j]]=[a[j],a[i]]; } return a; };
 /* davrga mos arxiv rasmlari */
-const PICS={temuriy:[["shohi-zinda.jpg","Shohi Zinda (surat 1905–1915)"],["boburnoma-w596.webp","«Boburnoma» muqovasi"]],xonlik:[["sherdor.jpg","Sherdor madrasasi (surat 1905–1915)"]],
-  rossiya:[["mis-furush.jpg","Mis buyumlar savdosi"],["yogoch-idishlar.jpg","Yog‘och idishlar rastasi"],["gazlama-sotuvchisi.jpg","Gazlama sotuvchisi"],["qovun-sotuvchisi.jpg","Qovun sotuvchisi"],["xarita-markaziy-osiyo.jpg","Markaziy Osiyo xaritasi"],["xarita-etnografik.jpg","Etnografik xarita"]],
-  jadid:[["talabalar.jpg","Samarqandlik talabalar (1905–1915)"]]};
+const PICS={temuriy:[["shohi-zinda.webp","Shohi Zinda (surat 1905–1915)"],["boburnoma-w596.webp","«Boburnoma» muqovasi"]],xonlik:[["sherdor.webp","Sherdor madrasasi (surat 1905–1915)"]],
+  rossiya:[["mis-furush.webp","Mis buyumlar savdosi"],["yogoch-idishlar.webp","Yog‘och idishlar rastasi"],["gazlama-sotuvchisi.webp","Gazlama sotuvchisi"],["qovun-sotuvchisi.webp","Qovun sotuvchisi"],["xarita-markaziy-osiyo.webp","Markaziy Osiyo xaritasi"],["xarita-etnografik.webp","Etnografik xarita"]],
+  jadid:[["talabalar.webp","Samarqandlik talabalar (1905–1915)"]]};
 
 /* ---------- darslar ro'yxati ---------- */
 function side(){

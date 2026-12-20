@@ -8,7 +8,7 @@ window.ARXIV=[
   "s": "AQSh Kongressi kutubxonasi",
   "h": "Nashrga ma’lum cheklov yo‘q (Kongress kutubxonasi)",
   "u": "https://www.loc.gov/item/2018680238/",
-  "img": "/arxiv-rasm/gazlama-sotuvchisi.jpg"
+  "img": "/arxiv-rasm/gazlama-sotuvchisi.webp"
  },
  {
   "k": "surat",
@@ -18,7 +18,7 @@ window.ARXIV=[
   "s": "AQSh Kongressi kutubxonasi",
   "h": "Nashrga ma’lum cheklov yo‘q (Kongress kutubxonasi)",
   "u": "https://www.loc.gov/item/2018680220/",
-  "img": "/arxiv-rasm/talabalar.jpg"
+  "img": "/arxiv-rasm/talabalar.webp"
  },
  {
   "k": "surat",
@@ -28,7 +28,7 @@ window.ARXIV=[
   "s": "AQSh Kongressi kutubxonasi",
   "h": "Nashrga ma’lum cheklov yo‘q (Kongress kutubxonasi)",
   "u": "https://www.loc.gov/item/2018680195/",
-  "img": "/arxiv-rasm/keksa-kishi.jpg"
+  "img": "/arxiv-rasm/keksa-kishi.webp"
  },
  {
   "k": "surat",
@@ -38,7 +38,7 @@ window.ARXIV=[
   "s": "AQSh Kongressi kutubxonasi",
   "h": "Nashrga ma’lum cheklov yo‘q (Kongress kutubxonasi)",
   "u": "https://www.loc.gov/pictures/resource/prokc.21728/",
-  "img": "/arxiv-rasm/qovun-sotuvchisi.jpg"
+  "img": "/arxiv-rasm/qovun-sotuvchisi.webp"
  },
  {
   "k": "surat",
@@ -98,7 +98,7 @@ window.ARXIV=[
   "s": "AQSh Kongressi kutubxonasi",
   "h": "Nashrga ma’lum cheklov yo‘q (Kongress kutubxonasi)",
   "u": "https://www.loc.gov/item/2007678925/",
-  "img": "/arxiv-rasm/mis-furush.jpg"
+  "img": "/arxiv-rasm/mis-furush.webp"
  },
  {
   "k": "surat",
@@ -108,7 +108,7 @@ window.ARXIV=[
   "s": "AQSh Kongressi kutubxonasi",
   "h": "Nashrga ma’lum cheklov yo‘q (Kongress kutubxonasi)",
   "u": "https://www.loc.gov/item/2007681353/",
-  "img": "/arxiv-rasm/yogoch-idishlar.jpg"
+  "img": "/arxiv-rasm/yogoch-idishlar.webp"
  },
  {
   "k": "surat",
@@ -118,7 +118,7 @@ window.ARXIV=[
   "s": "AQSh Kongressi kutubxonasi",
   "h": "Nashrga ma’lum cheklov yo‘q (Kongress kutubxonasi)",
   "u": "https://www.loc.gov/pictures/search/?q=ppem-02127",
-  "img": "/arxiv-rasm/shohi-zinda.jpg"
+  "img": "/arxiv-rasm/shohi-zinda.webp"
  },
  {
   "k": "surat",
@@ -128,7 +128,7 @@ window.ARXIV=[
   "s": "AQSh Kongressi kutubxonasi",
   "h": "Nashrga ma’lum cheklov yo‘q (Kongress kutubxonasi)",
   "u": "https://www.loc.gov/pictures/search/?q=ppmsc-04440",
-  "img": "/arxiv-rasm/sherdor.jpg"
+  "img": "/arxiv-rasm/sherdor.webp"
  },
  {
   "k": "qolyozma",
@@ -218,7 +218,7 @@ window.ARXIV=[
   "s": "David Rumsey Map Collection, Stanford",
   "h": "CC BY-NC-SA 3.0: faqat notijorat, manbasi ko‘rsatilgan holda",
   "u": "https://davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~357975~90124910:Turkili-haritas--Map-of-Turkestan",
-  "img": "/arxiv-rasm/xarita-turkili.jpg"
+  "img": "/arxiv-rasm/xarita-turkili.webp"
  },
  {
   "k": "xarita",
@@ -228,7 +228,7 @@ window.ARXIV=[
   "s": "David Rumsey Map Collection, Stanford",
   "h": "CC BY-NC-SA 3.0: faqat notijorat, manbasi ko‘rsatilgan holda",
   "u": "https://davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~306231~90076607:Karta-Aziatskoi-Rossii---Turkestana",
-  "img": "/arxiv-rasm/xarita-etnografik.jpg"
+  "img": "/arxiv-rasm/xarita-etnografik.webp"
  },
  {
   "k": "xarita",
@@ -238,7 +238,7 @@ window.ARXIV=[
   "s": "David Rumsey Map Collection, Stanford",
   "h": "CC BY-NC-SA 3.0: faqat notijorat, manbasi ko‘rsatilgan holda",
   "u": "https://davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~37975~1210988:Central-Asia-",
-  "img": "/arxiv-rasm/xarita-markaziy-osiyo.jpg"
+  "img": "/arxiv-rasm/xarita-markaziy-osiyo.webp"
  },
  {
   "k": "maqola",

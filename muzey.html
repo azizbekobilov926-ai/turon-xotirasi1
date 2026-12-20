@@ -252,6 +252,7 @@ p{margin:0}
 .shot__cap h3{font-size:1.35rem}
 .shot__cap span{font-family:var(--f-mono);font-size:.72rem;color:var(--ink-3);white-space:nowrap}
 .shot__plate{position:absolute;left:12px;top:10px;font-family:var(--f-mono);font-size:.66rem;letter-spacing:.1em;color:var(--ink-3)}
+@media (max-width:560px){.shot__cap{flex-direction:column;align-items:flex-start;gap:.25rem}.shot__cap span{white-space:normal;font-size:.78rem}}
 @media (max-width:820px){.shot,.shot:nth-child(5n+1),.shot:nth-child(5n+2){grid-column:span 12}.shot:nth-child(5n+2) .shot__img{aspect-ratio:4/3}}
 @media (min-width:821px) and (max-width:1080px){.shot,.shot:nth-child(5n+1),.shot:nth-child(5n+2){grid-column:span 6}.shot:nth-child(5n+2) .shot__img{aspect-ratio:4/3}}
 /* engraving palette */
@@ -296,6 +297,7 @@ p{margin:0}
 .src li{padding:.7rem 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:1rem;font-size:.92rem}
 .src li i{font-family:var(--f-display);font-size:1.1rem}
 .src li span{color:var(--ink-3);font-size:.8rem;white-space:nowrap}
+@media (max-width:480px){.src li{flex-direction:column;gap:.2rem}.src li span{white-space:normal}}
 form.contact{display:flex;flex-direction:column;gap:var(--s-3)}
 .field{display:flex;flex-direction:column;gap:.35rem}
 .field label{font-size:.8rem;color:var(--ink-2);font-weight:600}
