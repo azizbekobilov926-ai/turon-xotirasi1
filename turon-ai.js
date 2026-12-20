@@ -318,6 +318,10 @@
       var n = norm(q);
       if (!n) return null;
       if (/^(salom|assalomu alaykum|assalom)\b/.test(n) && n.split(' ').length <= 4) return { found: true, title: 'Vaalaykum assalom!', paras: ['Men TURON AI — Turon tarixi bo‘yicha yordamchiman. Tarixiy shaxs, sulola, davlat, sana yoki obida haqida so‘rang.'], list: [], src: { pages: [], primary: [], works: [] }, next: [] };
+      // Tarixga oid bo'lmagan savollar: shahar yoki shaxs nomi bo'lsa ham tarix sahifasini ko'rsatmaymiz
+      if (/\b(ob ?havo\w*|havo harorat\w*|valyuta|dollar kursi|kurs(i|ini)? qancha|futbol\w*|oyin natija\w*|retsept\w*|taom tayyorla\w*|telefon narx\w*|narxi qancha|dastur yoz\w*|kod yoz\w*|uy vazifa\w* (matematika|fizika|ingliz)|ish orin\w*|kredit\w*|soat necha|bugun qanday kun)\b/.test(n) && !/\b(tarix\w*|qadimgi|asr\w*|sulola\w*|xonlik|amirlik)\b/.test(n)) {
+        return { found: true, title: 'Bu savol tarixga oid emas', paras: ['Men faqat tarix bo‘yicha javob beraman: tarixiy shaxslar, sulolalar, davlatlar, sanalar va obidalar haqida so‘rang.'], list: [], src: { pages: [], primary: [], works: [] }, next: ['Toshkent tarixi', 'Amir Temur kim?', '1370-yilda nima bo‘lgan?'] };
+      }
       if (/(sulola|davlat)(lar|lari)?\b.*(royxat|qaysi|barcha|hamma)|(qaysi|barcha|hamma).*(sulolalar|davlatlar)/.test(n) && !/asr/.test(n)) {
         return reply(null, 'Sulolalar va davlatlar', [], {
           list: D.dynasties.map(function (d) { return { b: d.y, t: d.n }; }),

@@ -6,7 +6,7 @@
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#ECE6DA">
 <link rel="canonical" href="https://turon-xotirasi1.vercel.app/test">
-<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png"><meta name="theme-color" content="#122650">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Turon xotirasi">
 <meta property="og:locale" content="uz_UZ">
@@ -102,7 +102,7 @@
 </head><body>
 <header class="top"><div class="wrap top__in">
   <a class="brand" href="/"><svg viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6"><rect x="8" y="8" width="24" height="24"/><rect x="8" y="8" width="24" height="24" transform="rotate(45 20 20)"/><circle cx="20" cy="20" r="5"/></g></svg><b>Turon xotirasi</b></a>
-  <nav aria-label="Asosiy"><a href="/#xronologiya">Xronologiya</a><a href="/#xarita">Xarita</a><a href="/#shaxslar">Shaxslar</a><a href="/#obidalar">Obidalar</a><a href="/#maqolalar">Maqolalar</a><a href="/test" aria-current="page"><b>Test</b></a></nav>
+  <nav aria-label="Asosiy"><a href="/muzey#xronologiya">Xronologiya</a><a href="/muzey#xarita">Xarita</a><a href="/muzey#shaxslar">Shaxslar</a><a href="/muzey#obidalar">Obidalar</a><a href="/muzey#maqolalar">Maqolalar</a><a href="/test" aria-current="page"><b>Test</b></a></nav>
 </div></header>
 
 <main class="wrap">
@@ -121,13 +121,13 @@
     <h2>Test haqida</h2>
     <p>Bu bepul test «Turon xotirasi» saytidagi ma’lumotlarga tayanadi: Qadimgi dunyo (Tosh asri, Bronza davri, Ahamoniylar, Iskandar yurishi, Kushonlar), O‘rta asrlar (Turk xoqonligi, Arab xalifaligi, Somoniylar, Qoraxoniylar, Xorazmshohlar, Temur va Temuriylar), Yangi davr (Shayboniylar, uch xonlik, Rossiya istilosi) va Eng yangi davr (jadidlar, Sovet davri, mustaqillik).</p>
     <p>Aralash testda barcha davrlardan 10 ta tasodifiy savol tushadi. Davr bo‘yicha testda esa tanlangan davrning savollari beriladi. «Aqlli test» xato javob bergan savollaringizni va zaif davrlaringizni ko‘proq beradi. Xatolar tarixi serverga yuborilmaydi. Eng yaxshi natijangiz shu brauzerda saqlanadi; ro‘yxatdan o‘tish shart emas.</p>
-    <p>Xatolik topsangiz, <a href="/#loyiha">muallifga yozing</a>.</p>
+    <p>Xatolik topsangiz, <a href="/muzey#loyiha">muallifga yozing</a>.</p>
   </section>
 </main>
 
 <footer class="foot"><div class="wrap">
   <span>© 2026 Turon xotirasi. Ta’lim maqsadlarida foydalanish mumkin.</span>
-  <span>Ma’lumotlar Narshaxiy, Beruniy, Yazdiy, Bobur, Abulg‘oziy asarlari va akademik nashrlarga tayanadi. <a href="/#loyiha">Manbalar</a></span>
+  <span>Ma’lumotlar Narshaxiy, Beruniy, Yazdiy, Bobur, Abulg‘oziy asarlari va akademik nashrlarga tayanadi. <a href="/muzey#loyiha">Manbalar</a></span>
 </div></footer>
 <div class="toast" id="toast" role="status"></div>
 
@@ -216,7 +216,7 @@ const BANK = {"eras": [{"id": "tosh", "g": "qadim", "t": "Tosh asri", "y": "Mil.
     if(!weak.length) box.appendChild(el("p",null,"Hozirgacha javob bergan "+rep.length+" ta davringizda natija yaxshi."));
     weak.forEach(function(r){
       var row=el("div","wr",'<b>'+esc(r.e.t)+'</b><span>'+r.ok+' / '+r.seen+' to‘g‘ri</span>');
-      var read=el("a"); read.href="/#davr-"+r.e.id; read.textContent="O‘qish"; row.appendChild(read);
+      var read=el("a"); read.href="/muzey#davr-"+r.e.id; read.textContent="O‘qish"; row.appendChild(read);
       row.appendChild(button("Mashq qilish","link",function(){ start(r.e.id); }));
       box.appendChild(row);
     });

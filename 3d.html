@@ -2,11 +2,13 @@
 <html lang="uz"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Turon 3D — Samarqand, Buxoro, Xiva, Shahrisabz, Navoiy va Toshkent obidalari uch o‘lchamda</title>
 <meta name="description" content="Samarqand, Buxoro va Xiva obidalarining soddalashtirilgan 3D modellari. Aylantiring va yaqinlashtiring.">
-<link rel="canonical" href="https://turon-xotirasi1.vercel.app/3d"><link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="canonical" href="https://turon-xotirasi1.vercel.app/3d">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Turon xotirasi"><meta property="og:locale" content="uz_UZ"><meta property="og:url" content="https://turon-xotirasi1.vercel.app/3d"><meta property="og:title" content="Turon 3D — Samarqand, Buxoro, Xiva, Shahrisabz, Navoiy va Toshkent obidalari uch o‘lchamda"><meta property="og:description" content="Samarqand, Buxoro va Xiva obidalarining soddalashtirilgan 3D modellari. Aylantiring va yaqinlashtiring."><meta property="og:image" content="https://turon-xotirasi1.vercel.app/arxiv-rasm/temuriylar-muzeyi-3d.jpg"><meta name="twitter:card" content="summary_large_image"><link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png"><meta name="theme-color" content="#122650">
 <script>try{var t=localStorage.getItem("turon-theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;600;700&family=Alegreya+Sans:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/bosh.css">
 <style>
+.t3d{font-size:clamp(1.4rem,3.5vw,2rem);margin:1rem 0}
 .stage{position:relative;height:min(72svh,720px);min-height:360px;background:#9ec4e8}
 .stage canvas{width:100%;height:100%;display:block;touch-action:none;cursor:grab}
 .stage canvas:active{cursor:grabbing}
@@ -18,17 +20,19 @@
 .info li{padding:.45rem 0;border-bottom:1px solid var(--line)}.info p{color:var(--mute)}
 .err{padding:2rem 0}
 @media (max-width:860px){.info{grid-template-columns:1fr}.stage{height:62svh}}
-</style></head><body>
+</style><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Turon 3D — Samarqand, Buxoro, Xiva, Shahrisabz, Navoiy va Toshkent obidalari uch o‘lchamda", "description": "Samarqand, Buxoro va Xiva obidalarining soddalashtirilgan 3D modellari. Aylantiring va yaqinlashtiring.", "url": "https://turon-xotirasi1.vercel.app/3d", "inLanguage": "uz", "isPartOf": {"@id": "https://turon-xotirasi1.vercel.app/#site"}}</script>
+</head><body>
 <header class="hd"><div class="w hd__in">
   <a class="brand" href="/"><svg viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="8" y="8" width="24" height="24"/><rect x="8" y="8" width="24" height="24" transform="rotate(45 20 20)"/><circle cx="20" cy="20" r="5"/></g></svg>Turon xotirasi</a>
-  <nav class="nav" aria-label="Asosiy menyu"><a href="/muzey#xronologiya">Tarix</a><a href="/xarita">Xarita</a><a href="/arxiv">Arxiv</a><a href="/3d">3D</a><a href="/museum">Muzey</a><a href="/edu">Edu</a><a href="/ai">Turon AI</a><a href="/test">Test</a>
+  <nav class="nav" aria-label="Asosiy menyu"><a href="/muzey#xronologiya">Tarix</a><a href="/xarita">Xarita</a><a href="/arxiv">Arxiv</a><a href="/3d">3D</a><a href="/museum">Virtual muzey</a><a href="/edu">Edu</a><a href="/ai">Turon AI</a><a href="/test">Test</a>
     <details class="more"><summary>Yana</summary><div><a href="/muzey#shaxslar">Shaxslar</a><a href="/muzey#obidalar">Obidalar</a><a href="/muzey#maqolalar">Maqolalar</a><a href="/bugun">Bugun tarixda</a><a href="/lugat">Lug‘at</a><a href="/navoiy">Navoiy</a><a href="/katalog">Katalog</a><a href="/muallif">Muallif ishlari</a><a href="/premium">Premium</a><a href="/muzey#loyiha">Loyiha haqida</a></div></details></nav>
   <button class="ib" id="theme" type="button" aria-label="Kun yoki tun rejimi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
   <button class="ib burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menyu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
 </div>
-<nav class="menu w" id="menu" aria-label="Mobil menyu" hidden><a href="/muzey#xronologiya">Tarix</a><a href="/xarita">Xarita</a><a href="/arxiv">Arxiv</a><a href="/3d">3D</a><a href="/museum">Muzey</a><a href="/edu">Edu</a><a href="/ai">Turon AI</a><a href="/test">Test</a><a href="/muzey#shaxslar">Shaxslar</a><a href="/muzey#obidalar">Obidalar</a><a href="/muzey#maqolalar">Maqolalar</a><a href="/bugun">Bugun tarixda</a><a href="/lugat">Lug‘at</a><a href="/navoiy">Navoiy</a><a href="/katalog">Katalog</a><a href="/muallif">Muallif ishlari</a><a href="/premium">Premium</a><a href="/muzey#loyiha">Loyiha haqida</a></nav>
+<nav class="menu w" id="menu" aria-label="Mobil menyu" hidden><a href="/muzey#xronologiya">Tarix</a><a href="/xarita">Xarita</a><a href="/arxiv">Arxiv</a><a href="/3d">3D</a><a href="/museum">Virtual muzey</a><a href="/edu">Edu</a><a href="/ai">Turon AI</a><a href="/test">Test</a><a href="/muzey#shaxslar">Shaxslar</a><a href="/muzey#obidalar">Obidalar</a><a href="/muzey#maqolalar">Maqolalar</a><a href="/bugun">Bugun tarixda</a><a href="/lugat">Lug‘at</a><a href="/navoiy">Navoiy</a><a href="/katalog">Katalog</a><a href="/muallif">Muallif ishlari</a><a href="/premium">Premium</a><a href="/muzey#loyiha">Loyiha haqida</a></nav>
 </header>
 <main>
+<div class="w"><h1 class="t3d">Turon 3D: obidalarni uch o‘lchamda ko‘ring</h1></div>
 <div class="w err" id="err" hidden><p>Bu brauzerda 3D ko‘rinish ishlamadi (WebGL2 kerak). Chrome yoki Safari’ning yangi versiyasida oching.</p></div>
 <div class="stage"><canvas id="cv" tabindex="0" aria-label="3D model. Sichqoncha yoki barmoq bilan aylantiring; strelkalar va + − tugmalari ham ishlaydi."></canvas>
 <div class="tools"><button type="button" id="spin">Aylanish</button><button type="button" id="in" aria-label="Yaqinlashtirish">+</button><button type="button" id="out" aria-label="Uzoqlashtirish">−</button></div></div>
