@@ -50,5 +50,7 @@
     $('ar-tabs').appendChild(b);
   });
   $('ar-q').addEventListener('input', show);
+  // /arxiv?q=... — sayt qidiruvidan kelganda shu material ko'rsatiladi
+  try { var pq = new URLSearchParams(location.search).get('q'); if (pq) $('ar-q').value = pq; } catch (e) {}
   show();
 })();

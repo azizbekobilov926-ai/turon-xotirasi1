@@ -80,7 +80,7 @@
       e.al = al; ents.push(e); byKey[e.key] = e;
     });
     D.dynasties.forEach(function (d) {
-      var e = { key: 'sulola:' + d.id, type: 'sulola', id: d.id, name: d.n, years: d.y, era: d.era, lead: d.s, d: d, al: d.al.concat(norm(d.n)), url: '/#davr-' + d.era, text: [] };
+      var e = { key: 'sulola:' + d.id, type: 'sulola', id: d.id, name: d.n, years: d.y, era: d.era, lead: d.s, d: d, al: d.al.concat(norm(d.n)), url: '/muzey#davr-' + d.era, text: [] };
       var era = byKey['davr:' + d.era];
       if (era) e.text = era.text;
       ents.push(e); byKey[e.key] = e;
@@ -325,7 +325,7 @@
       if (/(sulola|davlat)(lar|lari)?\b.*(royxat|qaysi|barcha|hamma)|(qaysi|barcha|hamma).*(sulolalar|davlatlar)/.test(n) && !/asr/.test(n)) {
         return reply(null, 'Sulolalar va davlatlar', [], {
           list: D.dynasties.map(function (d) { return { b: d.y, t: d.n }; }),
-          src: { pages: [{ t: 'Davrlar xronologiyasi', url: '/#xronologiya' }], primary: [], works: [] }
+          src: { pages: [{ t: 'Davrlar xronologiyasi', url: '/muzey#xronologiya' }], primary: [], works: [] }
         });
       }
       var found = findEntities(q);

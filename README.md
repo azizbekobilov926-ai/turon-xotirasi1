@@ -31,6 +31,7 @@ Oddiy HTML, CSS va JavaScript, tashqi kutubxonasiz. 3D va muzey WebGL2 da ishlay
 | `ishlar/` | Muallifning ilmiy ishlari (PDF) |
 | `arxiv-rasm/` | Arxiv suratlari va xaritalar |
 | `api/ask.js` | Turon AI uchun server funksiyasi |
+| `qidiruv.js`, `qidiruv-data.json` | Sayt bo‘ylab qidiruv (Ctrl+K yoki «/») va uning indeksi |
 | `tools/` | Ma’lumot fayllarini yangilaydigan skriptlar |
 | `vercel.json`, `sitemap.xml`, `robots.txt` | Manzillar va qidiruv sozlamalari |
 
@@ -38,6 +39,7 @@ Oddiy HTML, CSS va JavaScript, tashqi kutubxonasiz. 3D va muzey WebGL2 da ishlay
 
 - Shaxs, obida yoki maqola qo‘shilganda: `node tools/build-ai.js`
 - Davr yoki test savoli o‘zgarganda: `node tools/build-edu.js`
+- Sayt qidiruvi indeksini yangilash (build-ai.js dan keyin): `node tools/build-search.js`
 - Videodars qo‘shish: `edu-video.js`
 
 ## Turon AI

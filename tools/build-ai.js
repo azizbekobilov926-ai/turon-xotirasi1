@@ -49,7 +49,7 @@ for (const p of PERSONS) {
   add('shaxs', p.id, p.n, own ? '/' + own : '/shaxs/' + p.id, own ? own + '.html' : `shaxs/${p.id}.html`, pairs(p.b),
     { years: p.y, era: p.era, lead: p.s, works: p.w || [] });
 }
-for (const e of ERAS) add('davr', e.id, e.t, '/#davr-' + e.id, '-', pairs(e.x), { years: e.y, era: e.id, lead: e.s });
+for (const e of ERAS) add('davr', e.id, e.t, '/muzey#davr-' + e.id, '-', pairs(e.x), { years: e.y, era: e.id, lead: e.s });
 for (const m of MONUMENTS) {
   const own = OWN[m.id];
   add('obida', m.id, m.n, own ? '/' + own : '/obida/' + m.id, own ? own + '.html' : `obida/${m.id}.html`, pairs(m.x),
@@ -57,7 +57,7 @@ for (const m of MONUMENTS) {
 }
 for (const r of ARTICLES) add('maqola', r.id, r.t, '/maqola/' + r.id, `maqola/${r.id}.html`,
   r.body.reduce((o, [k, t]) => (k === 'h' ? (o.h = t) : o.push([o.h || '', t]), o), []), { lead: r.lead });
-for (const c of CITIES) docs.push({ type: 'shahar', id: c.id, name: c.n, url: '/#xarita', lead: c.d, alt: c.alt || '', text: [] });
+for (const c of CITIES) docs.push({ type: 'shahar', id: c.id, name: c.n, url: '/xarita', lead: c.d, alt: c.alt || '', text: [] });
 
 // "Bilasizmi?" faktlarini tegishli shaxs sahifasiga qo'shish
 for (const fact of DYK) {
@@ -76,7 +76,7 @@ const yearOf = label => {
 for (const e of ERAS) for (const [when, what] of e.ev) {
   let y = yearOf(when);
   if (y !== null && e.g === 'qadim' && /atrofi|^\d{3}(–\d{3})?$/.test(when) && /Mil\. avv/.test(e.y)) y = -Math.abs(y);
-  events.push({ y, when, what, url: '/#davr-' + e.id, era: e.id });
+  events.push({ y, when, what, url: '/muzey#davr-' + e.id, era: e.id });
 }
 const win = {}; vm.createContext(win); win.window = win; win.document = { getElementById: () => null };
 vm.runInContext(read('bugun.js'), win);
