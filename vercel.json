@@ -25,6 +25,10 @@
       "destination": "/ustoz.html"
     },
     {
+      "source": "/kutubxona",
+      "destination": "/kutubxona.html"
+    },
+    {
       "source": "/museum",
       "destination": "/museum.html"
     },

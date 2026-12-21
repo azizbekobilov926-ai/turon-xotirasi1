@@ -7,6 +7,7 @@ const load = (file, name) => { const ctx = { window: {} }; vm.createContext(ctx)
 
 const D = load('turon-ai-data.js', 'TURON_DATA');
 const ARXIV = load('arxiv-data.js', 'ARXIV');
+const KUTUB = load('kutubxona-data.js', 'KUTUB');
 const cut = (s, n = 140) => { s = String(s || '').replace(/\s+/g, ' ').trim(); return s.length > n ? s.slice(0, n - 1).replace(/\s+\S*$/, '') + '…' : s; };
 // Eski /#... manzillar to'g'ridan-to'g'ri /muzey#... ga
 const fix = u => u.replace(/^\/#xarita$/, '/xarita').replace(/^\/#/, '/muzey#');
@@ -31,6 +32,7 @@ const add = (t, sub, url, type, keys) => {
   ['Bugun tarixda', 'Shu kuni bo‘lib o‘tgan voqealar', '/bugun', 'bugun sana kalendar'],
   ['Atamalar lug‘ati', 'Tarixiy atamalar izohi', '/lugat', 'lugat atama soz'],
   ['Navoiy meros yo‘li', 'Raboti Malik, Chashma, Sarmishsoy', '/navoiy', 'navoiy viloyati rabot malik chashma sarmishsoy'],
+  ['Tarixiy manbalar kutubxonasi', 'Yozma manbalar, qo‘lyozmalar, xaritalar, ishonchli resurslar', '/kutubxona', 'kutubxona manba manbalar qolyozma xarita ishonchli referat iqtibos'],
   ['Katalog', 'Barcha sahifalar ro‘yxati', '/katalog', 'katalog royxat barcha'],
   ['Muallif ishlari', 'Ilmiy maqolalar va qo‘llanmalar (PDF)', '/muallif', 'muallif ilmiy ish maqola pdf'],
   ['Turon Premium', 'Imtihonga tayyorlov: haftalik sinov va tahlil', '/premium', 'premium tarif imtihon abituriyent'],
@@ -49,6 +51,9 @@ D.glossary.forEach(g => add(g[0], g[1], '/lugat', 'l'));
 D.calendar.forEach(c => add(c.title, (c.y ? c.y + '-yil, ' : '') + c.d + '-' + ['yanvar', 'fevral', 'mart', 'aprel', 'may', 'iyun', 'iyul', 'avgust', 'sentabr', 'oktabr', 'noyabr', 'dekabr'][c.m - 1] + ' · ' + c.text, fix(c.url || '/bugun'), 'k'));
 D.works.forEach(w => add(w.title, 'Muallif ishi (PDF)', w.url, 'i'));
 ARXIV.forEach(a => { if (!/\.pdf$/.test(a.u || '')) add(a.t, [a.d, a.o, a.s].filter(Boolean).join(' · '), '/arxiv?q=' + encodeURIComponent(a.t), 'a'); });
+
+KUTUB.manba.forEach(m => add(m.t + ' — ' + m.a, [m.d, m.til, m.m].join(' · '), '/kutubxona#' + m.id, 'a', 'manba kutubxona'));
+(KUTUB.rasm || []).forEach(r => add(r.t, [r.d, r.s].filter(Boolean).join(' · '), '/kutubxona#' + (r.k === 'xarita' ? 'xaritalar' : 'qolyozmalar'), 'a', r.k));
 
 const out = path.join(root, 'qidiruv-data.json');
 fs.writeFileSync(out, JSON.stringify(rows));

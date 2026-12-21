@@ -95,3 +95,8 @@
 [f7c97e7] Ustoz AI — личный учитель
 [c19f0df] Ваш личный учитель истории: объясняет тему шаг за шагом, проверяет вопросами и разбирает ваши ошибки (занятия на узбекском языке).
 [0a43237] <a class="btn" href="/ustoz">Учиться с Ustoz AI</a>
+[c3bd0a0] <a href="/muzey#shaxslar">Личности</a><a href="/muzey#obidalar">Памятники</a><a href="/muzey#maqolalar">Статьи</a><a href="/bugun">Этот день в истории</a><a href="/lugat">Словарь</a><a href="/navoiy">Навои</a><a href="/kutubxona">Библиотека</a><a href="/katalog">Каталог</a><a href="/muallif">Работы автора</a><a href="/premium">Premium</a><a href="/ustoz">Ustoz AI</a><a href="/kabinet">Кабинет</a><a href="/muzey#loyiha">О проекте</a>
+[eefb0d3] <a href="/muzey#xronologiya">История</a><a href="/xarita">Карта</a><a href="/arxiv">Архив</a><a href="/3d">3D</a><a href="/museum">Виртуальный музей</a><a href="/edu">Edu</a><a href="/ai">Turon AI</a><a href="/test">Тест</a><a href="/muzey#shaxslar">Личности</a><a href="/muzey#obidalar">Памятники</a><a href="/muzey#maqolalar">Статьи</a><a href="/bugun">Этот день в истории</a><a href="/lugat">Словарь</a><a href="/navoiy">Навои</a><a href="/kutubxona">Библиотека</a><a href="/katalog">Каталог</a><a href="/muallif">Работы автора</a><a href="/premium">Premium</a><a href="/ustoz">Ustoz AI</a><a href="/kabinet">Кабинет</a><a href="/muzey#loyiha">О проекте</a>
+[e12aa44] Библиотека исторических источников
+[5561524] Письменные источники, рукописи, исторические карты и надёжные научные ресурсы — с оценкой ценности каждого источника, предостережениями и ссылками для чтения (материалы на узбекском языке).
+[5b54ad3] <a class="btn" href="/kutubxona">Открыть библиотеку</a>
