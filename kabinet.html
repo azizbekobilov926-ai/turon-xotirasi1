@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="uz"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kabinet — natijalarim va saqlanganlar | Turon xotirasi</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png"><meta name="theme-color" content="#122650">
+
+<script>
+// Eski havolalar (/#davr-temur, /#xarita ...) muzey sahifasiga o'tadi
+if(/^#(davr-|shaxs-|obida-|maqola-|xronologiya|xarita|shaxslar|obidalar|maqolalar|loyiha|premium|bugun)/.test(location.hash)) location.replace("/muzey"+location.hash);
+try{var t=localStorage.getItem("turon-theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}
+</script>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;600;700&family=Alegreya+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="/bosh.css">
+<style>
+.kb{padding:2.5rem 0 4rem}.kb h1{font-size:clamp(2.2rem,5vw,3.4rem)}.kb>p.lead{color:var(--mute);max-width:720px;margin:.6rem 0 2rem}
+.kb h2{font-size:1.6rem;margin:2.6rem 0 1rem}
+.k-sum{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:.8rem}
+.k-tile{display:flex;flex-direction:column;gap:.3rem;padding:1rem 1.1rem;background:var(--card);border:1px solid var(--line);border-radius:6px;text-decoration:none;color:inherit}
+.k-tile:hover{border-color:var(--ochre)}.k-tile b{font:700 2rem/1 var(--disp)}.k-tile small{font-size:1rem;color:var(--mute)}.k-tile span{color:var(--mute);font-size:.95rem}
+.k-eras{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:.1rem 2rem}
+.k-eras a{display:grid;grid-template-columns:1fr 110px;grid-template-rows:auto auto;gap:.25rem .8rem;padding:.6rem 0;border-bottom:1px solid var(--line);color:inherit;text-decoration:none;align-items:center}
+.k-era i{font-style:normal;color:var(--feruza);margin-right:.35rem}.k-pct{grid-column:2;grid-row:1/3;text-align:right;font-size:.85rem;color:var(--mute)}
+.k-bar{height:6px;background:color-mix(in srgb,var(--line) 70%,transparent);border-radius:3px;overflow:hidden}.k-bar b{display:block;height:100%;background:var(--mute)}
+.good .k-bar b{background:var(--feruza)}.mid .k-bar b{background:var(--ochre)}.low .k-bar b{background:#C2563A}
+.k-weak{margin-top:1rem;color:var(--mute)}.k-weak a,.k-hist a,.k-saved a,.kb p a{color:var(--lapis)}
+.k-hist,.k-saved{list-style:none;padding:0;margin:0;max-width:760px}
+.k-hist li{display:grid;grid-template-columns:1fr auto;gap:.1rem 1rem;padding:.65rem 0;border-bottom:1px solid var(--line)}.k-hist time{grid-column:1/-1;font-size:.85rem;color:var(--mute)}
+.k-saved li{display:flex;justify-content:space-between;align-items:center;gap:1rem;border-bottom:1px solid var(--line)}.k-saved li a{padding:.7rem 0;flex:1}
+.k-del{width:40px;height:40px;border:1px solid var(--line);background:transparent;color:inherit;border-radius:50%;font-size:1.2rem;cursor:pointer}
+.k-empty{color:var(--mute);padding:.6rem 0;border:0!important;display:block!important}
+.k-box{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:1.3rem 1.4rem;max-width:760px}
+.k-box p{margin:.5rem 0}.k-box progress{width:100%;height:8px;accent-color:var(--feruza)}.k-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:.8rem;align-items:center}
+.btn--ghost{background:transparent!important;border:1px solid var(--line)!important;color:inherit!important}.k-file{position:relative;overflow:hidden}.k-file input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.k-note{color:var(--mute);font-size:.95rem;min-height:1.4em}
+</style>
+<script src="/qidiruv.js" defer></script>
+</head><body>
+<a class="skip" href="#asosiy">Asosiy qismga o‘tish</a>
+<header class="hd"><div class="w hd__in">
+  <a class="brand" href="/"><svg viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="8" y="8" width="24" height="24"/><rect x="8" y="8" width="24" height="24" transform="rotate(45 20 20)"/><circle cx="20" cy="20" r="5"/></g></svg>Turon xotirasi</a>
+  <nav class="nav" aria-label="Asosiy menyu"><a href="/muzey#xronologiya">Tarix</a><a href="/xarita">Xarita</a><a href="/arxiv">Arxiv</a><a href="/3d">3D</a><a href="/museum">Virtual muzey</a><a href="/edu">Edu</a><a href="/ai">Turon AI</a><a href="/test">Test</a>
+    <details class="more"><summary>Yana</summary><div><a href="/muzey#shaxslar">Shaxslar</a><a href="/muzey#obidalar">Obidalar</a><a href="/muzey#maqolalar">Maqolalar</a><a href="/bugun">Bugun tarixda</a><a href="/lugat">Lug‘at</a><a href="/navoiy">Navoiy</a><a href="/katalog">Katalog</a><a href="/muallif">Muallif ishlari</a><a href="/premium">Premium</a><a href="/kabinet">Kabinet</a><a href="/muzey#loyiha">Loyiha haqida</a></div></details></nav>
+  <button class="ib" id="theme" type="button" aria-label="Kun yoki tun rejimi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+  <button class="ib burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menyu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+</div>
+<nav class="menu w" id="menu" aria-label="Mobil menyu" hidden><a href="/muzey#xronologiya">Tarix</a><a href="/xarita">Xarita</a><a href="/arxiv">Arxiv</a><a href="/3d">3D</a><a href="/museum">Virtual muzey</a><a href="/edu">Edu</a><a href="/ai">Turon AI</a><a href="/test">Test</a><a href="/muzey#shaxslar">Shaxslar</a><a href="/muzey#obidalar">Obidalar</a><a href="/muzey#maqolalar">Maqolalar</a><a href="/bugun">Bugun tarixda</a><a href="/lugat">Lug‘at</a><a href="/navoiy">Navoiy</a><a href="/katalog">Katalog</a><a href="/muallif">Muallif ishlari</a><a href="/premium">Premium</a><a href="/kabinet">Kabinet</a><a href="/muzey#loyiha">Loyiha haqida</a></nav>
+</header>
+<main id="asosiy" class="w kb">
+  <h1>Kabinet</h1>
+  <p class="lead">Darslar, testlar va saqlangan sahifalaringiz. Ro‘yxatdan o‘tish shart emas: ma’lumotlar faqat shu brauzerda saqlanadi. Boshqa qurilmaga o‘tkazish uchun pastdagi «Fayl sifatida yuklab olish»dan foydalaning.</p>
+  <div class="k-sum" id="k-sum"></div>
+
+  <h2>Davrlar bo‘yicha bilimim</h2>
+  <ul class="k-eras" id="k-eras"></ul>
+  <p class="k-weak" id="k-weak"></p>
+
+  <h2>So‘nggi testlar</h2>
+  <ul class="k-hist" id="k-hist"></ul>
+
+  <h2 id="saqlangan">Saqlangan sahifalar</h2>
+  <ul class="k-saved" id="k-saved"></ul>
+
+  <h2 id="oflayn">Oflayn saqlash</h2>
+  <div class="k-box">
+    <p>Darslar, testlar, lug‘at, barcha shaxs, obida va maqola sahifalarini qurilmaga yuklab qo‘ying: keyin ular internetsiz ham ochiladi. Qurilmada bir necha megabayt joy egallaydi. PDF kitoblar, 3D va virtual muzey kirmaydi.</p>
+    <div class="k-row"><button class="btn" type="button" id="k-off">Butun saytni oflayn saqlash</button></div>
+    <p><progress id="k-off-bar" max="100" value="0" aria-label="Saqlash jarayoni"></progress></p>
+    <p class="k-note" id="k-off-note" role="status"></p><p class="k-note" id="k-off-size"></p>
+  </div>
+
+  <h2>Ma’lumotlarim</h2>
+  <div class="k-box">
+    <p>Natijalaringizni faylga saqlab, boshqa telefon yoki kompyuterda tiklashingiz mumkin.</p>
+    <div class="k-row">
+      <button class="btn" type="button" id="k-export">Fayl sifatida yuklab olish</button>
+      <label class="btn btn--ghost k-file">Fayldan tiklash<input type="file" id="k-import" accept="application/json,.json"></label>
+      <button class="btn btn--ghost" type="button" id="k-clear">Hammasini o‘chirish</button>
+    </div>
+    <p class="k-note" id="k-data-note" role="status"></p>
+  </div>
+</main>
+<script src="/edu-data.js"></script><script src="/kabinet.js"></script>
+<footer class="ft"><div class="w">
+  <nav aria-label="Pastki menyu"><a href="/muzey#xronologiya">Tarix</a><a href="/xarita">Xarita</a><a href="/arxiv">Arxiv</a><a href="/3d">3D</a><a href="/museum">Virtual muzey</a><a href="/edu">Edu</a><a href="/ai">Turon AI</a><a href="/test">Test</a><a href="/muzey#shaxslar">Shaxslar</a><a href="/muzey#obidalar">Obidalar</a><a href="/muzey#maqolalar">Maqolalar</a><a href="/bugun">Bugun tarixda</a><a href="/lugat">Lug‘at</a><a href="/navoiy">Navoiy</a><a href="/katalog">Katalog</a><a href="/muallif">Muallif ishlari</a><a href="/premium">Premium</a><a href="/kabinet">Kabinet</a><a href="/muzey#loyiha">Loyiha haqida</a></nav>
+  <p>© 2026 Turon xotirasi. Ta’lim maqsadlarida foydalanish mumkin.</p>
+</div></footer>
+<script>
+(function(){var r=document.documentElement,b=document.getElementById("burger"),m=document.getElementById("menu");
+b.addEventListener("click",function(){var o=m.hidden;m.hidden=!o;b.setAttribute("aria-expanded",o)});
+document.getElementById("theme").addEventListener("click",function(){var c=r.getAttribute("data-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"),n=c==="dark"?"light":"dark";r.setAttribute("data-theme",n);try{localStorage.setItem("turon-theme",n)}catch(e){}});
+document.addEventListener("click",function(e){var d=document.querySelector(".more");if(d.open&&!d.contains(e.target))d.open=false});})();
+</script>
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body></html>

@@ -87,6 +87,14 @@
     {
       "source": "/katalog",
       "destination": "/katalog.html"
+    },
+    {
+      "source": "/offline",
+      "destination": "/offline.html"
+    },
+    {
+      "source": "/kabinet",
+      "destination": "/kabinet.html"
     }
   ],
   "redirects": [
@@ -94,6 +102,27 @@
       "source": "/bugun-tarixda.html",
       "destination": "/bugun",
       "permanent": false
+    }
+  ],
+  "headers": [
+    {
+      "source": "/sw.js",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-cache"
+        },
+        {
+          "key": "Service-Worker-Allowed",
+          "value": "/"
+        }
+      ]
+    }
+  ],
+  "crons": [
+    {
+      "path": "/api/telegram-kunlik",
+      "schedule": "7 4 * * *"
     }
   ]
 }

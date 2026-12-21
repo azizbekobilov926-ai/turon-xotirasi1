@@ -31,7 +31,10 @@ Oddiy HTML, CSS va JavaScript, tashqi kutubxonasiz. 3D va muzey WebGL2 da ishlay
 | `ishlar/` | Muallifning ilmiy ishlari (PDF) |
 | `arxiv-rasm/` | Arxiv suratlari va xaritalar |
 | `api/ask.js` | Turon AI uchun server funksiyasi |
-| `qidiruv.js`, `qidiruv-data.json` | Sayt bo‘ylab qidiruv (Ctrl+K yoki «/») va uning indeksi |
+| `qidiruv.js`, `qidiruv-data.json` | Sayt bo‘ylab qidiruv (Ctrl+K yoki «/»), «Saqlash» tugmasi va oflayn rejimni ulash |
+| `sw.js`, `offline.html`, `oflayn.json` | Oflayn rejim: ochilgan sahifalar internetsiz ham ochiladi |
+| `kabinet.html`, `kabinet.js` | Shaxsiy kabinet: natijalar, saqlangan sahifalar, oflayn saqlash (ma’lumot brauzerda) |
+| `api/telegram.js`, `api/telegram-kunlik.js`, `api/_bot.js` | Telegram bot va kanalga kunlik post |
 | `tools/` | Ma’lumot fayllarini yangilaydigan skriptlar |
 | `vercel.json`, `sitemap.xml`, `robots.txt` | Manzillar va qidiruv sozlamalari |
 
@@ -39,7 +42,9 @@ Oddiy HTML, CSS va JavaScript, tashqi kutubxonasiz. 3D va muzey WebGL2 da ishlay
 
 - Shaxs, obida yoki maqola qo‘shilganda: `node tools/build-ai.js`
 - Davr yoki test savoli o‘zgarganda: `node tools/build-edu.js`
-- Sayt qidiruvi indeksini yangilash (build-ai.js dan keyin): `node tools/build-search.js`
+- Sayt qidiruvi, oflayn ro‘yxat va bot ma’lumotini yangilash (build-ai.js dan keyin, shu tartibda):
+  `node tools/build-search.js && node tools/build-offline.js && node tools/build-bot.js`
+- Oflayn rejimdagi eski fayllarni hammada yangilash kerak bo‘lsa: `sw.js` dagi `VERSION` ni o‘zgartiring.
 - Videodars qo‘shish: `edu-video.js`
 
 ## Turon AI
@@ -59,3 +64,19 @@ Avval saytdagi materiallardan javob qidiradi. Topilmagan savollar `api/ask.js` o
 ## Litsenziya
 
 Ta’lim maqsadlarida foydalanish mumkin. Boshqa mualliflarga tegishli materiallar o‘z litsenziyasi ostida qoladi.
+
+## Telegram bot
+
+Bot `/bugun`, `/test`, `/qidir` buyruqlariga javob beradi va kanalga har kuni (Toshkent vaqti bilan 09:07) «Bugun tarixda» hamda viktorina yuboradi. Kalitlar qo‘yilmaguncha hech narsa qilmaydi.
+
+1. Telegramda [@BotFather](https://t.me/BotFather) → `/newbot` → bot tokenini oling.
+2. Vercel → Project → Settings → Environment Variables:
+   - `TELEGRAM_BOT_TOKEN` — BotFather bergan token
+   - `TELEGRAM_WEBHOOK_SECRET` — o‘zingiz o‘ylab topgan uzun tasodifiy so‘z (faqat harf, raqam, `_`, `-`)
+   - `TELEGRAM_CHANNEL_ID` — kanal manzili, masalan `@turon_xotirasi` (botni kanalga administrator qilib qo‘shing)
+   - `CRON_SECRET` — yana bitta uzun tasodifiy so‘z (kunlik postni begonalar ishga tushira olmasligi uchun)
+3. Saytni qayta deploy qiling, keyin webhook’ni bir marta ulang (TOKEN va SECRET o‘rniga o‘zingiznikini yozing):
+   ```
+   curl "https://api.telegram.org/botTOKEN/setWebhook?url=https://turon-xotirasi1.vercel.app/api/telegram&secret_token=SECRET&allowed_updates=%5B%22message%22,%22callback_query%22%5D"
+   ```
+4. BotFather’da `/setcommands`: `bugun - Bugun tarixda`, `test - Test savoli`, `qidir - Saytdan qidirish`, `sayt - Saytni ochish`.

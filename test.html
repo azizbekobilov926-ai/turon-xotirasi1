@@ -348,6 +348,8 @@ const BANK = {"eras": [{"id": "tosh", "g": "qadim", "t": "Tosh asri", "y": "Mil.
     var r = DB.q[q.id] || [0,0,0];
     r[0] = good?1:0; r[1]++; if(!good) r[2]++;
     DB.q[q.id] = r;
+    // shaxsiy kabinet uchun: davrlar bo‘yicha aniqlik
+    DB.era = DB.era || {}; var ea = DB.era[q.e] || [0,0]; ea[1]++; if(good) ea[0]++; DB.era[q.e] = ea;
     if(!S.control && studying()) DB.study.practice++;
     persist();
     if(S.control){
@@ -380,6 +382,7 @@ const BANK = {"eras": [{"id": "tosh", "g": "qadim", "t": "Tosh asri", "y": "Mil.
 
   function finish(){
     var n = S.list.length, s = S.score;
+    DB.h = (DB.h || []).concat([{t: Date.now(), name: S.name, s: s, n: n}]).slice(-50); persist();
     if(S.control){
       DB.study[S.id] = {s:s, n:n, d:today()}; persist();
       app.innerHTML = "";

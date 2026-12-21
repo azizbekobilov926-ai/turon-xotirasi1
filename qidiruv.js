@@ -72,6 +72,7 @@
   var css = '.qx-btn{display:inline-flex;align-items:center;gap:.45rem;min-height:40px;padding:0 .9rem;border:1px solid color-mix(in srgb,currentColor 35%,transparent);border-radius:999px;background:transparent;color:inherit;font:inherit;font-size:.95rem;line-height:1;cursor:pointer;white-space:nowrap}'
     + '.qx-btn:hover{border-color:currentColor}.qx-btn svg{width:18px;height:18px;flex:none}.qx-btn kbd{font:inherit;font-size:.75rem;opacity:.7;border:1px solid color-mix(in srgb,currentColor 30%,transparent);border-radius:4px;padding:.1rem .35rem}'
     + '.hd__in .qx-btn{margin:0 .4rem 0 1rem}.top__in>.qx-btn{order:3}'
+    + '.qx-save-row{display:flex;align-items:center;gap:1rem;margin:2rem 0 0}.qx-save{font:inherit;font-weight:600;padding:.55rem 1.1rem;border-radius:999px;border:1px solid var(--line,#C9CEDA);background:var(--card,#fff);color:inherit;cursor:pointer}.qx-save[aria-pressed=true]{border-color:var(--gold,var(--ochre,#C08A45))}.qx-save-row a{color:var(--lapis,#1D4E9E)}'
     + '@media (max-width:1240px){.qx-btn kbd{display:none}}@media (max-width:1100px){.hd__in .qx-btn{width:44px;height:44px;padding:0;justify-content:center}.hd__in .qx-btn span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}@media (max-width:700px){.qx-btn{width:44px;height:44px;padding:0;justify-content:center}.qx-btn span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}'
     + '.qx{max-width:none;width:min(680px,calc(100% - 1.5rem));max-height:min(640px,calc(100dvh - 3rem));margin:max(3rem,8vh) auto auto;padding:0;border:1px solid var(--line,#C9CEDA);border-radius:12px;background:var(--card,#fff);color:var(--ink,#14213A);box-shadow:0 24px 60px rgba(10,20,40,.35);overflow:hidden;font-family:var(--body,var(--f-body,system-ui,sans-serif))}'
     + '.qx[open]{display:flex;flex-direction:column}.qx::backdrop{background:rgba(10,18,36,.55);backdrop-filter:blur(2px)}'
@@ -221,4 +222,29 @@
   });
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', mount); else mount();
   window.TuronQidiruv = { open: open };
+
+  // «Saqlash»: shaxs, obida va maqola sahifalarini Kabinetga qo'shish
+  function saveBtn() {
+    var fix = document.querySelector('.fix'), h1 = document.querySelector('h1');
+    if (!fix || !h1) return;
+    var u = location.pathname, t = h1.textContent.trim().replace(/\s+/g, ' ');
+    var list = function () { try { return JSON.parse(localStorage.getItem('turon-saved')) || []; } catch (e) { return []; } };
+    var b = el('button', 'qx-save'); b.type = 'button';
+    var sync = function () { var on = list().some(function (x) { return x.u === u; }); b.textContent = on ? '★ Saqlangan' : '☆ Saqlash'; b.setAttribute('aria-pressed', on); };
+    b.addEventListener('click', function () {
+      var l = list(), on = l.some(function (x) { return x.u === u; });
+      l = on ? l.filter(function (x) { return x.u !== u; }) : l.concat([{ u: u, t: t, d: Date.now() }]);
+      try { localStorage.setItem('turon-saved', JSON.stringify(l)); } catch (e) {}
+      sync();
+    });
+    var wrap = el('p', 'qx-save-row'); wrap.appendChild(b);
+    var k = el('a', '', 'Kabinetda ko‘rish'); k.href = '/kabinet#saqlangan'; wrap.appendChild(k);
+    fix.parentNode.insertBefore(wrap, fix); sync();
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', saveBtn); else saveBtn();
+
+  // Oflayn rejim: ochilgan sahifalar internetsiz ham ochiladi (sw.js)
+  if ('serviceWorker' in navigator && window.isSecureContext) {
+    window.addEventListener('load', function () { navigator.serviceWorker.register('/sw.js').catch(function () {}); });
+  }
 })();
