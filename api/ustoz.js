@@ -39,5 +39,5 @@ module.exports = async (req, res) => {
   const system = BASE + ' ' + MODE[mode] + '\n\n' + (era ? 'DARS MATNI («' + era.t + '», ' + era.y + '):\n' + era.ctx : 'Mavzu tanlanmagan: umumiy tarix bo‘yicha yordam ber.');
   const r = await gemini({ system, contents: msgs, maxTokens: mode === 'check' ? 900 : 650 });
   if (r.answer) return out(200, { answer: r.answer.replace(/\*\*/g, '').replace(/^#+\s*/gm, '') });
-  return out(r.status || 502, { error: r.error });
+  return out(r.status || 502, { error: r.error, why: r.why });
 };

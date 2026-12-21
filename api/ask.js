@@ -17,5 +17,5 @@ module.exports = async (req, res) => {
   if (!q) return out(400, { error: 'empty' });
 
   const r = await gemini({ system: SYSTEM, contents: [{ role: 'user', parts: [{ text: q }] }], timeout: 9000, maxTokens: 500 });
-  return r.answer ? out(200, { answer: r.answer }) : out(r.status || 502, { error: r.error });
+  return r.answer ? out(200, { answer: r.answer }) : out(r.status || 502, { error: r.error, why: r.why });
 };

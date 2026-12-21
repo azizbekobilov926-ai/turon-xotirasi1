@@ -20,11 +20,12 @@ async function gemini({ system, contents, timeout = 12000, maxTokens = 700 }) {
         signal: AbortSignal.timeout(timeout),
       });
       if (!r.ok) {
-        const detail = (await r.text()).slice(0, 400).replace(/\s+/g, ' ');
+        const detail0 = await r.text(); const detail = detail0.slice(0, 400).replace(/\s+/g, ' ');
         console.error('Gemini', model, r.status, detail);
-        if (/API_KEY_INVALID|API key not valid|PERMISSION_DENIED|SERVICE_DISABLED/i.test(detail) || r.status === 403) return { error: 'key', status: 502 }; // kalit yaroqsiz yoki API yoqilmagan
-        if (r.status === 404 || r.status === 400) { last = { error: 'model', status: 502 }; continue; } // model nomi noto'g'ri — keyingisi
-        return { error: r.status === 429 ? 'limit' : 'upstream', status: r.status === 429 ? 429 : 502 };
+        let why = ''; try { const e = JSON.parse(detail0).error || {}; why = (r.status + ' ' + (e.status || '') + ': ' + (e.message || '')).slice(0, 160); } catch (_) { why = String(r.status); }
+        if (/API_KEY_INVALID|API key not valid|PERMISSION_DENIED|SERVICE_DISABLED/i.test(detail) || r.status === 403) return { error: 'key', why, status: 502 }; // kalit yaroqsiz yoki API yoqilmagan
+        if (r.status === 404 || r.status === 400) { last = { error: 'model', why: model + ' ' + why, status: 502 }; continue; } // model nomi noto'g'ri — keyingisi
+        return { error: r.status === 429 ? 'limit' : 'upstream', why, status: r.status === 429 ? 429 : 502 };
       }
       const data = await r.json();
       const parts = data.candidates?.[0]?.content?.parts || [];
