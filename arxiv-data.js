@@ -181,7 +181,7 @@ window.ARXIV=[
   "s": "Wikimedia Commons",
   "h": "Foydalanish shartini fayl sahifasida tekshiring",
   "u": "https://commons.wikimedia.org/wiki/File:1889_map_of_Central_Asia%2C_Comprising_Turkestan%2C_Afghanistan._Beluchistan%2C_%26_N.W._India.jpg",
-  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/1889%20map%20of%20Central%20Asia%2C%20Comprising%20Turkestan%2C%20Afghanistan.%20Beluchistan%2C%20%26%20N.W.%20India.jpg?width=640"
+  "img": "/arxiv-rasm/tashqi/1889-map-of-central-asia-comprising-turkestan-afgh.webp"
  },
  {
   "k": "xarita",
@@ -191,7 +191,7 @@ window.ARXIV=[
   "s": "Wikimedia Commons",
   "h": "Foydalanish shartini fayl sahifasida tekshiring",
   "u": "https://commons.wikimedia.org/wiki/File:BE-Russian-Turkestan-map.jpg",
-  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/BE-Russian-Turkestan-map.jpg?width=640"
+  "img": "/arxiv-rasm/tashqi/be-russian-turkestan-map.webp"
  },
  {
   "k": "xarita",
@@ -201,7 +201,7 @@ window.ARXIV=[
   "s": "Wikimedia Commons",
   "h": "Foydalanish shartini fayl sahifasida tekshiring",
   "u": "https://commons.wikimedia.org/wiki/File:MAP_OF_TURKESTAN%2C_SHOWING_ROUTE_OF_TRANS-CASPIAN_RAILWAY.jpg",
-  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/MAP%20OF%20TURKESTAN%2C%20SHOWING%20ROUTE%20OF%20TRANS-CASPIAN%20RAILWAY.jpg?width=640"
+  "img": "/arxiv-rasm/tashqi/map-of-turkestan-showing-route-of-trans-caspian-ra.webp"
  },
  {
   "k": "xarita",
@@ -211,7 +211,7 @@ window.ARXIV=[
   "s": "Wikimedia Commons",
   "h": "Foydalanish shartini fayl sahifasida tekshiring",
   "u": "https://commons.wikimedia.org/wiki/File:1860_Carte_d'Asie_Occidentale._Turquie_D'Asie%2C_Arabie%2C_Perse%2C_Turkestan%2C_Afghanistan_%26_Beloutchistan.jpg",
-  "img": "https://commons.wikimedia.org/wiki/Special:FilePath/1860%20Carte%20d'Asie%20Occidentale.%20Turquie%20D'Asie%2C%20Arabie%2C%20Perse%2C%20Turkestan%2C%20Afghanistan%20%26%20Beloutchistan.jpg?width=640"
+  "img": "/arxiv-rasm/tashqi/1860-carte-d-asie-occidentale-turquie-d-asie-arabi.webp"
  },
  {
   "k": "xarita",
