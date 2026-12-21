@@ -80,3 +80,18 @@ Bot `/bugun`, `/test`, `/qidir` buyruqlariga javob beradi va kanalga har kuni (T
    curl "https://api.telegram.org/botTOKEN/setWebhook?url=https://turon-xotirasi1.vercel.app/api/telegram&secret_token=SECRET&allowed_updates=%5B%22message%22,%22callback_query%22%5D"
    ```
 4. BotFather’da `/setcommands`: `bugun - Bugun tarixda`, `test - Test savoli`, `qidir - Saytdan qidirish`, `sayt - Saytni ochish`.
+
+## Click to‘lovi (Premium)
+
+/premium sahifasidagi forma foydalanuvchining Telegram nomini oladi va uni `/api/click-buyurtma` orqali Click to‘lov sahifasiga yuboradi. Ma’lumotlar bazasi kerak emas: buyurtma raqamida Telegram nomi, summa va vaqt bor, hammasi `CLICK_SECRET_KEY` bilan imzolanadi.
+
+1. Click merchant kabinetida (merchant.click.uz) xizmatingiz sozlamalarida **Prepare URL** va **Complete URL** ga bir xil manzilni yozing: `https://turon-xotirasi1.vercel.app/api/click`
+2. Vercel → Project → Settings → Environment Variables:
+   - `CLICK_SERVICE_ID` — xizmat ID si
+   - `CLICK_MERCHANT_ID` — merchant ID
+   - `CLICK_SECRET_KEY` — maxfiy kalit (hech kimga ko‘rsatmang, repoga yozmang)
+   - `PREMIUM_NARX` — so‘mda summa, ixtiyoriy (standart 25000). O‘zgartirsangiz, premium.html dagi yozuvni ham yangilang.
+   - `TELEGRAM_ADMIN_CHAT_ID` — to‘lov haqida xabar keladigan chat ID (o‘zingizning ID ingiz; botga /start yozgan bo‘lishingiz kerak). `TELEGRAM_BOT_TOKEN` ham kerak.
+3. Redeploy qiling.
+
+Kalitlar qo‘shilmaguncha «Click orqali to‘lash» tugmasi muallifning Telegramiga yo‘naltiradi. To‘lov tugagach sizga «💳 Premium to‘landi, @username» xabari keladi — foydalanuvchini yopiq guruhga qo‘shasiz.

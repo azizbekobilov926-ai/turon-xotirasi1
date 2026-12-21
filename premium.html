@@ -40,7 +40,13 @@
 <a class="ghost" href="/edu">Darslarni boshlash</a></article>
 <article class="plan main"><p class="tag">Birinchi 10 kishiga</p><h3>Premium</h3><p class="price">25 000 so‘m <small>/ oy</small></p><p class="old">Keyin 50 000 so‘m / oy</p>
 <ul><li>Har hafta vaqtli sinov imtihoni</li><li>Xatolaringiz tahlili va takrorlash rejasi</li><li>Yopiq Telegram guruhda muallifga savol berish</li><li>Har hafta yangi savollar</li></ul>
-<a class="btn" id="book" href="https://t.me/Obilov06" target="_blank" rel="noopener">Telegramda joy band qilish</a>
+<form class="pay" id="pay" action="/api/click-buyurtma" method="get">
+<label for="tg">Telegram nomingiz <small>(guruhga qo‘shish uchun)</small></label>
+<input id="tg" name="tg" required placeholder="@username" autocomplete="off" autocapitalize="off" spellcheck="false" pattern="\s*(https?://t\.me/)?@?[A-Za-z][A-Za-z0-9_]{3,31}\s*" title="Telegram nomi: 5–32 ta lotin harfi, raqam yoki _">
+<button class="btn" type="submit">Click orqali to‘lash</button>
+</form>
+<p class="pay-msg" id="payMsg" role="status" hidden></p>
+<p class="mute small">Yoki <a id="book" href="https://t.me/Obilov06" target="_blank" rel="noopener">Telegramda joy band qiling</a>. To‘lovdan so‘ng 24 soat ichida yopiq guruhga qo‘shilasiz.</p>
 <p class="mute small">Yoqmasa, dastlabki 7 kun ichida yozing: to‘lov qaytariladi.</p></article>
 </div>
 </section>
@@ -74,6 +80,9 @@ function draw(){
    +(done.length===qs.length?'<div class="res" role="status"><p class="big">'+ok+' / 5</p><p>'+(ok===5?'Zo‘r natija. Haftalik imtihonlar bilan darajangizni saqlang.':ok>=3?'Yaxshi, lekin bo‘shliqlar bor. Premium xatolaringizga qarab takrorlash rejasini beradi.':'Tayyorgarlikni hozir boshlash kerak. Avval bepul darslarni o‘qing, keyin haftalik imtihonlarga qo‘shiling.')+'</p><div class="acts"><a class="btn" href="#tarif">Tariflar</a><button type="button" class="ghost" data-again>Yana 5 savol</button></div></div>':'');
 }
 box.addEventListener("click",function(e){var b=e.target.closest("[data-q]"); if(b){var q=qs[+b.dataset.q]; q.a=q.o[+b.dataset.o]; draw();} if(e.target.closest("[data-again]")) start();});
+(function(){var q=new URLSearchParams(location.search).get("tolov"),m=document.getElementById("payMsg");
+if(q==="ok"){m.hidden=false;m.className="pay-msg ok";m.textContent="Rahmat! To‘lovingiz qabul qilinsa, 24 soat ichida Telegram orqali yopiq guruhga qo‘shilasiz. Savol bo‘lsa, @Obilov06 ga yozing.";}
+else if(q==="nom"){m.hidden=false;m.className="pay-msg";m.textContent="Telegram nomini to‘g‘ri yozing, masalan: @username";}})();
 document.getElementById("book").href="https://t.me/Obilov06?text="+encodeURIComponent("Assalomu alaykum. Turon Premium’ga joy band qilmoqchiman.");
 start();
 })();
