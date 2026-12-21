@@ -20,8 +20,9 @@ async function gemini({ system, contents, timeout = 12000, maxTokens = 700 }) {
         signal: AbortSignal.timeout(timeout),
       });
       if (!r.ok) {
-        const detail = (await r.text()).slice(0, 200).replace(/\s+/g, ' ');
+        const detail = (await r.text()).slice(0, 400).replace(/\s+/g, ' ');
         console.error('Gemini', model, r.status, detail);
+        if (/API_KEY_INVALID|API key not valid|PERMISSION_DENIED|SERVICE_DISABLED/i.test(detail) || r.status === 403) return { error: 'key', status: 502 }; // kalit yaroqsiz yoki API yoqilmagan
         if (r.status === 404 || r.status === 400) { last = { error: 'model', status: 502 }; continue; } // model nomi noto'g'ri — keyingisi
         return { error: r.status === 429 ? 'limit' : 'upstream', status: r.status === 429 ? 429 : 502 };
       }
