@@ -1,6 +1,6 @@
 // Gemini'ga umumiy murojaat. Kalit faqat Vercel'dagi GEMINI_API_KEY da.
 // GEMINI_MODEL topilmasa (404/400), zaxira modellar bilan qayta uriniladi.
-const FALLBACK = ['gemini-2.5-flash-lite', 'gemini-2.5-flash'];
+const FALLBACK = ['gemini-3.5-flash-lite', 'gemini-flash-lite-latest', 'gemini-3.5-flash', 'gemini-flash-latest'];
 
 async function gemini({ system, contents, timeout = 12000, maxTokens = 700 }) {
   const key = process.env.GEMINI_API_KEY;
