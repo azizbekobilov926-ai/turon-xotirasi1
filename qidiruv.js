@@ -209,7 +209,17 @@
     var hd = document.querySelector('.hd__in'), act = document.querySelector('.top__act'), top = document.querySelector('.top__in');
     if (hd) { var th = hd.querySelector('#theme'); hd.insertBefore(button(), th || null); }
     else if (act) { var b = button('iconbtn'); b.style.cssText = 'width:44px;height:44px;padding:0;justify-content:center'; b.querySelector('span').style.cssText = 'position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)'; b.querySelector('kbd').remove(); act.insertBefore(b, act.firstChild); }
-    else if (top) top.appendChild(button());
+    else if (top) { top.appendChild(button()); if (!document.getElementById('theme')) top.appendChild(themeBtn()); }
+  }
+  // Kun/tun rejimi tugmasi (sahifa.css dagi sahifalar uchun; bosh sahifadagi bilan bir xil kalit)
+  function themeBtn() {
+    var R = document.documentElement, b = el('button', 'tema-btn'); b.type = 'button';
+    var cur = function () { var t = R.getAttribute('data-theme'); return t || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); };
+    var sun = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>';
+    var moon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>';
+    var sync = function () { var d = cur() === 'dark'; b.innerHTML = d ? sun : moon; b.setAttribute('aria-label', d ? 'Kunduzgi rejim' : 'Tungi rejim'); b.title = b.getAttribute('aria-label'); };
+    b.addEventListener('click', function () { var t = cur() === 'dark' ? 'light' : 'dark'; R.setAttribute('data-theme', t); try { localStorage.setItem('turon-theme', t); } catch (e) {} sync(); });
+    sync(); return b;
   }
   document.addEventListener('keydown', function (e) {
     var k = (e.key || '').toLowerCase();

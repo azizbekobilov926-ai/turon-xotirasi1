@@ -1,0 +1,59 @@
+/* Yagona dizayn: bosh sahifa (bosh.css) ranglari va shriftlari /muzey va sahifa.css dagi sahifalarga ham.
+   Bu fayl sahifaning o'z CSS idan KEYIN ulanadi va faqat o'zgaruvchilar hamda sarlavha (header) ko'rinishini almashtiradi. */
+:root,:root[data-theme="light"]{
+  --paper:#F3F4F1; --paper-2:#E8EAE5; --card:#FFFFFF; --ink:#14213A; --ink-2:#3A4562; --ink-3:#55607A;
+  --lapis:#1D4E9E; --lapis-deep:#122650; --feruza:#127A78; --clay:#9A5B1E; --gold:#946324;
+  --line:#D5D9E2; --line-2:#B3BACB; --on-accent:#F3F4F1;
+  --map-land:#E9EBE4; --map-water:#CFDCE8; --map-river:#4F7FB0;
+  --f-display:"Alegreya",Georgia,"Times New Roman",serif;
+  --f-body:"Alegreya Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --f-mono:"Alegreya Sans",system-ui,sans-serif;
+  --night:#122650; --on:#F3F4F1; --ochre:#C08A45;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --paper:#0D1322; --paper-2:#111A2D; --card:#141C30; --ink:#E8EAF0; --ink-2:#C3C9D8; --ink-3:#A4ADC2;
+  --lapis:#8FB4F2; --lapis-deep:#B5CCF5; --feruza:#55C2BA; --clay:#E0A060; --gold:#D9B06A;
+  --line:#2A3550; --line-2:#3A4766; --on-accent:#0D1322;
+  --map-land:#172036; --map-water:#0B1424; --map-river:#5B8FC4; --night:#0A1A3A; color-scheme:dark }}
+:root[data-theme="dark"]{
+  --paper:#0D1322; --paper-2:#111A2D; --card:#141C30; --ink:#E8EAF0; --ink-2:#C3C9D8; --ink-3:#A4ADC2;
+  --lapis:#8FB4F2; --lapis-deep:#B5CCF5; --feruza:#55C2BA; --clay:#E0A060; --gold:#D9B06A;
+  --line:#2A3550; --line-2:#3A4766; --on-accent:#0D1322;
+  --map-land:#172036; --map-water:#0B1424; --map-river:#5B8FC4; --night:#0A1A3A; color-scheme:dark }
+
+body{font-size:1.07rem}
+body::after{display:none!important}
+body::before{background:var(--night)!important}
+h1,h2,h3,h4{font-family:var(--f-display)}
+h1{font-weight:700;letter-spacing:-.01em}
+.mono,.kicker,.eyebrow{letter-spacing:.06em}
+
+/* To'q ko'k sarlavha — bosh sahifadagi .hd bilan bir xil */
+.top{background:var(--night)!important;color:var(--on)!important;border-bottom:0!important;box-shadow:0 1px 0 rgba(0,0,0,.15)}
+.top__in{min-height:72px}
+.top .brand,.top .brand b{color:var(--on)!important}
+.top .brand b{font-family:var(--f-display);font-weight:700;font-size:1.35rem}
+.top .brand svg{color:var(--ochre)!important}
+.top nav a,.top .nav a{color:#DCE3F2!important;font-family:var(--f-body);font-size:1rem}
+.top nav a:hover,.top .nav a:hover,.top nav a[aria-current="page"]{color:#fff!important;text-decoration:underline;text-decoration-color:var(--ochre);text-underline-offset:6px}
+.top .iconbtn{background:transparent!important;border-color:rgba(243,244,241,.35)!important;color:var(--on)!important}
+.top .iconbtn:hover{border-color:var(--on)!important}
+.top .qx-btn{color:var(--on)}
+.tema-btn{width:44px;height:44px;display:inline-grid;place-items:center;border:0;background:transparent;color:var(--on);cursor:pointer;border-radius:50%;order:4}
+.tema-btn svg{width:22px;height:22px}
+.top__in:has(>.tema-btn){justify-content:flex-start;column-gap:1rem}
+.top__in:has(>.tema-btn)>nav{margin-left:auto}
+.top__in>.tema-btn{margin-left:-.4rem}
+@media (max-width:720px){
+  .top__in:has(>.tema-btn){row-gap:0;padding-top:.35rem;padding-bottom:0;min-height:0}
+  .top__in:has(>.tema-btn)>.brand{order:1}
+  .top__in:has(>.tema-btn)>.qx-btn{order:2;margin-left:auto}
+  .top__in:has(>.tema-btn)>.tema-btn{order:3;margin-left:0}
+  .top__in:has(>.tema-btn)>nav{order:5;width:100%;margin-left:0;gap:.9rem;overflow-x:auto;overflow-y:hidden;flex-wrap:nowrap;scrollbar-width:none;padding-bottom:2px}
+  .top__in:has(>.tema-btn)>nav a{flex:none}
+}
+body{margin:0}
+.water{fill:#A9C3DA}
+:root[data-theme="dark"] .water{fill:#1F3B5E}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .water{fill:#1F3B5E}}
