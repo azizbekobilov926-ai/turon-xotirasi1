@@ -21,6 +21,10 @@
       "destination": "/edu.html"
     },
     {
+      "source": "/ustoz",
+      "destination": "/ustoz.html"
+    },
+    {
       "source": "/museum",
       "destination": "/museum.html"
     },

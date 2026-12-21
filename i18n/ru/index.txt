@@ -90,3 +90,8 @@
 [439df72] <a class="btn" href="/test">Начать тест</a>
 [b7d8985] Нижнее меню
 [f95d104] © 2026 Turon xotirasi. Можно использовать в образовательных целях.
+[d09dc38] <a href="/muzey#shaxslar">Личности</a><a href="/muzey#obidalar">Памятники</a><a href="/muzey#maqolalar">Статьи</a><a href="/bugun">Этот день в истории</a><a href="/lugat">Словарь</a><a href="/navoiy">Навои</a><a href="/katalog">Каталог</a><a href="/muallif">Работы автора</a><a href="/premium">Premium</a><a href="/ustoz">Ustoz AI</a><a href="/kabinet">Кабинет</a><a href="/muzey#loyiha">О проекте</a>
+[201c026] <a href="/muzey#xronologiya">История</a><a href="/xarita">Карта</a><a href="/arxiv">Архив</a><a href="/3d">3D</a><a href="/museum">Виртуальный музей</a><a href="/edu">Edu</a><a href="/ai">Turon AI</a><a href="/test">Тест</a><a href="/muzey#shaxslar">Личности</a><a href="/muzey#obidalar">Памятники</a><a href="/muzey#maqolalar">Статьи</a><a href="/bugun">Этот день в истории</a><a href="/lugat">Словарь</a><a href="/navoiy">Навои</a><a href="/katalog">Каталог</a><a href="/muallif">Работы автора</a><a href="/premium">Premium</a><a href="/ustoz">Ustoz AI</a><a href="/kabinet">Кабинет</a><a href="/muzey#loyiha">О проекте</a>
+[f7c97e7] Ustoz AI — личный учитель
+[c19f0df] Ваш личный учитель истории: объясняет тему шаг за шагом, проверяет вопросами и разбирает ваши ошибки (занятия на узбекском языке).
+[0a43237] <a class="btn" href="/ustoz">Учиться с Ustoz AI</a>

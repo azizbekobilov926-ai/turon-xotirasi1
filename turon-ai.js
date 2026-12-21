@@ -354,6 +354,8 @@
   }
 
   if (typeof module !== 'undefined' && module.exports) { module.exports = { create: create, norm: norm }; return; }
+  root.TuronAI = { create: create, norm: norm }; // Ustoz AI ham shu bilim bazasidan foydalanadi
+  if (!document.getElementById('ai-log')) return;
 
   // ---------- SAHIFA ----------
   var bot = create(root.TURON_DATA), last = null;

@@ -27,7 +27,7 @@ function lesson(id){
   const vids=V.filter(v=>v.era===id), pics=PICS[id]||[];
   $("lesson").innerHTML='<header class="lh"><div><p>'+(i+1)+'-dars, '+esc(e.y)+'</p><h2 tabindex="-1" id="ltitle">'+esc(e.t)+'</h2></div><button type="button" class="play" id="say" hidden>▶ Tinglash</button></header>'
   +'<p class="intro">'+esc(e.s)+'</p>'
-  +'<h3>Manbalar va davomi</h3><div class="srcs"><a href="/muzey#davr-'+id+'"><b>Davr sahifasi</b><span>Turon xotirasi</span></a><a href="/xarita"><b>Xaritada ko‘rish</b><span>Turon Map</span></a><a href="/arxiv"><b>Hujjat va suratlar</b><span>Turon arxiv</span></a></div>'
+  +'<h3>Manbalar va davomi</h3><div class="srcs"><a href="/muzey#davr-'+id+'"><b>Davr sahifasi</b><span>Turon xotirasi</span></a><a href="/ustoz#'+id+'"><b>Ustoz bilan o‘rganish</b><span>Ustoz AI</span></a><a href="/xarita"><b>Xaritada ko‘rish</b><span>Turon Map</span></a><a href="/arxiv"><b>Hujjat va suratlar</b><span>Turon arxiv</span></a></div>'
   +(pics.length?'<h3>Galereya</h3><div class="gal">'+pics.map(p=>'<a href="/arxiv-rasm/'+p[0]+'" target="_blank" rel="noopener"><img src="/arxiv-rasm/'+p[0]+'" alt="'+esc(p[1])+'" loading="lazy"><span>'+esc(p[1])+'</span></a>').join("")+'</div>':"")
   +vids.map(v=>'<h3>Videodars: '+esc(v.title)+'</h3><div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/'+encodeURIComponent(v.youtube)+'" title="'+esc(v.title)+'" allowfullscreen loading="lazy"></iframe></div><p class="note"><a href="https://www.youtube.com/watch?v='+encodeURIComponent(v.youtube)+'" target="_blank" rel="noopener">YouTube’da ochish</a></p>').join("")
   +'<div class="prose">'+(e.x||[]).map(t=>t.startsWith("## ")?"<h3>"+esc(t.slice(3))+"</h3>":"<p>"+esc(t)+"</p>").join("")+'</div>'

@@ -90,3 +90,8 @@
 [439df72] <a class="btn" href="/test">Start the quiz</a>
 [b7d8985] Bottom menu
 [f95d104] © 2026 Turon xotirasi. Free to use for educational purposes.
+[d09dc38] <a href="/muzey#shaxslar">People</a><a href="/muzey#obidalar">Monuments</a><a href="/muzey#maqolalar">Articles</a><a href="/bugun">On this day</a><a href="/lugat">Glossary</a><a href="/navoiy">Navoi</a><a href="/katalog">Catalogue</a><a href="/muallif">Author's works</a><a href="/premium">Premium</a><a href="/ustoz">Ustoz AI</a><a href="/kabinet">My account</a><a href="/muzey#loyiha">About</a>
+[201c026] <a href="/muzey#xronologiya">History</a><a href="/xarita">Map</a><a href="/arxiv">Archive</a><a href="/3d">3D</a><a href="/museum">Virtual museum</a><a href="/edu">Edu</a><a href="/ai">Turon AI</a><a href="/test">Quiz</a><a href="/muzey#shaxslar">People</a><a href="/muzey#obidalar">Monuments</a><a href="/muzey#maqolalar">Articles</a><a href="/bugun">On this day</a><a href="/lugat">Glossary</a><a href="/navoiy">Navoi</a><a href="/katalog">Catalogue</a><a href="/muallif">Author's works</a><a href="/premium">Premium</a><a href="/ustoz">Ustoz AI</a><a href="/kabinet">My account</a><a href="/muzey#loyiha">About</a>
+[f7c97e7] Ustoz AI — your personal tutor
+[c19f0df] Your personal history tutor: it explains each topic step by step, checks your understanding with questions and works through your mistakes (lessons in Uzbek).
+[0a43237] <a class="btn" href="/ustoz">Learn with Ustoz AI</a>

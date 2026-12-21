@@ -35,7 +35,7 @@
     $('k-eras').innerHTML = rows || '<li>Darslar ro‘yxati yuklanmadi.</li>';
     var weak = D.eras.filter(function (e) { var r = era[e.id]; return r && r[1] >= 3 && r[0] / r[1] < 0.6; });
     $('k-weak').innerHTML = weak.length
-      ? 'Takrorlash kerak: ' + weak.map(function (e) { return '<a href="/edu#' + esc(e.id) + '">' + esc(e.t) + '</a>'; }).join(', ') + '. <a href="/test">Aqlli test</a> aynan shu mavzulardan savol beradi.'
+      ? 'Takrorlash kerak: ' + weak.map(function (e) { return '<a href="/edu#' + esc(e.id) + '">' + esc(e.t) + '</a>'; }).join(', ') + '. <a href="/ustoz">Ustoz AI</a> bu mavzularni tushuntirib, qayta tekshiradi; <a href="/test">Aqlli test</a> ham aynan shulardan savol beradi.'
       : all ? 'Zaif mavzu topilmadi. Davom eting!' : 'Test ishlaganingizda bu yerda qaysi davrlarni yaxshi bilishingiz ko‘rinadi.';
 
     $('k-hist').innerHTML = hist.length ? hist.slice(0, 15).map(function (h) {

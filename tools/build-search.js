@@ -25,6 +25,7 @@ const add = (t, sub, url, type, keys) => {
   ['Turon 3D', 'Obidalarning uch o‘lchamli modellari', '/3d', '3d model obidalar'],
   ['Virtual muzey', 'Zalda yuring yoki ekskursiyani boshlang', '/museum', 'muzey museum virtual ekskursiya'],
   ['Turon Edu — darslar', '22 dars, testlar, elektron kitoblar, o‘qituvchilar uchun materiallar', '/edu', 'edu dars darslar kitob oqituvchi'],
+  ['Ustoz AI — shaxsiy o‘qituvchi', 'Mavzuni tushuntiradi, savol berib tekshiradi, xatolar ustida ishlaydi', '/ustoz', 'ustoz oqituvchi repetitor yordam tushuntir organ uy vazifa'],
   ['Tarix testi', '175 savol, davrlar bo‘yicha', '/test', 'test savol imtihon'],
   ['Turon AI', 'Tarix bo‘yicha savol bering', '/ai', 'ai suniy intellekt savol javob'],
   ['Bugun tarixda', 'Shu kuni bo‘lib o‘tgan voqealar', '/bugun', 'bugun sana kalendar'],
