@@ -1,0 +1,11 @@
+[e6db1f7] Shah-i-Zinda | Turon xotirasi
+[f098c7a] Shah-i-Zinda (Samarkand): a street of mausoleums that grew up around the tomb of Qusam ibn Abbas. It holds the finest examples of Timurid tilework.
+[536c7a6] <a href="/">Home</a><span>›</span><a href="/katalog">Monuments</a><span>›</span><span aria-current="page">Shah-i-Zinda</span>
+[2c672f0] Shah-i-Zinda
+[dc215b7] <span class="mono">11th–19th centuries</span>
+[25ae75a] Shah-i-Zinda means “the Living King”. The name comes from a legend about the Prophet's cousin Qusam ibn Abbas. Mausoleums were built around his grave over the centuries.
+[bc47743] More than ten mausoleums line a narrow passage on the slope of Afrasiab. Most were built in the 14th–15th centuries for women of Timur's family and for emirs.
+[dcf1c40] Each portal's tilework is unique: here you can compare carved glazed terracotta, mosaic and majolica side by side.
+[0be28de] <span class="mono">Period</span><span>11th–19th centuries</span>
+[09ce7ec] <a href="/muzey#xarita">Samarkand on the map →</a><a href="/maqola/afrosiyob">Article: The Afrasiab murals, the hall of ambassadors →</a><a href="/muzey#obidalar">Monument album →</a>
+[21b1fa3] <a class="card" href="/obida/oqsaroy"><span class="card__k">Monument</span><b>Ak-Saray</b><span class="card__m">1380–1404</span>

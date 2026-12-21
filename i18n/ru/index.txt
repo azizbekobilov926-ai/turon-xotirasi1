@@ -1,0 +1,92 @@
+[f50b4c7] Turon xotirasi — история Центральной Азии: эпохи, карта, архив и Turon AI
+[9e122e1] От пещеры Тешик-Таш до независимости: эпохи, интерактивная карта, архив старых фотографий, исторические личности, памятники и Turon AI.
+[651c4bc] Turon xotirasi
+[122ba08] <a class="skip" href="#asosiy">Перейти к основному содержанию</a>
+[975b375] Главное меню
+[6ed7087] Turon xotirasi</a>
+[92eba10] <a href="/muzey#xronologiya">История</a><a href="/xarita">Карта</a><a href="/arxiv">Архив</a><a href="/3d">3D</a><a href="/museum">Виртуальный музей</a><a href="/edu">Edu</a><a href="/ai">Turon AI</a><a href="/test">Тест</a>
+[2cd7d17] Ещё
+[99e68e2] <a href="/muzey#shaxslar">Личности</a><a href="/muzey#obidalar">Памятники</a><a href="/muzey#maqolalar">Статьи</a><a href="/bugun">Этот день в истории</a><a href="/lugat">Словарь</a><a href="/navoiy">Навои</a><a href="/katalog">Каталог</a><a href="/muallif">Работы автора</a><a href="/premium">Premium</a><a href="/kabinet">Кабинет</a><a href="/muzey#loyiha">О проекте</a>
+[378beb1] Дневной или ночной режим
+[e4bc645] Меню
+[41cb488] Мобильное меню
+[2cbe576] <a href="/muzey#xronologiya">История</a><a href="/xarita">Карта</a><a href="/arxiv">Архив</a><a href="/3d">3D</a><a href="/museum">Виртуальный музей</a><a href="/edu">Edu</a><a href="/ai">Turon AI</a><a href="/test">Тест</a><a href="/muzey#shaxslar">Личности</a><a href="/muzey#obidalar">Памятники</a><a href="/muzey#maqolalar">Статьи</a><a href="/bugun">Этот день в истории</a><a href="/lugat">Словарь</a><a href="/navoiy">Навои</a><a href="/katalog">Каталог</a><a href="/muallif">Работы автора</a><a href="/premium">Premium</a><a href="/kabinet">Кабинет</a><a href="/muzey#loyiha">О проекте</a>
+[34cd226] История Центральной Азии от пещеры Тешик-Таш до независимости: эпохи, карты, старые фотографии и великие личности в одном месте.
+[c8427d8] Есть вопрос по истории?
+[7174ec9] Когда родился Улугбек?
+[e63dc6d] Спросить
+[6046a5a] Например: <a href="/ai?q=Somoniylar%20davlati%20haqida">Государство Саманидов</a>, <a href="/ai?q=Beruniy%20kim%3F">Кто такой Беруни?</a>, <a href="/ai?q=Mustaqillik%20qachon%20e%E2%80%99lon%20qilingan%3F">Дата независимости</a> (Turon AI отвечает на узбекском)
+[7863683] Улица Шахи-Зинда в Самарканде, трое людей сидят под аркой
+[c8377cd] Шахи-Зинда, Самарканд. Цветная фотография С. М. Прокудина-Горского, 1905–1915. <a href="/arxiv">Смотреть в архиве</a>
+[099275e] Выберите эпоху
+[3b6977e] 22 эпохи по порядку. Нажмите на любую — откроются события и личности этого времени.
+[e0610f4] Древний мир
+[baebfdc] <a href="/muzey#davr-tosh"><b>Каменный век</b><span>ок. 1 млн лет до н. э.</span></a>
+[945ac66] <a href="/muzey#davr-bronza"><b>Бронзовый век</b><span>III тыс. до н. э.</span></a>
+[868ea6e] <a href="/muzey#davr-ilkdavlat"><b>Первые государства</b><span>IX в. до н. э.</span></a>
+[a5cb6da] <a href="/muzey#davr-ahamoniy"><b>Ахемениды</b><span>VI в. до н. э.</span></a>
+[bdf8ce9] <a href="/muzey#davr-iskandar"><b>Поход Александра</b><span>329 г. до н. э.</span></a>
+[ca79d35] <a href="/muzey#davr-yunon"><b>Греко-Бактрия и Кангюй</b><span>III в. до н. э.</span></a>
+[f51655d] <a href="/muzey#davr-kushon"><b>Кушаны</b><span>I в.</span></a>
+[e6d5b13] <a href="/muzey#davr-eftal"><b>Эфталиты</b><span>V в.</span></a>
+[dd8cc11] Средние века
+[ea727c2] <a href="/muzey#davr-turk"><b>Тюркский каганат</b><span>VI в.</span></a>
+[dcbdf3f] <a href="/muzey#davr-arab"><b>Арабский халифат</b><span>VIII в.</span></a>
+[b3de7df] <a href="/muzey#davr-somoniy"><b>Саманиды</b><span>819</span></a>
+[2b9b9fe] <a href="/muzey#davr-qorax"><b>Караханиды</b><span>999</span></a>
+[68e0014] <a href="/muzey#davr-xorazmshoh"><b>Хорезмшахи</b><span>1097</span></a>
+[5104e62] <a href="/muzey#davr-mogul"><b>Улус Чагатая</b><span>1220</span></a>
+[36d8492] <a href="/muzey#davr-temur"><b>Амир Темур</b><span>1370</span></a>
+[eb3837b] <a href="/muzey#davr-temuriy"><b>Тимуриды</b><span>1405</span></a>
+[f0954ee] <a href="/muzey#davr-shayboniy"><b>Шейбаниды</b><span>1500</span></a>
+[7578d9d] Новое время
+[406ae3d] <a href="/muzey#davr-xonlik"><b>Три ханства</b><span>XVI в.</span></a>
+[e56b4d2] <a href="/muzey#davr-rossiya"><b>Завоевание Россией</b><span>1865</span></a>
+[0bfeb0d] Новейшее время
+[5d92024] <a href="/muzey#davr-jadid"><b>Джадиды</b><span>конец XIX в.</span></a>
+[862c682] <a href="/muzey#davr-sovet"><b>Советский период</b><span>1924</span></a>
+[d901c8d] <a href="/muzey#davr-mustaqil"><b>Независимость</b><span>1991</span></a>
+[4cfeef9] Turon Map
+[ec54ad5] Государства, сражения, города и Великий шёлковый путь. Двигайте шкалу лет и смотрите, как менялись границы.
+[b1dbe7a] Архив Turon
+[b4f9963] Рукописи, старые фотографии, карты и научные статьи — у каждого материала указан источник.
+[261cb55] Купол медресе Шердор
+[574e001] Самаркандские учащиеся
+[0f93dc3] Продавец дынь
+[392f2e5] <a class="go" href="/arxiv">Открыть архив</a>
+[d8d2a8c] Личности
+[7259f12] <a href="/shaxs/tomaris"><b>Томирис</b><span>VI в. до н. э.</span></a>
+[365ee5f] <a href="/shaxs/xorazmiy"><b>аль-Хорезми</b><span>783–850</span></a>
+[6f6c452] <a href="/shaxs/beruniy"><b>Беруни</b><span>973–1048</span></a>
+[2489a11] <a href="/shaxs/ibnsino"><b>Ибн Сина</b><span>980–1037</span></a>
+[a27924e] <a href="/amir-temur"><b>Амир Темур</b><span>1336–1405</span></a>
+[3a06694] <a href="/ulugbek"><b>Мирзо Улугбек</b><span>1394–1449</span></a>
+[bcc831b] <a href="/alisher-navoiy"><b>Алишер Навои</b><span>1441–1501</span></a>
+[479e385] <a href="/shaxs/bobur"><b>Бабур</b><span>1483–1530</span></a>
+[40136da] <a href="/shaxs/qodiriy"><b>Абдулла Кадыри</b><span>1894–1938</span></a>
+[a435a80] <a class="go" href="/muzey#shaxslar">Все 46 личностей</a>
+[8b21f06] Памятники
+[2e99757] <a href="/registon"><b>Площадь Регистан</b><span>Самарканд</span></a>
+[797c2bc] <a href="/obida/shohizinda"><b>Шахи-Зинда</b><span>Самарканд</span></a>
+[cec87c5] <a href="/obida/kalon"><b>Минарет Калян</b><span>Бухара</span></a>
+[c574c0d] <a href="/obida/ark"><b>Крепость Арк</b><span>Бухара</span></a>
+[a4a0c4f] <a href="/ichan-qala"><b>Ичан-Кала</b><span>Хива</span></a>
+[81e0bf9] <a href="/obida/oqsaroy"><b>Ак-Сарай</b><span>Шахрисабз</span></a>
+[686bb47] <a class="go" href="/muzey#obidalar">Все 18 памятников</a>
+[04fb4b8] Путь наследия Навои
+[429b2bd] Рабат-и Малик, источник Нурата и Сармишсай: история и 3D-модели на одной странице.
+[bf77f7b] <a class="btn" href="/navoiy">Откройте Навои</a>
+[3110fd9] Turon 3D
+[e5d8d30] Вращайте в трёх измерениях 13 памятников Самарканда, Бухары, Хивы, Шахрисабза, Навои и Ташкента.
+[1bf44ab] <a class="btn" href="/3d">Открыть 3D-модели</a>
+[d53445b] Turon Museum
+[7e7df9d] Прогуляйтесь по виртуальному залу среди старых фотографий, рукописей и карт или включите автоматическую экскурсию.
+[a5b974a] <a class="btn" href="/museum">Войти в музей</a>
+[80e13cc] Turon Edu
+[ac13327] 22 урока истории, тесты, электронные книги и готовые материалы для учителей.
+[01eb4b9] <a class="btn" href="/edu">Начать уроки</a>
+[2d56721] Проверьте свои знания
+[cf011b3] Тесты по эпохам покажут ваши слабые темы.
+[439df72] <a class="btn" href="/test">Начать тест</a>
+[b7d8985] Нижнее меню
+[f95d104] © 2026 Turon xotirasi. Можно использовать в образовательных целях.

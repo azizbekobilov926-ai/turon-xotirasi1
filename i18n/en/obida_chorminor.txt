@@ -1,0 +1,12 @@
+[0c1dbbb] Chor Minor | Turon xotirasi
+[69c9bc2] Chor Minor (Bukhara): a unique gatehouse with four minarets. Each tower has its own turquoise dome and decoration.
+[31f6f60] <a href="/">Home</a><span>›</span><a href="/katalog">Monuments</a><span>›</span><span aria-current="page">Chor Minor</span>
+[04498e2] Chor Minor
+[9db6644] A unique gatehouse with four minarets. Each tower has its own turquoise dome and decoration.
+[037e94b] Chor Minor is the entrance of a madrasa complex built in 1807 with funds from the wealthy merchant Khalif Niyazqul. The madrasa's other buildings have almost entirely disappeared.
+[faea4b3] Each of the four small towers is capped with a turquoise dome, and their decoration differs. They were not used for the call to prayer but served as architectural ornament and auxiliary rooms.
+[869201b] Spot the differences in the towers' decoration — one interpretation says they symbolise different religions, but this is unproven.
+[e7510cb] <span class="mono">Period</span><span>1807</span>
+[4fa38f5] <a class="card" href="/obida/orda"><span class="card__k">Monument</span><b>Khudayar Khan's Palace</b><span class="card__m">1860s–1870s</span>
+[b1563ed] </a><a class="card" href="/obida/ayozqala"><span class="card__k">Monument</span><b>Ayaz-Kala</b><span class="card__m">4th c. BC – 7th c. AD</span>
+[494b31a] Karakalpakstan

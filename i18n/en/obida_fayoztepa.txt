@@ -1,0 +1,15 @@
+[2600ed6] Fayaz Tepe | Turon xotirasi
+[92d649d] Fayaz Tepe (Termez): a Kushan-era Buddhist monastery and stupa. The sculpture of the Buddha with monks found here is one of Uzbekistan's rarest works of art…
+[81f947d] <a href="/">Home</a><span>›</span><a href="/katalog">Monuments</a><span>›</span><span aria-current="page">Fayaz Tepe</span>
+[5216c18] Monument · Termez
+[c10143b] Fayaz Tepe
+[f32084a] <span class="mono">1st–3rd centuries</span>
+[f267cd1] A Kushan-era Buddhist monastery and stupa. The sculpture of the Buddha with monks found here is one of Uzbekistan's rarest works of art.
+[3ca2052] Fayaz Tepe, within ancient Termez, has been studied since 1968 under the archaeologist L. Albaum. This Buddhist monastery was active in the 1st–3rd centuries.
+[5a8c014] The complex consisted of a sanctuary, monks' cells and service rooms. A free-standing stupa was later enclosed in a protective dome.
+[75b879d] The limestone Buddha sculpture and fragments of wall painting found here are important examples of Kushan art.
+[fa1dfc0] <span class="mono">Location</span><span>Termez</span>
+[4c381e7] <span class="mono">Period</span><span>1st–3rd centuries</span>
+[625c730] <a href="/muzey#xarita">Termez on the map →</a><a href="/maqola/budda-termiz">Article: Termez and the Kushans, the Buddhist road →</a><a href="/muzey#obidalar">Monument album →</a>
+[42507ea] <a class="card" href="/obida/bibixonim"><span class="card__k">Monument</span><b>Bibi-Khanym Mosque</b><span class="card__m">1399–1404</span>
+[0efcefd] </a><a class="card" href="/obida/mirarab"><span class="card__k">Monument</span><b>Mir-i Arab Madrasa</b><span class="card__m">1530–1536</span>

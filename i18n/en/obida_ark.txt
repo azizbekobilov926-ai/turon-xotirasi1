@@ -1,0 +1,24 @@
+[b500468] The Ark fortress | Turon xotirasi
+[92c5456] The Ark fortress (Bukhara): the fortified residence of Bukhara's rulers. A palace, mosque and government offices stand on an artificial mound; today it is a museum.
+[383bafd] <a href="/">Home</a><span>›</span><a href="/katalog">Monuments</a><span>›</span><span aria-current="page">The Ark fortress</span>
+[e12799e] Monument · Bukhara
+[0f251d1] The Ark fortress
+[f4e5763] <span class="mono">Antiquity to the 20th century</span>
+[174ae00] The fortified residence of Bukhara's rulers. A palace, mosque and government offices stand on an artificial mound; today it is a museum.
+[98d2354] History
+[1b6199f] The Ark is the oldest part of Bukhara. People lived here even before the Common Era; the fortress was destroyed and rebuilt several times.
+[a88f581] Layout
+[ec8c7e7] On the artificial mound stood the emir's palace, a throne room, a mosque, offices and storehouses. Much of it was destroyed in the assault of 1920.
+[aa5db60] See the western gate, the throne courtyard and the museum displays. The library of Ibn Sina's time is also associated with this site.
+[1688d9f] At a glance
+[d285b3c] <span class="mono">Location</span><span>Bukhara</span>
+[8c83958] <span class="mono">Period</span><span>Antiquity to the 20th century</span>
+[2db4299] <a href="/muzey#xarita">Bukhara on the map →</a><a href="/muzey#obidalar">Monument album →</a>
+[21e1dea] <a class="card" href="/obida/chorminor"><span class="card__k">Monument</span><b>Chor Minor</b><span class="card__m">1807</span>
+[01a667b] Bukhara
+[252aa6a] </a><a class="card" href="/obida/orda"><span class="card__k">Monument</span><b>Khudayar Khan's Palace</b><span class="card__m">1860s–1870s</span>
+[3c98e00] Kokand
+[9ac2786] </a><a class="card" href="/obida/islomxoja"><span class="card__k">Monument</span><b>Islam Khoja Minaret</b><span class="card__m">1908–1910</span>
+[250bddb] Khiva
+[9e060de] </a><a class="card" href="/obida/rabot"><span class="card__k">Monument</span><b>Rabat-i Malik</b><span class="card__m">1078–1079</span>
+[f09855f] Navoi region

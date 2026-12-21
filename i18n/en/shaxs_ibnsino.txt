@@ -1,0 +1,25 @@
+[2c3d5ec] Abu Ali ibn Sina (Avicenna) | Turon xotirasi
+[80524d8] Abu Ali ibn Sina (980–1037): physician and philosopher. His “Canon of Medicine” was Europe's main medical textbook for several centuries.
+[55d756d] <a href="/">Home</a><span>›</span><a href="/katalog">People</a><span>›</span><span aria-current="page">Abu Ali ibn Sina</span>
+[d0722fe] Abu Ali ibn Sina (Avicenna)
+[18eb21d] <span class="mono">980–1037</span><span>Karakhanid era</span>
+[9a90dc8] Physician and philosopher. His “Canon of Medicine” was Europe's main medical textbook for several centuries.
+[8087a40] Abu Ali al-Husayn ibn Abdallah ibn Sina was born in 980 in Afshana near Bukhara. His father was an official who had come from Balkh. By ten he knew the Quran by heart; he then studied logic, philosophy and medicine, and at 16–17 was already known as a skilled physician.
+[5423647] After the fall of the Samanids he moved to Gurganj; later, refusing to enter the service of Mahmud of Ghazni, he lived in the cities of Iran. In Hamadan he served as vizier and was also imprisoned. He died in Hamadan in 1037.
+[0309bb6] The “Canon of Medicine” has five books: general theory, simple drugs, diseases of the organs, general diseases and compound drugs. It also covers contagious diseases, diet, exercise and the effect of the mind on health.
+[e4db049] “The Book of Healing” is an encyclopedia of philosophy and the sciences. His philosophical tale “Hayy ibn Yaqzan” is also well known.
+[a67b742] As a physician he placed great weight on examining patients by the pulse and other signs, and on preventing disease. He also wrote on music, geology (how mountains form) and psychology. More than 400 works are attributed to him, and about 240 have survived.
+[2454334] His life fell in a time of changing dynasties, when scholars often moved from city to city in search of a patron.
+[dcbcc93] The “Canon” was translated into Latin in Europe in the 12th century and taught at universities for centuries. His mausoleum is in Hamadan.
+[3632e98] The Canon of Medicine
+[7fad41a] The Book of Healing
+[942f9cf] Danishnama
+[cdf1dad] <a href="/muzey#davr-qorax">The Karakhanid era on the timeline →</a><a href="/muzey#xarita">Bukhara on the map →</a>
+[b7ccbc3] <a href="/shaxs/beruniy">Abu Rayhan Biruni →</a><a href="/shaxs/koshgariy">Mahmud al-Kashgari →</a><a href="/shaxs/yusuf">Yusuf Khass Hajib →</a><a href="/shaxs/yugnakiy">Ahmad Yugnaki →</a><a href="/shaxs/yassaviy">Khoja Ahmad Yasawi →</a><a href="/shaxs/gijduvoniy">Abd al-Khaliq Gijduvani →</a>
+[cfbf00d] <a class="card" href="/shaxs/koshgariy"><span class="card__k">Historical figure</span><b>Mahmud al-Kashgari</b><span class="card__m">11th c.</span>
+[924cce1] Founder of Turkic linguistics, author of the “Diwan Lughat al-Turk”.
+[1d1f2c6] </a><a class="card" href="/shaxs/kubro"><span class="card__k">Historical figure</span><b>Najm al-Din Kubra</b><span class="card__m">1145–1221</span>
+[23ed9bb] Founder of the Kubrawiya Sufi order, a sheikh who died defending Urgench.
+[e8afa60] </a><a class="card" href="/shaxs/manguberdi"><span class="card__k">Historical figure</span><b>Jalal al-Din Manguberdi</b><span class="card__m">1199–1231</span>
+[34deb5b] The last Khwarazmshah, a commander who fought the Mongol invasion for ten years.
+[6a92b4b] </a><a class="card" href="/amir-temur"><span class="card__k">Historical figure</span><b>Amir Timur</b><span class="card__m">1336–1405</span>

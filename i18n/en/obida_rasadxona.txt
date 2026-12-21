@@ -1,0 +1,12 @@
+[6b69d3c] Ulugh Beg Observatory | Turon xotirasi
+[cf63561] Ulugh Beg Observatory (Samarkand): of the three-storey observatory on Kuhak hill, the underground part of a huge sextant aligned with the meridian survives…
+[f591ed0] <a href="/">Home</a><span>›</span><a href="/katalog">Monuments</a><span>›</span><span aria-current="page">Ulugh Beg Observatory</span>
+[41e7ea0] Ulugh Beg Observatory
+[20e9d04] <span class="mono">1420s</span>
+[a1d8f35] Ulugh Beg built the observatory in the 1420s. After his death the building was neglected and fell into ruin, and its site was forgotten for centuries. V. L. Vyatkin found it in 1908.
+[0f0992d] The building was round and three storeys high. Its main instrument was a huge arc built along the meridian; part of it survives because it was set underground in a stone trench.
+[caa6f62] Look at the degree markings on the arc. The museum next door has a model of the observatory and information about the “Zij”.
+[8e798ad] <span class="mono">Period</span><span>1420s</span>
+[ef371e5] <a href="/muzey#xarita">Samarkand on the map →</a><a href="/maqola/rasadxona">Article: Ulugh Beg's observatory, where the sky was measured →</a><a href="/muzey#obidalar">Monument album →</a>
+[f236a3f] <a class="card" href="/obida/shohizinda"><span class="card__k">Monument</span><b>Shah-i-Zinda</b><span class="card__m">11th–19th centuries</span>
+[0b44b75] </a><a class="card" href="/ichan-qala"><span class="card__k">Monument</span><b>Itchan Kala</b><span class="card__m">17th–19th centuries</span>

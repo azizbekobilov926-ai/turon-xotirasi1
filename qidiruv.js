@@ -3,6 +3,10 @@
    Indeksni yangilash: node tools/build-ai.js && node tools/build-search.js */
 (function () {
   'use strict';
+  // Tarjima: /ru/ va /en/ sahifalarida interfeys yozuvlari
+  var LANG = (document.documentElement.lang || 'uz').slice(0, 2);
+  var TR = {"ru": {"Sayt bo‘ylab qidiruv": "Поиск по сайту", "Sayt bo‘ylab qidirish": "Поиск по сайту", "Shaxs, obida, davr yoki atama…": "Личность, памятник, эпоха (на узбекском)…", "Qidiruv": "Поиск", "Yopish": "Закрыть", "Natijalar": "Результаты", "↑ ↓ tanlash · Enter ochish · Esc yopish": "↑ ↓ выбор · Enter открыть · Esc закрыть", "Turon AI’dan so‘rash →": "Спросить Turon AI →", "» — Turon AI’dan so‘rash →": "» — спросить Turon AI →", "Yuklanmoqda…": "Загрузка…", "Ko‘p qidiriladi": "Часто ищут", "Bo‘limlar": "Разделы", "» bo‘yicha sahifa topilmadi. ": "» — страниц не найдено. ", "Turon AI’dan so‘rab ko‘ring": "Спросите Turon AI", "Qidiruv ma’lumotini yuklab bo‘lmadi. Internetni tekshirib, qayta urinib ko‘ring.": "Не удалось загрузить данные поиска. Проверьте интернет и попробуйте снова.", "★ Saqlangan": "★ Сохранено", "☆ Saqlash": "☆ Сохранить", "Kabinetda ko‘rish": "Открыть в кабинете", "Kunduzgi rejim": "Дневной режим", "Tungi rejim": "Ночной режим", "Qidirish": "Поиск"}, "en": {"Sayt bo‘ylab qidiruv": "Site search", "Sayt bo‘ylab qidirish": "Search the site", "Shaxs, obida, davr yoki atama…": "Person, monument, era (in Uzbek)…", "Qidiruv": "Search", "Yopish": "Close", "Natijalar": "Results", "↑ ↓ tanlash · Enter ochish · Esc yopish": "↑ ↓ select · Enter open · Esc close", "Turon AI’dan so‘rash →": "Ask Turon AI →", "» — Turon AI’dan so‘rash →": "» — ask Turon AI →", "Yuklanmoqda…": "Loading…", "Ko‘p qidiriladi": "Popular", "Bo‘limlar": "Sections", "» bo‘yicha sahifa topilmadi. ": "» — no pages found. ", "Turon AI’dan so‘rab ko‘ring": "Try asking Turon AI", "Qidiruv ma’lumotini yuklab bo‘lmadi. Internetni tekshirib, qayta urinib ko‘ring.": "Could not load search data. Check your connection and try again.", "★ Saqlangan": "★ Saved", "☆ Saqlash": "☆ Save", "Kabinetda ko‘rish": "View in my account", "Kunduzgi rejim": "Light mode", "Tungi rejim": "Dark mode", "Qidirish": "Search"}};
+  function L(s) { return (TR[LANG] && TR[LANG][s]) || s; }
   if (window.__qx) return; window.__qx = 1;
 
   var TYPES = { b: 'Bo‘lim', s: 'Shaxs', d: 'Davr', y: 'Sulola', o: 'Obida', m: 'Maqola', h: 'Shahar', l: 'Atama', k: 'Sana', i: 'Muallif ishi', a: 'Arxiv' };
@@ -111,17 +115,17 @@
 
   var dlg, input, list, foot, aiLink, items = [], sel = -1, opener = null;
   function build() {
-    dlg = el('dialog', 'qx'); dlg.setAttribute('aria-label', 'Sayt bo‘ylab qidiruv');
+    dlg = el('dialog', 'qx'); dlg.setAttribute('aria-label', L('Sayt bo‘ylab qidiruv'));
     var bar = el('div', 'qx__bar'); bar.innerHTML = ICON;
     input = el('input'); input.type = 'search'; input.id = 'qx-in'; input.autocomplete = 'off'; input.spellcheck = false; input.enterKeyHint = 'go';
-    input.placeholder = 'Shaxs, obida, davr yoki atama…';
-    input.setAttribute('role', 'combobox'); input.setAttribute('aria-controls', 'qx-list'); input.setAttribute('aria-expanded', 'true'); input.setAttribute('aria-autocomplete', 'list'); input.setAttribute('aria-label', 'Qidiruv');
-    var x = el('button', 'qx__x', 'Yopish'); x.type = 'button'; x.addEventListener('click', close);
+    input.placeholder = L('Shaxs, obida, davr yoki atama…');
+    input.setAttribute('role', 'combobox'); input.setAttribute('aria-controls', 'qx-list'); input.setAttribute('aria-expanded', 'true'); input.setAttribute('aria-autocomplete', 'list'); input.setAttribute('aria-label', L('Qidiruv'));
+    var x = el('button', 'qx__x', L('Yopish')); x.type = 'button'; x.addEventListener('click', close);
     bar.appendChild(input); bar.appendChild(x);
-    list = el('ul', 'qx__list'); list.id = 'qx-list'; list.setAttribute('role', 'listbox'); list.setAttribute('aria-label', 'Natijalar');
+    list = el('ul', 'qx__list'); list.id = 'qx-list'; list.setAttribute('role', 'listbox'); list.setAttribute('aria-label', L('Natijalar'));
     foot = el('div', 'qx__foot');
-    var keys = el('span', 'qx__keys', '↑ ↓ tanlash · Enter ochish · Esc yopish');
-    aiLink = el('a', '', 'Turon AI’dan so‘rash →'); aiLink.href = '/ai';
+    var keys = el('span', 'qx__keys', L('↑ ↓ tanlash · Enter ochish · Esc yopish'));
+    aiLink = el('a', '', L('Turon AI’dan so‘rash →')); aiLink.href = '/ai';
     foot.appendChild(keys); foot.appendChild(aiLink);
     dlg.appendChild(bar); dlg.appendChild(list); dlg.appendChild(foot);
     document.body.appendChild(dlg);
@@ -145,20 +149,20 @@
   function render() {
     var q = input.value.trim();
     aiLink.href = '/ai' + (q ? '?q=' + encodeURIComponent(q) : '');
-    aiLink.textContent = q ? '«' + (q.length > 30 ? q.slice(0, 29) + '…' : q) + '» — Turon AI’dan so‘rash →' : 'Turon AI’dan so‘rash →';
+    aiLink.textContent = q ? '«' + (q.length > 30 ? q.slice(0, 29) + '…' : q) + L('» — Turon AI’dan so‘rash →') : L('Turon AI’dan so‘rash →');
     list.textContent = ''; items = []; sel = -1;
-    if (!data) { list.appendChild(el('li', 'qx__msg', 'Yuklanmoqda…')); return; }
+    if (!data) { list.appendChild(el('li', 'qx__msg', L('Yuklanmoqda…'))); return; }
     if (!q) {
-      list.appendChild(head('Ko‘p qidiriladi'));
+      list.appendChild(head(L('Ko‘p qidiriladi')));
       POPULAR.forEach(function (p) { var e = data.filter(function (d) { return d.t === p || d.t.indexOf(p) === 0; })[0]; if (e) list.appendChild(option(e, [])); });
-      list.appendChild(head('Bo‘limlar'));
+      list.appendChild(head(L('Bo‘limlar')));
       data.filter(function (d) { return d.k === 'b'; }).forEach(function (e) { list.appendChild(option(e, [])); });
     } else {
       var res = search(q), toks = norm(q).split(' ');
       if (!res.length) {
         var m = el('li', 'qx__msg'); m.setAttribute('role', 'presentation');
-        m.appendChild(document.createTextNode('«' + q + '» bo‘yicha sahifa topilmadi. '));
-        var a = el('a', '', 'Turon AI’dan so‘rab ko‘ring'); a.href = '/ai?q=' + encodeURIComponent(q); m.appendChild(a);
+        m.appendChild(document.createTextNode('«' + q + L('» bo‘yicha sahifa topilmadi. ')));
+        var a = el('a', '', L('Turon AI’dan so‘rab ko‘ring')); a.href = '/ai?q=' + encodeURIComponent(q); m.appendChild(a);
         list.appendChild(m);
       }
       res.forEach(function (e) { list.appendChild(option(e, toks)); });
@@ -190,7 +194,7 @@
     dlg.showModal(); document.documentElement.style.overflow = 'hidden';
     input.select(); render();
     load().then(render).catch(function () {
-      list.textContent = ''; var m = el('li', 'qx__msg', 'Qidiruv ma’lumotini yuklab bo‘lmadi. Internetni tekshirib, qayta urinib ko‘ring.'); list.appendChild(m);
+      list.textContent = ''; var m = el('li', 'qx__msg', L('Qidiruv ma’lumotini yuklab bo‘lmadi. Internetni tekshirib, qayta urinib ko‘ring.')); list.appendChild(m);
     });
   }
   function close() { if (dlg && dlg.open) dlg.close(); }
@@ -198,8 +202,8 @@
   // ---------- tugma ----------
   function button(extra) {
     var b = el('button', 'qx-btn' + (extra ? ' ' + extra : '')); b.type = 'button';
-    b.setAttribute('aria-label', 'Sayt bo‘ylab qidirish'); b.setAttribute('aria-keyshortcuts', mac ? 'Meta+K' : 'Control+K');
-    b.innerHTML = ICON + '<span>Qidirish</span><kbd>' + (mac ? '⌘K' : 'Ctrl K') + '</kbd>';
+    b.setAttribute('aria-label', L('Sayt bo‘ylab qidirish')); b.setAttribute('aria-keyshortcuts', mac ? 'Meta+K' : 'Control+K');
+    b.innerHTML = ICON + '<span>' + L('Qidirish') + '</span><kbd>' + (mac ? '⌘K' : 'Ctrl K') + '</kbd>';
     b.addEventListener('click', function () { open(b); });
     b.addEventListener('pointerenter', function () { load().catch(function () {}); }, { once: true });
     return b;
@@ -217,7 +221,7 @@
     var cur = function () { var t = R.getAttribute('data-theme'); return t || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'); };
     var sun = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>';
     var moon = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></svg>';
-    var sync = function () { var d = cur() === 'dark'; b.innerHTML = d ? sun : moon; b.setAttribute('aria-label', d ? 'Kunduzgi rejim' : 'Tungi rejim'); b.title = b.getAttribute('aria-label'); };
+    var sync = function () { var d = cur() === 'dark'; b.innerHTML = d ? sun : moon; b.setAttribute('aria-label', d ? L('Kunduzgi rejim') : L('Tungi rejim')); b.title = b.getAttribute('aria-label'); };
     b.addEventListener('click', function () { var t = cur() === 'dark' ? 'light' : 'dark'; R.setAttribute('data-theme', t); try { localStorage.setItem('turon-theme', t); } catch (e) {} sync(); });
     sync(); return b;
   }
@@ -240,7 +244,7 @@
     var u = location.pathname, t = h1.textContent.trim().replace(/\s+/g, ' ');
     var list = function () { try { return JSON.parse(localStorage.getItem('turon-saved')) || []; } catch (e) { return []; } };
     var b = el('button', 'qx-save'); b.type = 'button';
-    var sync = function () { var on = list().some(function (x) { return x.u === u; }); b.textContent = on ? '★ Saqlangan' : '☆ Saqlash'; b.setAttribute('aria-pressed', on); };
+    var sync = function () { var on = list().some(function (x) { return x.u === u; }); b.textContent = on ? L('★ Saqlangan') : L('☆ Saqlash'); b.setAttribute('aria-pressed', on); };
     b.addEventListener('click', function () {
       var l = list(), on = l.some(function (x) { return x.u === u; });
       l = on ? l.filter(function (x) { return x.u !== u; }) : l.concat([{ u: u, t: t, d: Date.now() }]);
@@ -248,7 +252,7 @@
       sync();
     });
     var wrap = el('p', 'qx-save-row'); wrap.appendChild(b);
-    var k = el('a', '', 'Kabinetda ko‘rish'); k.href = '/kabinet#saqlangan'; wrap.appendChild(k);
+    var k = el('a', '', L('Kabinetda ko‘rish')); k.href = '/kabinet#saqlangan'; wrap.appendChild(k);
     fix.parentNode.insertBefore(wrap, fix); sync();
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', saveBtn); else saveBtn();

@@ -1,0 +1,15 @@
+[ae8e2bb] Ak-Saray | Turon xotirasi
+[49e290c] Ak-Saray (Shahrisabz): Amir Timur's summer palace. Two pillars of its huge portal survive, and even they convey the scale of building in Timur's time.
+[0fee0e4] <a href="/">Home</a><span>›</span><a href="/katalog">Monuments</a><span>›</span><span aria-current="page">Ak-Saray</span>
+[ae7afa4] Monument · Shahrisabz
+[56a461b] Ak-Saray
+[7a40d88] Timur began building the Ak-Saray in 1380 in his home town of Shahrisabz, bringing in craftsmen from Khorezm as well. The Spanish envoy Clavijo saw it in 1404 and described its splendour.
+[0a8e1e3] Today two tower-like pillars of the main portal survive, about 38 metres high. The arch was more than 22 metres wide.
+[e73e0bf] Look at the inscriptions and geometric patterns in the tiles. The historic centre of Shahrisabz is on the UNESCO list.
+[f94a4ee] <span class="mono">Location</span><span>Shahrisabz</span>
+[2dc55b0] <span class="mono">Period</span><span>1380–1404</span>
+[d660652] <a href="/muzey#xarita">Shahrisabz on the map →</a><a href="/maqola/boburnoma">Article: The “Baburnama”, a ruler's candid memoirs →</a><a href="/muzey#obidalar">Monument album →</a>
+[3fc2978] <a class="card" href="/ichan-qala"><span class="card__k">Monument</span><b>Itchan Kala</b><span class="card__m">17th–19th centuries</span>
+[8c7d995] </a><a class="card" href="/obida/fayoztepa"><span class="card__k">Monument</span><b>Fayaz Tepe</b><span class="card__m">1st–3rd centuries</span>
+[313df76] Termez
+[0699679] </a><a class="card" href="/obida/bibixonim"><span class="card__k">Monument</span><b>Bibi-Khanym Mosque</b><span class="card__m">1399–1404</span>

@@ -1,0 +1,46 @@
+[2e8d98c] Mirzo Ulugh Beg (1394–1449) — ruler, astronomer and his observatory | Turon xotirasi
+[5d8f22f] Who was Ulugh Beg? Historical background on the ruler of Samarkand, author of the “Zij-i Gurgani”, his catalogue of 1,018 stars and the observatory on Kuhak hill.
+[adca856] <a href="/">Home</a><span>›</span><a href="/muzey#shaxslar">People</a><span>›</span><span aria-current="page">Mirzo Ulugh Beg</span>
+[1f57c65] Historical figure · Science
+[7704f6f] Mirzo Ulugh Beg
+[4091523] <span class="mono">1394–1449</span><span>Samarkand</span>
+[45e49a2] Mirzo Muhammad Taraghay Ulugh Beg was born on 22 March 1394 in the city of Soltaniyeh during one of Timur's campaigns. As a child he was brought up by his grandmother Saray Mulk Khanum. In 1409 he was appointed ruler of Mawarannahr.
+[0c3c1bf] After the death of his father Shah Rukh (1447) he was drawn into the struggle for the throne. His son Abd al-Latif rebelled and defeated him, and Ulugh Beg was killed in October 1449. He is buried in the Gur-e-Amir.
+[1e716c9] Having strengthened his independent rule in Samarkand from 1411, Ulugh Beg led several military campaigns; after his defeat near Sighnaq in 1427 he devoted more attention to science and public works.
+[a6368f8] He built madrasas in Samarkand, Bukhara and Gijduvan. At the observatory built in the 1420s the Sun, Moon, planets and stars were observed. The “Zij-i Gurgani” consists of a theoretical part and precise tables, and gives the coordinates of 1,018 stars.
+[fac70d4] His historical work “Tarikh-i arba' ulus” is devoted to the uluses of the Genghisids. Treatises on music are also attributed to him. In 1428 he carried out a monetary reform and renewed the copper coinage.
+[b9bf286] During the Timurid Renaissance Samarkand rose as a centre of science and Herat as a centre of art. At the same time, struggles within the dynasty weakened the state.
+[0c28f13] The “Zij” was published in Europe in the 17th century. When his tomb was opened in 1941, it was confirmed that he had been beheaded. A crater on the Moon bears his name.
+[2aebce0] The planetary and stellar tables of the “Zij” corrected Ptolemy's data with new observations.
+[0a79121] The observatory and its scholars
+[4978a27] In the 1420s Mirzo Ulugh Beg built a three-storey cylindrical building on a hill north-east of Samarkand. Its main instrument was a huge sextant set in the plane of the meridian, with a radius of about 40 metres. The instrument's great size allowed angles to be measured very precisely.
+[c7eba05] Scholars such as Qadi-zada al-Rumi, Ghiyath al-Din Jamshid al-Kashi and Ali Qushji worked at the observatory. Al-Kashi calculated π to 16 decimal places. Ali Qushji later moved to Istanbul and contributed to the growth of its scientific school.
+[9eb3271] The “Zij-i Gurgani”
+[c53e896] The results of the observations were collected in the “Zij-i Gurgani”. Its catalogue of 1,018 stars is one of the most accurate compiled from independent observations after Ptolemy, and was translated into Latin at Oxford in the 17th century.
+[9803272] Forgotten and rediscovered
+[37ee5c9] After Ulugh Beg was killed in 1449 the observatory was neglected and eventually demolished. In 1908 the archaeologist V. L. Vyatkin found its site using waqf documents. Today the underground arc of the sextant and the observatory museum welcome visitors.
+[8e06219] Madrasas and education
+[2ce9f73] Ulugh Beg built madrasas in Samarkand in 1417–1420, in Bukhara in 1417 and in Gijduvan in 1433. The portal of the Bukhara madrasa bears a hadith saying that seeking knowledge is the duty of every Muslim man and woman.
+[3101e94] A school of science
+[fb9683f] Scholars such as Qadi-zada al-Rumi, Ghiyath al-Din al-Kashi and Ali Qushji worked around him. Ali Qushji carried his teacher's scientific tradition on in Istanbul.
+[026bd70] <b>Did you know?</b><span>The length of the sidereal year determined by Ulugh Beg differs from the modern value by less than a minute.</span>
+[2251bf3] Monuments linked to Ulugh Beg
+[db91759] Of the three-storey observatory on Kuhak hill, the underground part of a huge sextant aligned with the meridian survives. V. L. Vyatkin found it in 1908.
+[059ef82] <b>Ulugh Beg Madrasa on the Registan</b><span class="mono">Samarkand, 1417–1420</span>
+[19c26f9] The oldest of the three madrasas on Registan Square.
+[003fc22] Who was Ulugh Beg?
+[1a3ccf0] The son of Shah Rukh and grandson of Amir Timur, a ruler and astronomer who governed Samarkand for almost forty years.
+[8fc6f20] How many stars are in the “Zij-i Gurgani”?
+[aea3e41] A catalogue of 1,018 stars.
+[cb03d3c] When was Ulugh Beg's observatory found?
+[aefcb37] In 1908 the archaeologist V. L. Vyatkin found its site using waqf documents.
+[f8046c7] <span class="mono">1394</span><span>Born</span>
+[68577ab] <span class="mono">1409–1449</span><span>Ruler of Samarkand</span>
+[609d333] <span class="mono">1417–1420</span><span>Ulugh Beg Madrasa on the Registan</span>
+[6caeae8] <span class="mono">1420s</span><span>Observatory built on Kuhak hill</span>
+[d0b73ef] <span class="mono">1449</span><span>Killed in a conspiracy</span>
+[94065a6] <span class="mono">1908</span><span>V. L. Vyatkin finds the observatory site</span>
+[946856b] Works
+[a7acf98] Zij-i Gurgani (Zij-i jadid-i Gurgani)
+[010b532] Tarikh-i arba' ulus
+[56772cd] <a href="/muzey#xronologiya">The Timurid era on the timeline →</a><a href="/muzey#maqolalar">Article on Ulugh Beg's observatory →</a>

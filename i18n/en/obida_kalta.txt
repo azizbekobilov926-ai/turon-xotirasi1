@@ -1,0 +1,10 @@
+[cd8d78d] Kalta Minor | Turon xotirasi
+[fbbc696] Kalta Minor (Khiva): an unfinished minaret begun by Muhammad Amin Khan. Its whole surface is covered with glazed tiles; the symbol of Itchan Kala.
+[7a92585] <a href="/">Home</a><span>›</span><a href="/katalog">Monuments</a><span>›</span><span aria-current="page">Kalta Minor</span>
+[04585ae] An unfinished minaret begun by Muhammad Amin Khan. Its whole surface is covered with glazed tiles; the symbol of Itchan Kala.
+[c189f5b] Muhammad Amin Khan of Khiva began building a huge minaret in 1851. When the khan was killed in 1855 the work stopped, and the minaret became known as “Kalta” (short).
+[8224c24] It is about 29 metres tall with a base more than 14 metres across. Unlike other minarets, its entire surface is covered with coloured glazed tiles.
+[094c77a] The turquoise, blue and white bands of tiles shimmer differently as the sun moves. The Muhammad Amin Khan madrasa stands beside the minaret.
+[a8ad7e6] <span class="mono">Period</span><span>1851–1855</span>
+[f279e18] <a href="/muzey#xarita">Khiva on the map →</a><a href="/maqola/jadidlar">Article: The Jadids, a struggle for enlightenment →</a><a href="/muzey#obidalar">Monument album →</a>
+[f74b72c] <a class="card" href="/obida/guriamir"><span class="card__k">Monument</span><b>Gur-e-Amir Mausoleum</b><span class="card__m">1403–1404</span>

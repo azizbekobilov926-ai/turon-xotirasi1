@@ -1,0 +1,13 @@
+[3626391] Rabat-i Malik | Turon xotirasi
+[b19279d] Rabat-i Malik (Navoi region): a Karakhanid-era caravanserai on the road between Bukhara and Samarkand. Its portal and a nearby sardoba cistern survive.
+[9b49ebf] <a href="/">Home</a><span>›</span><a href="/katalog">Monuments</a><span>›</span><span aria-current="page">Rabat-i Malik</span>
+[5f1af09] Monument · Navoi region
+[2beb03f] Rabat-i Malik
+[02560a4] A Karakhanid-era caravanserai on the road between Bukhara and Samarkand. Its portal and a nearby sardoba cistern survive.
+[96ad5f7] Rabat-i Malik means “the royal rabat”. It was built in the Karakhanid era, in 1078–1079, on the Bukhara–Samarkand road.
+[368a7bd] The strongly walled complex had space for travellers, merchants and their animals. Today the main portal and foundations survive; nearby is a covered reservoir, the sardoba.
+[b58bfaf] Look at the eight-pointed star pattern and inscriptions on the portal. It is one of the sites inscribed on the UNESCO list in 2023 as part of the “Silk Roads: Zarafshan–Karakum Corridor”.
+[de712ac] <span class="mono">Location</span><span>Navoi region</span>
+[9556794] <span class="mono">Period</span><span>1078–1079</span>
+[999c7a4] <a href="/muzey#obidalar">Monument album →</a>
+[55852cb] <a class="card" href="/obida/ayozqala"><span class="card__k">Monument</span><b>Ayaz-Kala</b><span class="card__m">4th c. BC – 7th c. AD</span>

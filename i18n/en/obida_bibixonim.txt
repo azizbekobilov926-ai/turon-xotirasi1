@@ -1,0 +1,14 @@
+[53eef8e] Bibi-Khanym Mosque | Turon xotirasi
+[c05a69f] Bibi-Khanym Mosque (Samarkand): the huge congregational mosque Amir Timur built after his Indian campaign. Its tall portal and turquoise domes show the scale of Timurid…
+[744833d] <a href="/">Home</a><span>›</span><a href="/katalog">Monuments</a><span>›</span><span aria-current="page">Bibi-Khanym Mosque</span>
+[bc8167c] Bibi-Khanym Mosque
+[49616c9] The huge congregational mosque Amir Timur built after his Indian campaign. Its tall portal and turquoise domes show the scale of Timurid architecture.
+[70a4888] On returning from his Indian campaign in 1399, Timur ordered a huge congregational mosque to be built in Samarkand. The chronicles record that craftsmen from many lands — and even elephants — were used in the construction.
+[0cd21f1] The complex consists of a portal, a large courtyard, the main mosque and two smaller mosques. Because of its enormous size the building soon began to decay; it was extensively restored in the 20th century.
+[5e08a20] The large stone stand in the middle of the courtyard was made to hold the Quran. The mosque's name became famous through legends about Saray Mulk Khanum.
+[d845787] <span class="mono">Location</span><span>Samarkand</span>
+[7ab9c06] <span class="mono">Period</span><span>1399–1404</span>
+[ac67a5b] <a href="/muzey#xarita">Samarkand on the map →</a><a href="/maqola/temur-davlati">Article: Timur's empire, government and building →</a><a href="/muzey#obidalar">Monument album →</a>
+[77dda60] <a class="card" href="/obida/mirarab"><span class="card__k">Monument</span><b>Mir-i Arab Madrasa</b><span class="card__m">1530–1536</span>
+[d0f5cf2] </a><a class="card" href="/obida/ark"><span class="card__k">Monument</span><b>The Ark fortress</b><span class="card__m">Antiquity to the 20th century</span>
+[ff1246c] </a><a class="card" href="/obida/chorminor"><span class="card__k">Monument</span><b>Chor Minor</b><span class="card__m">1807</span>

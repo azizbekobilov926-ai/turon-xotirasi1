@@ -1,0 +1,18 @@
+[f50cb35] Ayaz-Kala | Turon xotirasi
+[da540a5] Ayaz-Kala (Karakalpakstan): a group of ancient Khorezmian fortresses on a hill at the edge of the Kyzylkum. Notable for double walls and semicircular towers…
+[8202c24] <a href="/">Home</a><span>›</span><a href="/katalog">Monuments</a><span>›</span><span aria-current="page">Ayaz-Kala</span>
+[272f3bd] Monument · Karakalpakstan
+[b52fb0c] Ayaz-Kala
+[38632da] <span class="mono">4th c. BC – 7th c. AD</span>
+[2fe4e70] A group of ancient Khorezmian fortresses on a hill at the edge of the Kyzylkum. Notable for double walls and semicircular towers.
+[c0d4581] Ayaz-Kala is a group of three fortresses at the edge of the Kyzylkum. It was part of a system of strongholds that guarded the borders of ancient Khorezm against nomad raids.
+[2c03a1d] The hilltop fortress had a double wall, semicircular towers and arrow slits. The lower fortress dates from later centuries.
+[611b6dc] From the hill there is a view of the desert and Lake Ayazkul. Mud brick does not withstand rain, so do not walk on the walls.
+[0e1052f] <span class="mono">Location</span><span>Karakalpakstan</span>
+[e713446] <span class="mono">Period</span><span>4th c. BC – 7th c. AD</span>
+[50bb971] <a href="/maqola/tomaris-spitamen">Article: Tomyris and Spitamenes, the fight for freedom →</a><a href="/muzey#obidalar">Monument album →</a>
+[1d61556] <a class="card" href="/registon"><span class="card__k">Monument</span><b>Registan Square</b><span class="card__m">1417–1660</span>
+[9217fbd] Samarkand
+[76e40bf] </a><a class="card" href="/obida/kalon"><span class="card__k">Monument</span><b>Kalyan Minaret</b><span class="card__m">1127</span>
+[b658649] </a><a class="card" href="/obida/kalta"><span class="card__k">Monument</span><b>Kalta Minor</b><span class="card__m">1851–1855</span>
+[067de5d] </a><a class="card" href="/obida/guriamir"><span class="card__k">Monument</span><b>Gur-e-Amir Mausoleum</b><span class="card__m">1403–1404</span>

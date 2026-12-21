@@ -95,3 +95,16 @@ Bot `/bugun`, `/test`, `/qidir` buyruqlariga javob beradi va kanalga har kuni (T
 3. Redeploy qiling.
 
 Kalitlar qo‘shilmaguncha «Click orqali to‘lash» tugmasi muallifning Telegramiga yo‘naltiradi. To‘lov tugagach sizga «💳 Premium to‘landi, @username» xabari keladi — foydalanuvchini yopiq guruhga qo‘shasiz.
+
+## Ruscha va inglizcha sahifalar
+
+Bosh sahifa, 18 obida va 5 asosiy shaxs sahifasi (Amir Temur, Ulug‘bek, Navoiy, Bobur, Ibn Sino) `/ru/...` va `/en/...` manzillarida ham bor. Sarlavhada UZ · RU · EN almashtirgichi, `<head>`da hreflang havolalari turadi.
+
+Tarjimalar `i18n/ru/*.txt` va `i18n/en/*.txt` fayllarida: har bir yozuv `[id] matn` ko‘rinishida, `id` — o‘zbekcha bo‘lakning qisqa xeshi.
+
+O‘zbekcha sahifa o‘zgarganda:
+1. `node tools/i18n.js extract` — yangi yoki o‘zgargan bo‘laklar `i18n/_tarjimasiz.txt` ga yoziladi.
+2. Ularning tarjimasini tegishli `.txt` faylga `[id] tarjima` qilib qo‘shing (HTML teglarini o‘zgartirmang).
+3. `node tools/i18n.js build` — `ru/`, `en/` sahifalari va sitemap yangilanadi. Tarjimasi yo‘q bo‘lak o‘zbekcha qoladi.
+
+`ru/` va `en/` papkalaridagi fayllarni qo‘lda tahrirlamang — ular har safar qayta yasaladi.

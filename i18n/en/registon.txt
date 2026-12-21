@@ -1,0 +1,67 @@
+[d8da548] Registan Square, Samarkand — history, madrasas and eras | Turon xotirasi
+[480960d] When was the Registan built? The history and architectural significance of the Ulugh Beg (1417–1420), Sher-Dor (1619–1636) and Tilya-Kori (1646–1660) madrasas.
+[ff0569f] Main
+[54d825f] <b>Turon xotirasi</b></a>
+[b03156c] <a href="/muzey#xronologiya">Timeline</a><a href="/muzey#xarita">Map</a><a href="/muzey#shaxslar">People</a><a href="/muzey#obidalar">Monuments</a><a href="/muzey#maqolalar">Articles</a>
+[3b1ae72] Breadcrumb
+[d9cecd8] <a href="/">Home</a><span>›</span><a href="/muzey#obidalar">Monuments</a><span>›</span><span aria-current="page">Registan Square</span>
+[565a01c] Monument · Samarkand
+[d5fe82c] Registan Square
+[f77feb9] <span class="mono">1417–1660</span><span>Samarkand</span>
+[6ede330] Three madrasas: Ulugh Beg (1417–1420), Sher-Dor (1619–1636) and Tilya-Kori (1646–1660). With its portals, minarets and turquoise domes, it is the most famous ensemble of Central Asian urban architecture.
+[6d93ff0] Three madrasas, three eras
+[0bcfe96] The Registan ensemble took shape over more than two centuries. The Ulugh Beg madrasa (1417–1420) came first. Almost two and a half centuries later the Sher-Dor madrasa (1619–1636) was built opposite it, and the Tilya-Kori madrasa (1646–1660) beside them.
+[d884c6c] “Registan” means “sandy place”: “reg” is sand. The “tilla” in Tilya-Kori means gold; this madrasa is famous for the gilded patterns of its interior.
+[b68526c] The Timurid era: the Ulugh Beg madrasa
+[7c33ce3] In the century when Shah Rukh ruled from Herat and Ulugh Beg from Samarkand, astronomy, miniature painting and poetry flourished. The Ulugh Beg madrasa was built on the Registan in 1417–1420, and an observatory rose on Kuhak hill in the 1420s.
+[38af069] The khanate era: Sher-Dor and Tilya-Kori
+[7b54a6f] Although the region was divided between the states of Bukhara, Khiva and Kokand, masterpieces such as Sher-Dor and Tilya-Kori on the Registan were created in this period.
+[245f0ec] Three madrasas
+[cb42329] The star patterns on the portal of the Ulugh Beg madrasa (1417–1420) allude to astronomy.
+[160ec4b] The Sher-Dor madrasa (1619–1636) and the Tilya-Kori madrasa (1646–1660) were built under Yalangtush Bahadur, governor of Samarkand. The Sher-Dor portal shows lions and the sun; the name Tilya-Kori means “decorated with gold”.
+[234a402] Restoration
+[5e36907] Damaged by earthquakes and time, the buildings were extensively restored in the 20th century. In 2001 Samarkand was inscribed on the UNESCO World Heritage List.
+[2aa26cf] What to look for
+[d0dda56] Look at the stars on the portal of the Ulugh Beg madrasa, the tiger-lions and sun on Sher-Dor, and the gilding inside the dome of the Tilya-Kori mosque.
+[3190881] <b>Did you know?</b><span>Samarkand arose on the Afrasiab hill in the 8th–7th centuries BC; its 2,750th anniversary was celebrated in 2007.</span>
+[e9d56c1] Other monuments of Samarkand
+[d5d80e1] <b>Ulugh Beg Observatory</b><span class="mono">Samarkand, 1420s</span>
+[2857ff7] Of the three-storey observatory on Kuhak hill, the underground part of a huge sextant aligned with the meridian survives.
+[1755b61] <b>Shah-i-Zinda</b><span class="mono">Samarkand, 11th–19th centuries</span>
+[0bc56be] A street of mausoleums that grew up around the tomb of Qusam ibn Abbas. It holds the finest examples of Timurid tilework.
+[7c80e15] <b>Gur-e-Amir Mausoleum</b><span class="mono">Samarkand, 1403–1404</span>
+[320fb7e] Originally built for Timur's grandson Muhammad Sultan, it later became the Timurid family tomb.
+[f47c5cb] Questions and answers
+[e11b263] When was Registan Square built?
+[70ea0b5] The ensemble took shape between 1417 and 1660: the Ulugh Beg madrasa in 1417–1420, Sher-Dor in 1619–1636 and Tilya-Kori in 1646–1660.
+[73d117f] How many madrasas are on the Registan?
+[b208086] Three: Ulugh Beg, Sher-Dor and Tilya-Kori.
+[19de3fd] Where is the Registan?
+[c97e7eb] In the city of Samarkand, Uzbekistan.
+[70bdbfe] Key dates
+[2f1674e] <span class="mono">1417–1420</span><span>Ulugh Beg madrasa</span>
+[4c16ce1] <span class="mono">1619–1636</span><span>Sher-Dor madrasa</span>
+[e4c4f58] <span class="mono">1646–1660</span><span>Tilya-Kori madrasa</span>
+[e33535a] <span class="mono">2001</span><span>Historic centre of Samarkand on the UNESCO list</span>
+[8eb9b01] At a glance
+[8d92706] Location: Samarkand
+[bbd8cfa] Built: 1417–1660
+[70ae18e] Coordinates: 39°39′ N · 66°58′ E
+[eac29e0] Ensemble: the Ulugh Beg, Sher-Dor and Tilya-Kori madrasas
+[d8e9041] See on the site
+[0f9ded2] <a href="/muzey#xarita">Samarkand on the map →</a><a href="/muzey#obidalar">Monument album →</a>
+[34419e3] Found a mistake or inaccuracy? <a href="https://t.me/Obilov06" rel="noopener" target="_blank">Message the author on Telegram</a> and we will fix it.
+[eb3e4b9] Read next
+[59fecef] <a class="card" href="/amir-temur"><span class="card__k">Historical figure</span><b>Amir Timur</b><span class="card__m">1336–1405</span>
+[bea24f9] Sahib-Qiran, founder of an empire with its capital at Samarkand, and a great commander.
+[4d3ad2a] </a>
+<a class="card" href="/ulugbek"><span class="card__k">Historical figure</span><b>Mirzo Ulugh Beg</b><span class="card__m">1394–1449</span>
+[628eba3] Ruler and astronomer: he built an observatory and compiled a catalogue of 1,018 stars.
+[7222990] </a>
+<a class="card" href="/alisher-navoiy"><span class="card__k">Historical figure</span><b>Alisher Navoi</b><span class="card__m">1441–1501</span>
+[1264267] Founder of classical Uzbek literature, author of the “Khamsa”, statesman and patron.
+[5a7cc0c] </a>
+<a class="card" href="/ichan-qala"><span class="card__k">Monument</span><b>Itchan Kala</b><span class="card__m">17th–19th centuries</span>
+[ebd20b1] The walled inner city; in 1990 it became the first site in Uzbekistan on the UNESCO list.
+[38b6d98] <span>© 2026 Turon xotirasi. Free to use for educational purposes.</span>
+  <span>Content is based on the works of Narshakhi, Biruni, Yazdi, Babur, Abu al-Ghazi and academic publications. <a href="/muzey#loyiha">Sources</a></span>

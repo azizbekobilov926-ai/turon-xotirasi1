@@ -1,0 +1,14 @@
+[18a7600] Khudayar Khan's Palace | Turon xotirasi
+[e77ddec] Khudayar Khan's Palace (Kokand): the palace of Khudayar Khan of Kokand. Its portal of coloured tiles and painted rooms show the skill of Fergana's craftsmen.
+[a9815b8] <a href="/">Home</a><span>›</span><a href="/katalog">Monuments</a><span>›</span><span aria-current="page">Khudayar Khan's Palace</span>
+[0b784e9] Monument · Kokand
+[5aec1be] Khudayar Khan's Palace
+[252fe65] <span class="mono">1860s–1870s</span>
+[677d74b] The palace of Khudayar Khan of Kokand. Its portal of coloured tiles and painted rooms show the skill of Fergana's craftsmen.
+[ca997b0] Built in the 1860s–1870s, Khudayar Khan's Palace was the last palace of the Kokand khans. The khanate was abolished a few years later.
+[5a30d38] The palace stood on a high plinth and had many courtyards and more than a hundred rooms; part of it survives today and serves as a museum.
+[fdaf51f] The many-coloured tiles of the portal, the painted ceilings and the carved ganch plaster show the mastery of the Fergana school.
+[ac138d9] <span class="mono">Location</span><span>Kokand</span>
+[454070a] <span class="mono">Period</span><span>1860s–1870s</span>
+[8517a4e] <a href="/muzey#xarita">Kokand on the map →</a><a href="/maqola/uch-xonlik">Article: The three khanates, Bukhara, Khiva and Kokand →</a><a href="/muzey#obidalar">Monument album →</a>
+[5c96c01] <a class="card" href="/obida/islomxoja"><span class="card__k">Monument</span><b>Islam Khoja Minaret</b><span class="card__m">1908–1910</span>

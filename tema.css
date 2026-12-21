@@ -57,3 +57,16 @@ body{margin:0}
 .water{fill:#A9C3DA}
 :root[data-theme="dark"] .water{fill:#1F3B5E}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .water{fill:#1F3B5E}}
+
+/* Til almashtirgich (UZ · RU · EN) */
+.langs{display:flex;gap:.1rem;align-items:center;font:600 .82rem/1 var(--body,var(--f-body));order:5}
+.langs a{color:#C9D3E8;text-decoration:none;padding:.5rem .35rem;min-width:30px;text-align:center;border-radius:2px;letter-spacing:.04em}
+.langs a:hover{color:#fff}
+.langs a[aria-current]{color:#fff;box-shadow:inset 0 -2px 0 var(--ochre)}
+@media (max-width:720px){
+  .top__in:has(>.tema-btn){column-gap:.5rem}
+  .top__in:has(>.tema-btn)>nav:not(.langs){width:auto;flex:1 1 calc(100% - 130px);min-width:0}
+  .top__in:has(>.tema-btn)>nav.langs{order:6;flex:none;width:auto;margin-left:.3rem;gap:.1rem;overflow:visible;padding:0}
+  .top__in>.langs a{padding:.55rem .3rem;min-width:28px}
+}
+.top .langs{gap:.1rem}

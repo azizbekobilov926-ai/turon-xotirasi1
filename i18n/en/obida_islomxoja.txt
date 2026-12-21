@@ -1,0 +1,13 @@
+[712a70a] Islam Khoja Minaret | Turon xotirasi
+[90af996] Islam Khoja Minaret (Khiva): the tallest minaret in Khiva. The complex named after the vizier Islam Khoja consists of a madrasa and a minaret.
+[60d85e7] <a href="/">Home</a><span>›</span><a href="/katalog">Monuments</a><span>›</span><span aria-current="page">Islam Khoja Minaret</span>
+[81bb356] Islam Khoja Minaret
+[46da934] The tallest minaret in Khiva. The complex named after the vizier Islam Khoja consists of a madrasa and a minaret.
+[0d9b51b] Islam Khoja was grand vizier to Isfandiyar Khan of Khiva, a reformer who tried to open schools, a hospital and a post office. The complex was built in 1908–1910.
+[991cf5e] Sources give the minaret's height as anywhere from 45 to 56 metres. It tapers towards the top and is decorated with bands of tiles.
+[8c0e147] From the top you get one of the best views of Itchan Kala.
+[0d6407a] <span class="mono">Location</span><span>Khiva</span>
+[23516db] <span class="mono">Period</span><span>1908–1910</span>
+[cd38bb0] <a href="/muzey#xarita">Khiva on the map →</a><a href="/muzey#obidalar">Monument album →</a>
+[4eb9af1] <a class="card" href="/obida/rabot"><span class="card__k">Monument</span><b>Rabat-i Malik</b><span class="card__m">1078–1079</span>
+[b006962] </a><a class="card" href="/registon"><span class="card__k">Monument</span><b>Registan Square</b><span class="card__m">1417–1660</span>

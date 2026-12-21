@@ -1,6 +1,18 @@
 {
   "rewrites": [
     {
+      "source": "/:l(ru|en)",
+      "destination": "/:l/index.html"
+    },
+    {
+      "source": "/:l(ru|en)/:d(shaxs|obida)/:id",
+      "destination": "/:l/:d/:id.html"
+    },
+    {
+      "source": "/:l(ru|en)/:p",
+      "destination": "/:l/:p.html"
+    },
+    {
       "source": "/premium",
       "destination": "/premium.html"
     },

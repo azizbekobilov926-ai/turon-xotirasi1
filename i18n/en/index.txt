@@ -1,0 +1,92 @@
+[f50b4c7] Turon xotirasi — History of Central Asia: eras, map, archive and Turon AI
+[9e122e1] From Teshik-Tash cave to independence: eras, an interactive map, an archive of old photographs, historical figures, monuments and Turon AI.
+[651c4bc] Turon xotirasi
+[122ba08] <a class="skip" href="#asosiy">Skip to main content</a>
+[975b375] Main menu
+[6ed7087] Turon xotirasi</a>
+[92eba10] <a href="/muzey#xronologiya">History</a><a href="/xarita">Map</a><a href="/arxiv">Archive</a><a href="/3d">3D</a><a href="/museum">Virtual museum</a><a href="/edu">Edu</a><a href="/ai">Turon AI</a><a href="/test">Quiz</a>
+[2cd7d17] More
+[99e68e2] <a href="/muzey#shaxslar">People</a><a href="/muzey#obidalar">Monuments</a><a href="/muzey#maqolalar">Articles</a><a href="/bugun">On this day</a><a href="/lugat">Glossary</a><a href="/navoiy">Navoi</a><a href="/katalog">Catalogue</a><a href="/muallif">Author's works</a><a href="/premium">Premium</a><a href="/kabinet">My account</a><a href="/muzey#loyiha">About</a>
+[378beb1] Light or dark mode
+[e4bc645] Menu
+[41cb488] Mobile menu
+[2cbe576] <a href="/muzey#xronologiya">History</a><a href="/xarita">Map</a><a href="/arxiv">Archive</a><a href="/3d">3D</a><a href="/museum">Virtual museum</a><a href="/edu">Edu</a><a href="/ai">Turon AI</a><a href="/test">Quiz</a><a href="/muzey#shaxslar">People</a><a href="/muzey#obidalar">Monuments</a><a href="/muzey#maqolalar">Articles</a><a href="/bugun">On this day</a><a href="/lugat">Glossary</a><a href="/navoiy">Navoi</a><a href="/katalog">Catalogue</a><a href="/muallif">Author's works</a><a href="/premium">Premium</a><a href="/kabinet">My account</a><a href="/muzey#loyiha">About</a>
+[34cd226] The history of Central Asia from Teshik-Tash cave to independence: eras, maps, old photographs and great figures in one place.
+[c8427d8] Have a history question?
+[7174ec9] When was Ulugh Beg born?
+[e63dc6d] Ask
+[6046a5a] For example: <a href="/ai?q=Somoniylar%20davlati%20haqida">The Samanid state</a>, <a href="/ai?q=Beruniy%20kim%3F">Who was Biruni?</a>, <a href="/ai?q=Mustaqillik%20qachon%20e%E2%80%99lon%20qilingan%3F">Independence date</a> (Turon AI answers in Uzbek)
+[7863683] The Shah-i-Zinda passage in Samarkand, three men sitting under an arch
+[c8377cd] Shah-i-Zinda, Samarkand. Colour photograph by S. M. Prokudin-Gorsky, 1905–1915. <a href="/arxiv">View in the archive</a>
+[099275e] Choose an era
+[3b6977e] 22 eras in order. Tap one to open its events and the people of that time.
+[e0610f4] Ancient world
+[baebfdc] <a href="/muzey#davr-tosh"><b>Stone Age</b><span>c. 1 million BC</span></a>
+[945ac66] <a href="/muzey#davr-bronza"><b>Bronze Age</b><span>3rd millennium BC</span></a>
+[868ea6e] <a href="/muzey#davr-ilkdavlat"><b>Early states</b><span>9th c. BC</span></a>
+[a5cb6da] <a href="/muzey#davr-ahamoniy"><b>Achaemenids</b><span>6th c. BC</span></a>
+[bdf8ce9] <a href="/muzey#davr-iskandar"><b>Alexander's campaign</b><span>329 BC</span></a>
+[ca79d35] <a href="/muzey#davr-yunon"><b>Greco-Bactria and Kangju</b><span>3rd c. BC</span></a>
+[f51655d] <a href="/muzey#davr-kushon"><b>Kushans</b><span>1st c.</span></a>
+[e6d5b13] <a href="/muzey#davr-eftal"><b>Hephthalites</b><span>5th c.</span></a>
+[dd8cc11] Middle Ages
+[ea727c2] <a href="/muzey#davr-turk"><b>Turkic Khaganate</b><span>6th c.</span></a>
+[dcbdf3f] <a href="/muzey#davr-arab"><b>Arab Caliphate</b><span>8th c.</span></a>
+[b3de7df] <a href="/muzey#davr-somoniy"><b>Samanids</b><span>819</span></a>
+[2b9b9fe] <a href="/muzey#davr-qorax"><b>Karakhanids</b><span>999</span></a>
+[68e0014] <a href="/muzey#davr-xorazmshoh"><b>Khwarazmshahs</b><span>1097</span></a>
+[5104e62] <a href="/muzey#davr-mogul"><b>Chagatai Ulus</b><span>1220</span></a>
+[36d8492] <a href="/muzey#davr-temur"><b>Amir Timur</b><span>1370</span></a>
+[eb3837b] <a href="/muzey#davr-temuriy"><b>Timurids</b><span>1405</span></a>
+[f0954ee] <a href="/muzey#davr-shayboniy"><b>Shaybanids</b><span>1500</span></a>
+[7578d9d] Early modern period
+[406ae3d] <a href="/muzey#davr-xonlik"><b>Three khanates</b><span>16th c.</span></a>
+[e56b4d2] <a href="/muzey#davr-rossiya"><b>Russian conquest</b><span>1865</span></a>
+[0bfeb0d] Modern period
+[5d92024] <a href="/muzey#davr-jadid"><b>Jadids</b><span>late 19th c.</span></a>
+[862c682] <a href="/muzey#davr-sovet"><b>Soviet period</b><span>1924</span></a>
+[d901c8d] <a href="/muzey#davr-mustaqil"><b>Independence</b><span>1991</span></a>
+[4cfeef9] Turon Map
+[ec54ad5] States, battles, cities and the Great Silk Road. Move the year slider and watch the borders change.
+[b1dbe7a] Turon Archive
+[b4f9963] Manuscripts, old photographs, maps and scholarly articles, each with its source.
+[261cb55] Dome of the Sher-Dor madrasa
+[574e001] Students in Samarkand
+[0f93dc3] Melon seller
+[392f2e5] <a class="go" href="/arxiv">Open the archive</a>
+[d8d2a8c] People
+[7259f12] <a href="/shaxs/tomaris"><b>Tomyris</b><span>6th c. BC</span></a>
+[365ee5f] <a href="/shaxs/xorazmiy"><b>al-Khwarizmi</b><span>783–850</span></a>
+[6f6c452] <a href="/shaxs/beruniy"><b>Biruni</b><span>973–1048</span></a>
+[2489a11] <a href="/shaxs/ibnsino"><b>Ibn Sina (Avicenna)</b><span>980–1037</span></a>
+[a27924e] <a href="/amir-temur"><b>Amir Timur</b><span>1336–1405</span></a>
+[3a06694] <a href="/ulugbek"><b>Mirzo Ulugh Beg</b><span>1394–1449</span></a>
+[bcc831b] <a href="/alisher-navoiy"><b>Alisher Navoi</b><span>1441–1501</span></a>
+[479e385] <a href="/shaxs/bobur"><b>Babur</b><span>1483–1530</span></a>
+[40136da] <a href="/shaxs/qodiriy"><b>Abdulla Qodiriy</b><span>1894–1938</span></a>
+[a435a80] <a class="go" href="/muzey#shaxslar">All 46 people</a>
+[8b21f06] Monuments
+[2e99757] <a href="/registon"><b>Registan Square</b><span>Samarkand</span></a>
+[797c2bc] <a href="/obida/shohizinda"><b>Shah-i-Zinda</b><span>Samarkand</span></a>
+[cec87c5] <a href="/obida/kalon"><b>Kalyan Minaret</b><span>Bukhara</span></a>
+[c574c0d] <a href="/obida/ark"><b>The Ark fortress</b><span>Bukhara</span></a>
+[a4a0c4f] <a href="/ichan-qala"><b>Itchan Kala</b><span>Khiva</span></a>
+[81e0bf9] <a href="/obida/oqsaroy"><b>Ak-Saray</b><span>Shahrisabz</span></a>
+[686bb47] <a class="go" href="/muzey#obidalar">All 18 monuments</a>
+[04fb4b8] Navoi heritage trail
+[429b2bd] Rabat-i Malik, the Nurata spring and Sarmishsay: their history and 3D models on one page.
+[bf77f7b] <a class="btn" href="/navoiy">Discover Navoi</a>
+[3110fd9] Turon 3D
+[e5d8d30] Rotate 13 monuments of Samarkand, Bukhara, Khiva, Shahrisabz, Navoi and Tashkent in three dimensions.
+[1bf44ab] <a class="btn" href="/3d">Open 3D models</a>
+[d53445b] Turon Museum
+[7e7df9d] Walk through a virtual hall of old photographs, manuscripts and maps, or start the automatic tour.
+[a5b974a] <a class="btn" href="/museum">Enter the museum</a>
+[80e13cc] Turon Edu
+[ac13327] 22 history lessons, quizzes, e-books and ready-made materials for teachers.
+[01eb4b9] <a class="btn" href="/edu">Start the lessons</a>
+[2d56721] Test your knowledge
+[cf011b3] Quizzes by era show you your weak topics.
+[439df72] <a class="btn" href="/test">Start the quiz</a>
+[b7d8985] Bottom menu
+[f95d104] © 2026 Turon xotirasi. Free to use for educational purposes.
