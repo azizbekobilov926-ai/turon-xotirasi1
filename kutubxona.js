@@ -2,7 +2,7 @@
 (function () {
   'use strict';
   var K = window.KUTUB, $ = function (id) { return document.getElementById(id); };
-  var DAVR = { ilkdavlat: 'Ilk davlatlar', ahamoniy: 'Ahamoniylar', iskandar: 'Iskandar yurishi', yunon: 'Yunon-Baqtriya va Qang‘', turk: 'Turk xoqonligi', arab: 'Arab xalifaligi', somoniy: 'Somoniylar', qorax: 'Qoraxoniylar', mogul: 'Mo‘g‘ullar', temur: 'Amir Temur', temuriy: 'Temuriylar', shayboniy: 'Shayboniylar', xonlik: 'Uch xonlik', rossiya: 'Rossiya imperiyasi', jadid: 'Jadidlar' };
+  var DAVR = { ilkdavlat: 'Ilk davlatlar', ahamoniy: 'Ahamoniylar', iskandar: 'Iskandar yurishi', yunon: 'Yunon-Baqtriya va Qang‘', kushon: 'Kushonlar', eftal: 'Eftaliylar', turk: 'Turk xoqonligi', arab: 'Arab xalifaligi', somoniy: 'Somoniylar', qorax: 'Qoraxoniylar', xorazmshoh: 'Xorazmshohlar', mogul: 'Mo‘g‘ullar', temur: 'Amir Temur', temuriy: 'Temuriylar', shayboniy: 'Shayboniylar', xonlik: 'Uch xonlik', rossiya: 'Rossiya imperiyasi', jadid: 'Jadidlar', sovet: 'Sovet davri', mustaqil: 'Mustaqillik davri' };
   function el(tag, cls, text) { var x = document.createElement(tag); if (cls) x.className = cls; if (text != null) x.textContent = text; return x; }
   function norm(s) { return String(s || '').toLowerCase().replace(/[‘’ʻʼ'`]/g, '').replace(/[«»"]/g, ''); }
   function link(name, href) {
