@@ -17,6 +17,10 @@
       "destination": "/premium.html"
     },
     {
+      "source": "/gid",
+      "destination": "/gid.html"
+    },
+    {
       "source": "/reyting",
       "destination": "/reyting.html"
     },

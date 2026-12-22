@@ -15,6 +15,7 @@ Sayt: https://turon-xotirasi1.vercel.app/
 | Turon 3D | `/3d` | 13 ta obidaning soddalashtirilgan, taxminiy 3D modeli |
 | Turon Museum | `/museum` | 6 zalli virtual muzey, 37 eksponat |
 | Turon Edu | `/edu` | 22 dars, testlar, elektron kitoblar, videodarslar, o‘qituvchilar uchun materiallar |
+| Virtual gid | `/gid` | Sayyohlar uchun 18 obida: UZ/RU/EN, ovozli o‘qish, xarita havolasi |
 | Test | `/test` | Tarix bo‘yicha 175 savol |
 
 ## Texnologiya
@@ -46,6 +47,8 @@ Oddiy HTML, CSS va JavaScript, tashqi kutubxonasiz. 3D va muzey WebGL2 da ishlay
   `node tools/build-search.js && node tools/build-offline.js && node tools/build-bot.js`
 - Oflayn rejimdagi eski fayllarni hammada yangilash kerak bo‘lsa: `sw.js` dagi `VERSION` ni o‘zgartiring.
 - Videodars qo‘shish: `edu-video.js`
+
+- Obida matni o‘zgarganda virtual gidni yangilang: `node tools/build-gid.js`
 
 ## Turon AI
 

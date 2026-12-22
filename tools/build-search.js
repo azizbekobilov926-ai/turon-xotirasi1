@@ -35,6 +35,7 @@ const add = (t, sub, url, type, keys) => {
   ['Tarixiy manbalar kutubxonasi', 'Yozma manbalar, qo‘lyozmalar, xaritalar, ishonchli resurslar', '/kutubxona', 'kutubxona manba manbalar qolyozma xarita ishonchli referat iqtibos'],
   ['Katalog', 'Barcha sahifalar ro‘yxati', '/katalog', 'katalog royxat barcha'],
   ['Muallif ishlari', 'Ilmiy maqolalar va qo‘llanmalar (PDF)', '/muallif', 'muallif ilmiy ish maqola pdf'],
+  ['Virtual gid — sayyohlar uchun', 'Obidalar haqida uch tilda, audio va xarita', '/gid', 'gid gide guide sayyoh turist экскурсия гид'],
   ['Turon Premium', 'Imtihonga tayyorlov: haftalik sinov va tahlil', '/premium', 'premium tarif imtihon abituriyent'],
   ['Oylik reyting', 'Har kuni 10 savol; eng yaxshi o‘quvchilarga 1 oy bepul Premium', '/reyting', 'reyting daftarcha ball orin golib sovrin musobaqa'],
   ['Kabinet — natijalarim', 'Test natijalari, o‘zlashtirilgan darslar, saqlangan sahifalar, oflayn saqlash', '/kabinet', 'kabinet profil natija saqlangan oflayn internetsiz'],
