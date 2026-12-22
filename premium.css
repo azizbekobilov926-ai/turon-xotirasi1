@@ -29,3 +29,5 @@ main{padding-bottom:4rem}
 .pay{display:grid;gap:.45rem;margin:1rem 0 .4rem}.pay label{font-weight:700}.pay label small{font-weight:400;color:var(--mute)}
 .pay input{font:inherit;padding:.7rem .8rem;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:2px;min-height:44px}
 .pay .btn{min-height:44px}.pay-msg{padding:.7rem .9rem;border-left:3px solid var(--ochre);background:var(--card);margin:.6rem 0}.pay-msg.ok{border-color:var(--feruza)}
+
+.soon-h{font-size:1.4rem;margin-top:2rem}.soon{list-style:disc;padding-left:1.2rem;line-height:1.7;max-width:760px}
