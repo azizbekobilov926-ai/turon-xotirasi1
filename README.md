@@ -96,6 +96,19 @@ Bot `/bugun`, `/test`, `/qidir` buyruqlariga javob beradi va kanalga har kuni (T
 
 Kalitlar qo‘shilmaguncha «Click orqali to‘lash» tugmasi muallifning Telegramiga yo‘naltiradi. To‘lov tugagach sizga «💳 Premium to‘landi, @username» xabari keladi — foydalanuvchini yopiq guruhga qo‘shasiz.
 
+## Reyting
+
+`/reyting`: o‘quvchi ism va Telegram nomi bilan qo‘shiladi, kuniga bitta 10 savollik test topshiradi. Savollarni `api/reyting.js` tanlaydi va tekshiradi. Oy oxirida eng yaxshilar 1 oylik bepul Premium oladi. Baza ulanmaguncha sahifada «Reyting tez orada ishga tushadi» yozuvi turadi.
+
+1. Vercel → Project → Storage → Create Database → **Upstash for Redis** (bepul tarif yetadi) → loyihaga ulang. `KV_REST_API_URL` va `KV_REST_API_TOKEN` o‘zi qo‘shiladi.
+2. Settings → Environment Variables:
+   - `REYTING_ADMIN_KEY` — muallif paneli paroli, uzun tasodifiy so‘z
+   - `REYTING_GOLIB` — g‘oliblar soni, ixtiyoriy (standart 3)
+   - `REYTING_MIN_KUN` — sovrin uchun kamida necha kun qatnashish kerak, ixtiyoriy (standart 5)
+3. Redeploy qiling.
+
+Har oyning 1-kuni `/reyting#admin` ni ochib, parolni kiriting: o‘tgan oy g‘oliblari Telegram nomi bilan chiqadi, ularni yopiq guruhga qo‘shasiz va bir oydan keyin chiqarasiz. Shu yerda «Chiqarish» soxta yoki nomaqbul hisobni o‘chiradi, «Tiklash» esa qurilmasini almashtirgan o‘quvchiga shu Telegram nomi bilan qayta kirishga ruxsat beradi (avval uning o‘zi ekaniga ishonch hosil qiling).
+
 ## Ruscha va inglizcha sahifalar
 
 Bosh sahifa, 18 obida va 5 asosiy shaxs sahifasi (Amir Temur, Ulug‘bek, Navoiy, Bobur, Ibn Sino) `/ru/...` va `/en/...` manzillarida ham bor. Sarlavhada UZ · RU · EN almashtirgichi, `<head>`da hreflang havolalari turadi.

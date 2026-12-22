@@ -36,6 +36,7 @@ const add = (t, sub, url, type, keys) => {
   ['Katalog', 'Barcha sahifalar ro‘yxati', '/katalog', 'katalog royxat barcha'],
   ['Muallif ishlari', 'Ilmiy maqolalar va qo‘llanmalar (PDF)', '/muallif', 'muallif ilmiy ish maqola pdf'],
   ['Turon Premium', 'Imtihonga tayyorlov: haftalik sinov va tahlil', '/premium', 'premium tarif imtihon abituriyent'],
+  ['Oylik reyting', 'Har kuni 10 savol; eng yaxshi o‘quvchilarga 1 oy bepul Premium', '/reyting', 'reyting daftarcha ball orin golib sovrin musobaqa'],
   ['Kabinet — natijalarim', 'Test natijalari, o‘zlashtirilgan darslar, saqlangan sahifalar, oflayn saqlash', '/kabinet', 'kabinet profil natija saqlangan oflayn internetsiz'],
   ['Loyiha haqida', 'Manbalar va muallifga yozish', '/muzey#loyiha', 'loyiha haqida aloqa manba'],
 ].forEach(r => add(r[0], r[1], r[2], 'b', r[3]));

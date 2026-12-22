@@ -17,6 +17,10 @@
       "destination": "/premium.html"
     },
     {
+      "source": "/reyting",
+      "destination": "/reyting.html"
+    },
+    {
       "source": "/edu",
       "destination": "/edu.html"
     },

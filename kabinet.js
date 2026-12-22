@@ -6,6 +6,7 @@
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function date(t) { var d = new Date(t), z = function (n) { return (n < 10 ? '0' : '') + n; }; return z(d.getDate()) + '.' + z(d.getMonth() + 1) + '.' + d.getFullYear() + ', ' + z(d.getHours()) + ':' + z(d.getMinutes()); }
   var KEYS = ['turon-edu', 'turon_stats_v1', 'turon_test_v1', 'turon-saved', 'bt_last', 'bt_streak'];
+  var MOVE = KEYS.concat('turon-reyting'); // reyting kaliti: ko'chiriladi, lekin «Hammasini o'chirish» unga tegmaydi (hisob yo'qolmasin)
   var D = window.EDU || { eras: [], groups: [] };
 
   function render() {
@@ -92,7 +93,7 @@
   // ---------- ma'lumotlar ----------
   $('k-export').addEventListener('click', function () {
     var o = { sayt: 'turon-xotirasi', sana: new Date().toISOString(), data: {} };
-    KEYS.forEach(function (k) { var v = localStorage.getItem(k); if (v != null) o.data[k] = v; });
+    MOVE.forEach(function (k) { var v = localStorage.getItem(k); if (v != null) o.data[k] = v; });
     var a = document.createElement('a');
     a.href = URL.createObjectURL(new Blob([JSON.stringify(o, null, 1)], { type: 'application/json' }));
     a.download = 'turon-natijalarim.json'; document.body.appendChild(a); a.click(); a.remove();
@@ -102,7 +103,7 @@
     var f = this.files[0]; if (!f) return;
     f.text().then(function (t) {
       var o = JSON.parse(t); if (!o || o.sayt !== 'turon-xotirasi' || !o.data) throw Error('format');
-      Object.keys(o.data).forEach(function (k) { if (KEYS.indexOf(k) >= 0) localStorage.setItem(k, o.data[k]); });
+      Object.keys(o.data).forEach(function (k) { if (MOVE.indexOf(k) >= 0) localStorage.setItem(k, o.data[k]); });
       $('k-data-note').textContent = 'Natijalar tiklandi.'; render();
     }).catch(function () { $('k-data-note').textContent = 'Bu fayl «Turon xotirasi» natijalari fayli emas.'; });
     this.value = '';

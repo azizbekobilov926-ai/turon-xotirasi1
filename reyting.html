@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="uz"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oylik reyting — tarix bo‘yicha eng yaxshi o‘quvchilar | Turon xotirasi</title>
+<meta name="description" content="Har kuni 10 ta tarix savoliga javob bering, ball to‘plang. Oyning eng yaxshi o‘quvchilari Turon Premium’dan 1 oy bepul foydalanadi.">
+<link rel="canonical" href="https://turon-xotirasi1.vercel.app/reyting">
+<meta property="og:title" content="Turon xotirasi — oylik reyting"><meta property="og:type" content="website"><meta property="og:image" content="https://turon-xotirasi1.vercel.app/og-image.png">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg"><link rel="manifest" href="/manifest.webmanifest"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png"><meta name="theme-color" content="#122650">
+
+<script>
+// Eski havolalar (/#davr-temur, /#xarita ...) muzey sahifasiga o'tadi
+if(/^#(davr-|shaxs-|obida-|maqola-|xronologiya|xarita|shaxslar|obidalar|maqolalar|loyiha|premium|bugun)/.test(location.hash)) location.replace("/muzey"+location.hash);
+try{var t=localStorage.getItem("turon-theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}
+</script>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya:wght@500;600;700&family=Alegreya+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="/bosh.css">
+<style>
+.ry{padding:2.5rem 0 4rem}.ry h1{font-size:clamp(2.2rem,5vw,3.4rem)}.ry .lead{color:var(--mute);max-width:60ch;margin:.6rem 0 2rem}
+.ry section{margin-top:2.8rem;max-width:760px}.ry section h2{font-size:1.7rem;margin-bottom:.8rem}.ry h3{font-size:1.3rem;margin:1.6rem 0 .6rem}
+.mute,.r-note{color:var(--mute)}.r-note{min-height:1.5em;margin-top:.7rem}.ry a:not(.btn){color:var(--lapis)}
+.r-box{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:1.4rem;max-width:760px;scroll-margin-top:1rem}.r-box h2{font-size:1.5rem;margin-bottom:.9rem}.r-box h2:focus{outline:0}
+.r-form{display:grid;gap:.45rem;max-width:460px}.r-form label{font-weight:700;margin-top:.4rem}.r-form small{font-weight:400;color:var(--mute)}
+.ry input{font:inherit;padding:.6rem .8rem;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:2px;min-height:44px;width:100%}.r-form .btn{margin-top:.6rem;justify-self:start}
+.r-sum{display:flex;flex-wrap:wrap;gap:.4rem 2rem;margin-bottom:1rem;color:var(--mute)}.r-sum b{font:700 2rem/1 var(--disp);color:var(--ink)}
+.r-box .btn{margin-top:.8rem}.btn:disabled{opacity:.55;cursor:default}.r-gh{background:none;border:1px solid var(--line);color:inherit}
+.r-won{border-left:4px solid var(--ochre);padding:.2rem 0 .2rem .9rem;margin-bottom:1.2rem}
+.r-top{display:flex;justify-content:space-between;gap:1rem;color:var(--mute);margin-bottom:.7rem}.r-top b{font-variant-numeric:tabular-nums;color:var(--ink)}.r-top .low{color:#C2563A}
+.r-o{display:grid;gap:.5rem}.r-o button{font:inherit;text-align:left;min-height:48px;padding:.6rem .9rem;background:var(--bg);color:var(--ink);border:2px solid var(--line);border-radius:6px;cursor:pointer}
+.r-o button[aria-pressed=true]{border-color:var(--lapis);font-weight:700}.r-nav{display:flex;gap:.6rem}
+.r-t{width:100%;border-collapse:collapse}.r-t th{text-align:left;font-weight:500;color:var(--mute);font-size:.95rem}.r-t th,.r-t td{padding:.6rem .6rem;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+.r-t td:first-child{width:4rem;font-variant-numeric:tabular-nums}.r-t .top td:first-child{font-weight:700;box-shadow:inset 4px 0 var(--ochre)}.r-t .men{background:color-mix(in srgb,var(--lapis) 12%,transparent)}
+.r-box details{margin-top:.8rem}.r-box summary{cursor:pointer;font-weight:700;padding:.5rem 0}.r-tah{list-style:decimal;padding-left:1.3rem}.r-tah li{padding:.5rem 0}.r-tah span,.r-tah small{display:block}.r-tah .ok{color:var(--feruza)}.r-tah .bad{color:#C2563A}.r-tah small{color:var(--mute);font-size:.95rem}
+.r-rule{list-style:disc;padding-left:1.2rem;display:grid;gap:.4rem}.r-scroll{overflow-x:auto}.a-b{white-space:nowrap}.a-b button{font:inherit;font-size:.95rem;min-height:40px;padding:.2rem .6rem;background:none;color:inherit;border:1px solid var(--line);border-radius:2px;cursor:pointer}
+</style>
+<script src="/qidiruv.js" defer></script>
+</head><body>
+<a class="skip" href="#asosiy">Asosiy qismga o‘tish</a>
+<header class="hd"><div class="w hd__in">
+  <a class="brand" href="/"><svg viewBox="0 0 40 40" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="8" y="8" width="24" height="24"/><rect x="8" y="8" width="24" height="24" transform="rotate(45 20 20)"/><circle cx="20" cy="20" r="5"/></g></svg>Turon xotirasi</a>
+  <nav class="nav" aria-label="Asosiy menyu"><a href="/muzey#xronologiya">Tarix</a><a href="/xarita">Xarita</a><a href="/arxiv">Arxiv</a><a href="/3d">3D</a><a href="/museum">Virtual muzey</a><a href="/edu">Edu</a><a href="/ai">Turon AI</a><a href="/test">Test</a>
+    <details class="more"><summary>Yana</summary><div><a href="/muzey#shaxslar">Shaxslar</a><a href="/muzey#obidalar">Obidalar</a><a href="/muzey#maqolalar">Maqolalar</a><a href="/bugun">Bugun tarixda</a><a href="/lugat">Lug‘at</a><a href="/navoiy">Navoiy</a><a href="/kutubxona">Kutubxona</a><a href="/katalog">Katalog</a><a href="/muallif">Muallif ishlari</a><a href="/reyting">Reyting</a><a href="/premium">Premium</a><a href="/ustoz">Ustoz AI</a><a href="/kabinet">Kabinet</a><a href="/muzey#loyiha">Loyiha haqida</a></div></details></nav>
+  <button class="ib" id="theme" type="button" aria-label="Kun yoki tun rejimi"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/></svg></button>
+  <button class="ib burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menyu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7h18M3 12h18M3 17h18"/></svg></button>
+</div>
+<nav class="menu w" id="menu" aria-label="Mobil menyu" hidden><a href="/muzey#xronologiya">Tarix</a><a href="/xarita">Xarita</a><a href="/arxiv">Arxiv</a><a href="/3d">3D</a><a href="/museum">Virtual muzey</a><a href="/edu">Edu</a><a href="/ai">Turon AI</a><a href="/test">Test</a><a href="/muzey#shaxslar">Shaxslar</a><a href="/muzey#obidalar">Obidalar</a><a href="/muzey#maqolalar">Maqolalar</a><a href="/bugun">Bugun tarixda</a><a href="/lugat">Lug‘at</a><a href="/navoiy">Navoiy</a><a href="/kutubxona">Kutubxona</a><a href="/katalog">Katalog</a><a href="/muallif">Muallif ishlari</a><a href="/reyting">Reyting</a><a href="/premium">Premium</a><a href="/ustoz">Ustoz AI</a><a href="/kabinet">Kabinet</a><a href="/muzey#loyiha">Loyiha haqida</a></nav>
+</header>
+<main id="asosiy" class="w ry">
+  <h1>Oylik reyting</h1>
+  <p class="lead">Har kuni 10 ta tarix savoliga javob bering va ball to‘plang. Oy oxirida eng yaxshi <span data-golib>3</span> nafar o‘quvchi <a href="/premium">Turon Premium</a>’dan 1 oy bepul foydalanadi.</p>
+  <div class="r-box" id="r-men"><p>Yuklanmoqda…</p><noscript><p>Reyting uchun brauzerda JavaScript yoqilgan bo‘lishi kerak.</p></noscript></div>
+
+  <section><h2>Shu oy: <span id="r-oy"></span></h2><div id="r-list"></div></section>
+  <section id="r-gol" hidden><h2 id="r-gol-t"></h2><div id="r-gol-l"></div></section>
+
+  <section><h2>Qoidalar</h2><ul class="r-rule">
+    <li>Kuniga bitta reyting testi: 10 ta savol, 5 daqiqa. Har bir to‘g‘ri javob 10 ball.</li>
+    <li>Ball teng bo‘lsa, testlarni kamroq vaqtda ishlagan o‘quvchi yuqorida turadi.</li>
+    <li>Sovrin uchun oy davomida kamida <span data-kun>5</span> kun qatnashish kerak.</li>
+    <li>Har oyning 1-kuni (Toshkent vaqti bilan) reyting noldan boshlanadi.</li>
+    <li>Bir kishi — bitta hisob. Soxta hisoblar reytingdan chiqariladi.</li>
+    <li>Oddiy <a href="/test">testlar</a> reytingga kirmaydi: ular mashq uchun.</li>
+  </ul></section>
+
+  <section id="admin" hidden><h2>Muallif paneli</h2>
+    <form class="r-form" id="a-form"><label for="a-parol">Parol</label><input id="a-parol" type="password" required autocomplete="current-password"><button class="btn" type="submit">Ochish</button></form>
+    <p class="r-note" id="a-note" role="status"></p><div id="a-out"></div>
+  </section>
+</main>
+<script src="/reyting.js"></script>
+<footer class="ft"><div class="w">
+  <nav aria-label="Pastki menyu"><a href="/muzey#xronologiya">Tarix</a><a href="/xarita">Xarita</a><a href="/arxiv">Arxiv</a><a href="/3d">3D</a><a href="/museum">Virtual muzey</a><a href="/edu">Edu</a><a href="/ai">Turon AI</a><a href="/test">Test</a><a href="/muzey#shaxslar">Shaxslar</a><a href="/muzey#obidalar">Obidalar</a><a href="/muzey#maqolalar">Maqolalar</a><a href="/bugun">Bugun tarixda</a><a href="/lugat">Lug‘at</a><a href="/navoiy">Navoiy</a><a href="/kutubxona">Kutubxona</a><a href="/katalog">Katalog</a><a href="/muallif">Muallif ishlari</a><a href="/reyting">Reyting</a><a href="/premium">Premium</a><a href="/ustoz">Ustoz AI</a><a href="/kabinet">Kabinet</a><a href="/muzey#loyiha">Loyiha haqida</a></nav>
+  <p>© 2026 Turon xotirasi. Ta’lim maqsadlarida foydalanish mumkin.</p>
+</div></footer>
+<script>
+(function(){var r=document.documentElement,b=document.getElementById("burger"),m=document.getElementById("menu");
+b.addEventListener("click",function(){var o=m.hidden;m.hidden=!o;b.setAttribute("aria-expanded",o)});
+document.getElementById("theme").addEventListener("click",function(){var c=r.getAttribute("data-theme")||(matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light"),n=c==="dark"?"light":"dark";r.setAttribute("data-theme",n);try{localStorage.setItem("turon-theme",n)}catch(e){}});
+document.addEventListener("click",function(e){var d=document.querySelector(".more");if(d.open&&!d.contains(e.target))d.open=false});})();
+</script>
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</body></html>
